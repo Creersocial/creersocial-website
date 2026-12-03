@@ -53,6 +53,9 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 .top img{height:20px;width:auto}
 .top span{font-family:var(--display);font-weight:600;font-size:13px;color:var(--mute)}
 .top b{color:var(--ink)}
+.top span{white-space:nowrap}
+.top .ts{display:none}
+@media (max-width:640px){.top .tl{display:none}.top .ts{display:inline;font-size:12px}.top img{height:16px}.top .wrap{padding-top:13px;padding-bottom:13px}}
 
 .hero{padding:64px 0 110px;overflow:hidden;background:radial-gradient(60% 60% at 85% 30%,var(--sky),transparent 70%),var(--paper)}
 .hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
@@ -294,7 +297,6 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 .ph2 h3{line-height:1}
 @media (max-width:1000px){.out{grid-template-columns:1fr 1fr}}
 @media (max-width:640px){
-  .top span{display:none}
   .out{grid-template-columns:minmax(0,1fr);gap:10px;margin-top:28px}
   .collage{aspect-ratio:1/1.05;max-width:360px}
   .c1{width:66%;left:0}.c2{width:44%;top:12%}.c3{width:44%;left:30%}
@@ -338,7 +340,7 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 </head>
 <body>
 
-<header class="top"><div class="wrap"><a href="https://creersocial.com" aria-label="Créer Social"><img src="/assets/logo/creer-social-logo-black.svg" alt="Créer Social" width="170" height="20"></a><span><b>Clean Skin Club</b> × Créer Social</span></div></header>
+<header class="top"><div class="wrap"><a href="https://creersocial.com" aria-label="Créer Social"><img src="/assets/logo/creer-social-logo-black.svg" alt="Créer Social" width="170" height="20"></a><span class="tl"><b>Clean Skin Club</b> × Créer Social</span><span class="ts">for <b>Clean Skin Club</b></span></div></header>
 
 <main>
 <section class="hero">
