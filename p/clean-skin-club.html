@@ -312,6 +312,18 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
   .ttl{font-size:clamp(32px,9vw,40px)}
   .hero h1{font-size:clamp(46px,13vw,60px)}
 }
+
+.door .back .drv{display:block;font-style:normal;font-family:var(--display);font-weight:700;font-size:13px;color:var(--navy);margin-top:4px}
+.door .back b{font-size:18px}
+.path{margin-top:28px;display:flex;align-items:stretch;gap:10px;padding:22px;border-radius:24px;background:var(--white);border:1px solid var(--line)}
+.pstep{flex:1;padding:16px 18px;border-radius:16px;background:var(--paper)}
+.pstep span{font-family:var(--display);font-weight:700;font-size:12px;color:var(--mute)}
+.pstep b{display:block;font-family:var(--display);font-weight:800;font-size:19px;margin:4px 0 4px;letter-spacing:-.01em}
+.pstep em{font-style:normal;font-size:14.5px;color:var(--mute);line-height:1.4;display:block}
+.pstep.hot{background:var(--navy);color:#fff}.pstep.hot span,.pstep.hot em{color:rgba(255,255,255,.75)}
+.path>i{align-self:center;font-style:normal;font-family:var(--display);font-weight:800;color:var(--navy)}
+@media (max-width:900px){.path{flex-direction:column}.path>i{transform:rotate(90deg);align-self:center}}
+@media (max-width:640px){.doors .door{flex:0 0 76%;aspect-ratio:3/4.6}.door .back{padding:26% 16px 18px 20%}.door .back b{font-size:17px}.door .back span{font-size:14px}}
 </style>
 </head>
 <body>
@@ -325,7 +337,7 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 <p class="k">A plan for Clean Skin Club Benelux</p>
 <h1>Clean skin, <span class="s">everywhere the routine happens.</span></h1>
 <div class="search" aria-hidden="true">strategic partnerships + advisory<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></div>
-<p class="sub">How Créer Social would partner with Clean Skin Club to grow the Benelux: building the partnerships that keep selling, and advising on the business, the brand and the digital world around it.</p>
+<p class="sub">How Créer Social would partner with Clean Skin Club to grow revenue in the Benelux: partnerships that drive sales to cleanskinclub.nl, and advisory across the business, the brand and the digital channels that feed it.</p>
 <p class="meta">Prepared for Daan by Créer Social · December 2026</p>
 </div>
 <div class="collage" id="collage">
@@ -419,16 +431,25 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 <section class="band" style="padding-top:110px">
 <div class="wrap">
 <p class="k">Lane 01, up close</p>
-<h2 class="ttl">Five doors to open.</h2>
-<p class="sub">Each door is a partnership channel we'd design for the Benelux, built from our own ideas and tailored to your customer. The specific partners come in your Month 1 plan.</p>
+<h2 class="ttl">Five doors <em>to more revenue.</em></h2>
+<p class="sub">Every idea is built for the Benelux and tied to one goal: more sales on cleanskinclub.nl. These are starting points we'd shape together after the Month 1 audit.</p>
 <div class="doors">
-<button class="door" type="button" aria-expanded="false" style="--c:var(--navy);--fc:#fff"><span class="back"><b>Community partnerships</b><span>Community events co-created with local partners, with the product at the moment it's needed most.</span></span><span class="front"><span class="when">After the run</span><span><span class="nm">Community</span><br><span class="tap">Tap to open</span></span></span></button>
-<button class="door" type="button" aria-expanded="false" style="--c:var(--blue)"><span class="back"><b>Physical spaces</b><span>Pilates and wellness studios, salons, gyms and retailers, where Clean Towels are used and stocked.</span></span><span class="front"><span class="when">After the class</span><span><span class="nm">Spaces</span><br><span class="tap">Tap to open</span></span></span></button>
-<button class="door" type="button" aria-expanded="false" style="--c:var(--pink)"><span class="back"><b>Trusted voices</b><span>Experts and voices your customer trusts, from dermatologist interviews to podcasts.</span></span><span class="front"><span class="when">In the chair</span><span><span class="nm">Trusted voices</span><br><span class="tap">Tap to open</span></span></span></button>
-<button class="door" type="button" aria-expanded="false" style="--c:var(--sky)"><span class="back"><b>Brand collaborations</b><span>Aligned brands side by side, like the Kitsch and PINK collabs, sharing audiences and cost.</span></span><span class="front"><span class="when">Side by side</span><span><span class="nm">Collabs</span><br><span class="tap">Tap to open</span></span></span></button>
-<button class="door" type="button" aria-expanded="false" style="--c:var(--ink);--fc:#fff"><span class="back"><b>The Clean Skin Club moment</b><span>A signature experience that builds loyalty and creates content on its own.</span></span><span class="front"><span class="when">Together</span><span><span class="nm">The moment</span><br><span class="tap">Tap to open</span></span></span></button>
+<button class="door" type="button" aria-expanded="false" style="--c:var(--navy);--fc:#fff"><span class="back"><b>The Ride Reset</b><span>Cycling is daily life in the Benelux. Clean Towels become the fresh-face moment for cycling communities and commuter clubs, with a partner code for every ride.</span><em class="drv">→ First orders on cleanskinclub.nl</em></span><span class="front"><span class="when">Revenue lever 01</span><span><span class="nm">New customers</span><br><span class="tap">Tap to open</span></span></span></button>
+<button class="door" type="button" aria-expanded="false" style="--c:var(--blue);"><span class="back"><b>The Studio Ritual</b><span>Clean Towels built into the after-class routine at boutique Pilates, reformer and yoga studios. Studios reorder, members buy for home.</span><em class="drv">→ Wholesale reorders + home purchases</em></span><span class="front"><span class="when">Revenue lever 02</span><span><span class="nm">Recurring orders</span><br><span class="tap">Tap to open</span></span></span></button>
+<button class="door" type="button" aria-expanded="false" style="--c:var(--pink);"><span class="back"><b>The Wellness House</b><span>Placement in the region's sauna, spa and wellness culture, plus design-led concept stores where skincare already sells.</span><em class="drv">→ New retail and wholesale accounts</em></span><span class="front"><span class="when">Revenue lever 03</span><span><span class="nm">New stockists</span><br><span class="tap">Tap to open</span></span></span></button>
+<button class="door" type="button" aria-expanded="false" style="--c:var(--sky);"><span class="back"><b>The Expert Circle</b><span>Local dermatologists and skin experts sharing honest education. In the Benelux, trust converts better than hype.</span><em class="drv">→ More site visitors who buy</em></span><span class="front"><span class="when">Revenue lever 04</span><span><span class="nm">Higher conversion</span><br><span class="tap">Tap to open</span></span></span></button>
+<button class="door" type="button" aria-expanded="false" style="--c:var(--ink);--fc:#fff"><span class="back"><b>The Habit Loop</b><span>Community moments and partner offers that turn a first try into a routine, and a routine into repeat orders.</span><em class="drv">→ Repeat orders and higher lifetime value</em></span><span class="front"><span class="when">Revenue lever 05</span><span><span class="nm">Repeat buyers</span><br><span class="tap">Tap to open</span></span></span></button>
 </div>
 <p class="hint">Tap any door to open it.</p>
+<div class="path" aria-label="How partnerships turn into sales">
+<div class="pstep"><span>01</span><b>Partners</b><em>Communities, studios, experts, stores</em></div>
+<i aria-hidden="true">→</i>
+<div class="pstep"><span>02</span><b>Your channels</b><em>Benelux Instagram, content, local press</em></div>
+<i aria-hidden="true">→</i>
+<div class="pstep"><span>03</span><b>cleanskinclub.nl</b><em>Every code and link points here</em></div>
+<i aria-hidden="true">→</i>
+<div class="pstep hot"><span>04</span><b>Sales</b><em>Tracked by partner, every month</em></div>
+</div>
 </div>
 </section>
 
@@ -490,10 +511,10 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 <p class="k">What you receive</p>
 <h2 class="ttl">With Créer <em>as your partner.</em></h2>
 <div class="out">
-<div><b>More people trying Clean Towels</b><span>Through communities, events and spaces your customer already trusts.</span></div>
-<div><b>More places selling them</b><span>New studios, salons and retailers stocking and reordering.</span></div>
-<div><b>Customers who stay</b><span>Habit-building partnerships that turn first tries into repeat buys.</span></div>
-<div><b>A brand people want to follow</b><span>A Benelux presence that feels credible, local and alive.</span></div>
+<div><b>More first orders</b><span>New customers reaching cleanskinclub.nl through partners they already trust.</span></div>
+<div><b>More places selling</b><span>New studios, salons and retailers stocking and reordering.</span></div>
+<div><b>More repeat revenue</b><span>Habit-building partnerships that turn first orders into repeat orders.</span></div>
+<div><b>Channels that convert</b><span>Instagram and content that send the right people to cleanskinclub.nl, ready to buy.</span></div>
 </div>
 <div class="recv">
 <div class="rc"><span class="ic" style="background:var(--blue)">1</span><b>A clear plan</b><span>A Month 1 audit of your team, channels, budget and infrastructure, and a partnership plan for the Benelux.</span></div>
@@ -504,7 +525,7 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 <div class="rc"><span class="ic" style="background:var(--blue)">6</span><b>Monthly reports tied to sales</b><span>Clear numbers on what's working, so you know where to put more.</span></div>
 </div>
 <div class="measure" id="measure">
-<div><h3>Measured, not guessed.</h3><p>Every partner gets its own code or link, tracked to the sales it drives, the placements it creates and the content it inspires.</p></div>
+<div><h3>Measured in revenue.</h3><p>Every partner gets its own code or link to cleanskinclub.nl, so you see exactly which partnerships drive sales, and we put more behind what makes money.</p></div>
 <div role="img" aria-label="Example layout of a monthly report with sample bars and no real data">
 <div class="row"><span>Community partner</span><span class="bar"><i style="--w:72%;background:var(--blue)"></i></span></div>
 <div class="row"><span>Studio partner</span><span class="bar"><i style="--w:58%;background:var(--pink)"></i></span></div>
