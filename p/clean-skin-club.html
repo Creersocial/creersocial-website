@@ -338,6 +338,18 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 .tr-r .us{color:var(--mute);font-size:16px}
 .tr-r .eu{font-size:17px;line-height:1.5;padding-left:16px;border-left:3px solid var(--blue)}
 @media (max-width:760px){.tr-h{display:none}.tr-r{grid-template-columns:minmax(0,1fr);gap:8px}.tr-r .us::before{content:"In the US: ";font-family:var(--display);font-weight:700;font-size:13px}.tr-r .eu{padding-left:12px}}
+
+.glance-sec{background:var(--white);padding:40px 0;border-bottom:1px solid var(--line)}
+.glance{display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) auto;gap:14px;align-items:stretch}
+.g-i{padding:18px 20px;border-radius:18px;background:var(--paper)}
+.g-i span{display:block;font-family:var(--display);font-weight:700;font-size:12px;color:var(--navy);margin-bottom:6px}
+.g-i b{font-family:var(--display);font-weight:700;font-size:16px;line-height:1.3}
+.g-cta{align-self:center;font-family:var(--display);font-weight:600;font-size:13px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;padding:16px 24px;border-radius:999px;background:var(--navy);color:#fff;white-space:nowrap;text-align:center}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn.ghost2{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.comm i{font-size:64px}
+@media (max-width:1000px){.glance{grid-template-columns:1fr 1fr}.g-cta{grid-column:1/-1}}
+@media (max-width:640px){.glance{grid-template-columns:minmax(0,1fr);gap:10px}.glance-sec{padding:28px 0}.g-i{padding:14px 18px}}
 </style>
 </head>
 <body>
@@ -369,6 +381,18 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 <span>3M+ people use Clean Towels</span><span>Rated 4.8 out of 5</span><span>9,000+ reviews</span><span>Clinically shown results in 6 weeks</span>
 <span aria-hidden="true">3M+ people use Clean Towels</span><span aria-hidden="true">Rated 4.8 out of 5</span><span aria-hidden="true">9,000+ reviews</span><span aria-hidden="true">Clinically shown results in 6 weeks</span>
 </div></div>
+
+<section class="glance-sec">
+<div class="wrap">
+<div class="glance">
+<div class="g-i"><span>The goal</span><b>More revenue on cleanskinclub.nl</b></div>
+<div class="g-i"><span>How</span><b>Strategic partnerships + advisory, built for the Benelux</b></div>
+<div class="g-i"><span>What you get</span><b>A plan, partners secured and managed, creative direction and monthly sales reports</b></div>
+<div class="g-i"><span>Investment</span><b>$6,000 USD / month, six-month minimum</b></div>
+<a class="g-cta" href="https://calendar.app.google/qYArS3ZExPLcKit38" target="_blank" rel="noopener">Book a call</a>
+</div>
+</div>
+</section>
 
 <section class="band white">
 <div class="wrap">
@@ -577,8 +601,8 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 <div class="ph2 p2"><span class="when">Months 2 to 6</span><h3>Build and grow</h3><ul><li>Securing and managing partnerships across the five doors</li><li>Ongoing advisory on business, brand and digital</li><li>Creative direction alongside your marketing team</li><li>Regular strategy calls and monthly reports</li><li>Doubling down on what sells, and cutting what doesn't</li></ul></div>
 </div>
 <div class="inv">
-<div class="price"><span class="lbl">The Catapult</span><span class="amt">$6,000 <small>per month</small></span><p>Six-month minimum, with the option to renew.</p></div>
-<div class="comm"><i>%</i><b>On new stockist, retail and wholesale accounts we secure</b><p>A commission on first-year orders, agreed per deal. We grow when you grow.</p></div>
+<div class="price"><span class="lbl">The Catapult</span><span class="amt">$6,000 <small>USD per month</small></span><p>Six-month minimum, with the option to renew.</p></div>
+<div class="comm"><i>8%</i><b>On new stockist, retail and wholesale accounts we secure</b><p>A commission on first-year orders from those accounts. We grow when you grow.</p></div>
 </div>
 </div>
 </section>
@@ -603,16 +627,16 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 <h2>Let's make it <em>a routine.</em></h2>
 <div class="steps">
 <div class="st"><b>1. Review</b><span>Look this over and share any questions.</span></div>
-<div class="st"><b>2. Talk</b><span>A call to hear what you're doing today and walk through the specifics for Clean Skin Club Benelux.</span></div>
+<div class="st"><b>2. Book a call</b><span>A call to hear what you're doing today and walk through the specifics for Clean Skin Club Benelux.</span></div>
 <div class="st"><b>3. Start</b><span>Month 1 begins within a week of signing.</span></div>
 </div>
-<a class="btn" href="mailto:contact@creersocial.com?subject=Clean%20Skin%20Club%20%C3%97%20Cr%C3%A9er%20Social">Reply to Vashti</a>
+<div class="cta"><a class="btn" href="https://calendar.app.google/qYArS3ZExPLcKit38" target="_blank" rel="noopener">Book a call with Vashti</a><a class="btn ghost2" href="mailto:contact@creersocial.com?subject=Clean%20Skin%20Club%20%C3%97%20Cr%C3%A9er%20Social">Email instead</a></div>
 <p style="margin-top:16px;font-size:15px;color:var(--mute)">contact@creersocial.com</p>
 </div>
 </section>
 </main>
 
-<footer class="foot"><div class="wrap"><span>Créer Social · Los Angeles</span><span>Prepared exclusively for Clean Skin Club. Please don't share.</span></div></footer>
+<footer class="foot"><div class="wrap"><span>Créer Social · Los Angeles</span><span>Prepared for Clean Skin Club Benelux</span></div></footer>
 
 <script>
 {
