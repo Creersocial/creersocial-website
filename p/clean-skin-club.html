@@ -285,6 +285,33 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 @media (max-width:1000px){.tailor{grid-template-columns:minmax(0,1fr);padding:36px 28px;gap:28px}}
 @media (max-width:640px){.t-grid{grid-template-columns:minmax(0,1fr)}.tailor{padding:28px 20px}}
 .t-quote{margin:24px 0 0;font-family:var(--body);font-style:italic;font-size:clamp(22px,2.2vw,28px);color:var(--navy);line-height:1.25}
+
+.out{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:40px}
+.out div{padding:22px 20px;border-radius:20px;background:var(--navy);color:#fff}
+.out b{display:block;font-family:var(--display);font-weight:800;font-size:18px;line-height:1.2;margin-bottom:6px}
+.out span{font-size:15px;color:rgba(255,255,255,.78);line-height:1.5}
+.recv{margin-top:16px}
+.ph2 h3{line-height:1}
+@media (max-width:1000px){.out{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){
+  .top span{display:none}
+  .out{grid-template-columns:minmax(0,1fr);gap:10px;margin-top:28px}
+  .collage{aspect-ratio:1/1.05;max-width:360px}
+  .c1{width:66%;left:0}.c2{width:44%;top:12%}.c3{width:44%;left:30%}
+  .bubble{display:none}
+  .doors .door{flex:0 0 min(200px,56%)}
+  .door .front{padding:34% 18px 20px}
+  .tailor{border-radius:24px}
+  .t-i{padding:16px 18px}
+  .la-i{grid-template-columns:44px 1fr;gap:14px;padding:18px}.la-i i{width:44px;height:44px}
+  .rc{padding:22px 20px}.rc .ic{margin-bottom:12px}
+  .row{grid-template-columns:1fr 1.2fr;font-size:12px}
+  .logos{gap:16px 24px}.logos img{height:18px}.logos img.t{height:26px}
+  .quote p{font-size:22px}.quote{padding:28px 24px}
+  .cd-i{padding:18px 20px}
+  .ttl{font-size:clamp(32px,9vw,40px)}
+  .hero h1{font-size:clamp(46px,13vw,60px)}
+}
 </style>
 </head>
 <body>
@@ -302,7 +329,7 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 <p class="meta">Prepared for Daan by Créer Social · December 2026</p>
 </div>
 <div class="collage" id="collage">
-<figure class="pol c1"><span class="tape" aria-hidden="true"></span><div class="ph"><img src="/assets/proposals/clean-skin-club/hero-duo.jpg" alt="Two women with Clean Towels on a soft blue background"></div><figcaption>the routine, reimagined</figcaption></figure>
+<figure class="pol c1"><span class="tape" aria-hidden="true"></span><div class="ph"><img src="/assets/proposals/clean-skin-club/hero-duo.jpg" alt="Two women with Clean Towels on a soft blue background"></div><figcaption>the routine</figcaption></figure>
 <figure class="pol c2"><div class="ph"><img src="/assets/proposals/clean-skin-club/collab-pink.jpg" alt="A woman holding PINK edition Clean Towels"></div><figcaption>the PINK edition</figcaption></figure>
 <figure class="pol c3"><div class="ph"><img src="/assets/proposals/clean-skin-club/product-hand.jpg" alt="A hand pulling a Clean Towel from the box"></div><figcaption>one clean towel</figcaption></figure>
 <span class="bubble" style="width:70px;height:70px;right:6%;bottom:22%" aria-hidden="true"></span>
@@ -438,14 +465,14 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 
 <section class="band dark">
 <div class="wrap">
-<p class="k">Why Los Angeles is an advantage</p>
-<h2 class="ttl">Based in LA. <em>Built to widen the net.</em></h2>
-<p class="sub">Our home base gives Clean Skin Club reach the Benelux can't get on its own, while the work on the ground stays local.</p>
+<p class="k">A wide net</p>
+<h2 class="ttl">Based in LA. <em>Connected in Europe.</em></h2>
+<p class="sub">For every client, we bring in partners chosen specifically for them. For Clean Skin Club, that means our network in Los Angeles and partners already based in Europe, while the work on the ground stays local.</p>
 <div class="la">
 <div class="la-list">
 <div class="la-i"><i style="background:var(--pink)">✦</i><div><b>Trusted voices with global reach</b><span>LA is home to the voices that shape beauty and wellness worldwide, with audiences well beyond the US, including Europe.</span></div></div>
 <div class="la-i"><i style="background:var(--blue)">◎</i><div><b>A community we've already built</b><span>Créer's own community of founders, creatives and trusted voices, built in person.</span></div></div>
-<div class="la-i"><i style="background:var(--sky)">↔</i><div><b>Relationships already in place</b><span>Partners and voices we've worked with before, ready to be introduced to Clean Skin Club.</span></div></div>
+<div class="la-i"><i style="background:var(--sky)">↔</i><div><b>Partners already in Europe</b><span>Partners and voices in our network who are based in Europe, ready to be introduced to Clean Skin Club.</span></div></div>
 <div class="la-i"><i style="background:#fff">⌂</i><div><b>Local where it counts</b><span>Benelux partnerships run on the ground with local partners, under our strategy and direction.</span></div></div>
 </div>
 <div class="clock" role="img" aria-label="Working hours: Los Angeles mornings overlap with Amsterdam late afternoons">
@@ -465,9 +492,15 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 <div class="wrap">
 <p class="k">What you receive</p>
 <h2 class="ttl">With Créer <em>as your partner.</em></h2>
+<div class="out">
+<div><b>More people trying Clean Towels</b><span>Through communities, events and spaces your customer already trusts.</span></div>
+<div><b>More places selling them</b><span>New studios, salons and retailers stocking and reordering.</span></div>
+<div><b>Customers who stay</b><span>Habit-building partnerships that turn first tries into repeat buys.</span></div>
+<div><b>A brand people want to follow</b><span>A Benelux presence that feels credible, local and alive.</span></div>
+</div>
 <div class="recv">
 <div class="rc"><span class="ic" style="background:var(--blue)">1</span><b>A clear plan</b><span>A Month 1 audit of your team, channels, budget and infrastructure, and a partnership plan for the Benelux.</span></div>
-<div class="rc"><span class="ic" style="background:var(--pink)">2</span><b>Partnerships, handled</b><span>Sourcing, outreach, negotiation and ongoing management of every partner.</span></div>
+<div class="rc"><span class="ic" style="background:var(--pink)">2</span><b>Partnerships, handled</b><span>The right partners brought in for you, from our network in LA and Europe, with outreach, negotiation and ongoing management.</span></div>
 <div class="rc"><span class="ic" style="background:var(--sky)">3</span><b>A strategic advisor</b><span>Regular strategy calls on the business, the brand and what to do next.</span></div>
 <div class="rc"><span class="ic" style="background:var(--navy);color:#fff">4</span><b>Creative direction</b><span>Direction for campaigns, content and the Benelux channels, alongside your team.</span></div>
 <div class="rc"><span class="ic" style="background:var(--ink);color:#fff">5</span><b>Systems that keep it on track</b><span>Custom tracking for every partner, deliverable and result, built by our team.</span></div>
@@ -491,7 +524,7 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 <p class="k">How we'd work together</p>
 <h2 class="ttl">The Catapult. <em>Advisory and partnerships.</em></h2>
 <div class="prog">
-<div class="ph2 p1"><span class="when">Month 1</span><h3>Plan</h3><ul><li>Audit of team, channels, budget and infrastructure</li><li>Regional strategy: the Benelux customer, channels and moments</li><li>Partnership ideas designed for the Benelux customer</li><li>Partnership plan and creative direction</li></ul></div>
+<div class="ph2 p1"><span class="when">Month 1</span><h3>Plan</h3><ul><li>Understanding what's already working: your current strategy, team, channels, budget and infrastructure</li><li>Regional strategy: the Benelux customer, channels and moments</li><li>Partnership ideas designed for the Benelux customer</li><li>Partnership plan and creative direction</li></ul></div>
 <div class="ph2 p2"><span class="when">Months 2 to 6</span><h3>Build and grow</h3><ul><li>Securing and managing partnerships across the five doors</li><li>Ongoing advisory on business, brand and digital</li><li>Creative direction alongside your marketing team</li><li>Regular strategy calls and monthly reports</li><li>Doubling down on what sells, and cutting what doesn't</li></ul></div>
 </div>
 <div class="inv">
@@ -521,7 +554,7 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 <h2>Let's make it <em>a routine.</em></h2>
 <div class="steps">
 <div class="st"><b>1. Review</b><span>Look this over and share any questions.</span></div>
-<div class="st"><b>2. Talk</b><span>A call to walk through the specifics for Clean Skin Club Benelux.</span></div>
+<div class="st"><b>2. Talk</b><span>A call to hear what you're doing today and walk through the specifics for Clean Skin Club Benelux.</span></div>
 <div class="st"><b>3. Start</b><span>Month 1 begins within a week of signing.</span></div>
 </div>
 <a class="btn" href="mailto:contact@creersocial.com?subject=Clean%20Skin%20Club%20%C3%97%20Cr%C3%A9er%20Social">Reply to Vashti</a>
