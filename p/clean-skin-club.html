@@ -274,6 +274,16 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 .board .ph{aspect-ratio:4/5}
 .board .pol:nth-child(3n+1){transform:rotate(-3deg)}.board .pol:nth-child(3n+2){transform:rotate(2deg) translateY(10px)}.board .pol:nth-child(3n){transform:rotate(-1deg)}
 @media (max-width:640px){.board{grid-template-columns:1fr 1fr;gap:16px 12px}.board .pol:nth-child(odd){transform:rotate(-2deg)}.board .pol:nth-child(even){transform:rotate(2deg)}}
+
+.tailor{border-radius:32px;background:var(--white);border:1px solid var(--line);padding:56px 48px;display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:center}
+.t-head .ttl{font-size:clamp(34px,4.4vw,60px)}
+.t-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.t-i{padding:20px 22px;border-radius:18px;background:var(--paper);border-left:4px solid var(--blue)}
+.t-i:nth-child(3n+2){border-left-color:var(--pink)}.t-i:nth-child(3n){border-left-color:var(--navy)}
+.t-i b{display:block;font-family:var(--display);font-weight:800;font-size:17px;margin-bottom:4px}
+.t-i span{font-size:15.5px;color:var(--mute);line-height:1.5}
+@media (max-width:1000px){.tailor{grid-template-columns:minmax(0,1fr);padding:36px 28px;gap:28px}}
+@media (max-width:640px){.t-grid{grid-template-columns:minmax(0,1fr)}.tailor{padding:28px 20px}}
 </style>
 </head>
 <body>
@@ -339,6 +349,22 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 </div>
 </section>
 
+<section class="band white" style="padding-top:0;background:var(--paper)">
+<div class="wrap">
+<div class="tailor">
+<div class="t-head"><p class="k">Our strategy</p><h2 class="ttl">Tailored to <em>the region.</em></h2><p class="sub">Marketing in the Benelux works differently than in the US. A core part of our strategy is building everything around this region specifically.</p></div>
+<div class="t-grid">
+<div class="t-i"><b>Local customer</b><span>Who she is in the Netherlands and Belgium, how she shops and what she trusts.</span></div>
+<div class="t-i"><b>Local language and tone</b><span>Messaging that feels native to Dutch and Belgian audiences, not translated.</span></div>
+<div class="t-i"><b>Local moments</b><span>Seasons, holidays and cultural moments that matter in the region.</span></div>
+<div class="t-i"><b>Local spaces and partners</b><span>Studios, retailers, events and voices rooted in Benelux communities.</span></div>
+<div class="t-i"><b>Local channels</b><span>The platforms and media that actually reach this audience.</span></div>
+<div class="t-i"><b>Local results</b><span>Success measured against the region's own goals and numbers.</span></div>
+</div>
+</div>
+</div>
+</section>
+
 <section class="band dark">
 <div class="wrap">
 <p class="k">How we think about marketing</p>
@@ -357,7 +383,7 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 <p class="sub">Créer Social comes in as your strategic partnerships and advisory partner. Partnerships grow demand. Advisory makes sure the whole ecosystem behind it is ready.</p>
 <div class="lanes">
 <div class="lane l1"><span class="n">Lane 01</span><h3>Strategic partnerships</h3><p>We find, secure and manage the partnerships that put Clean Towels into Benelux routines.</p><ul><li>Community partnerships and community events</li><li>Physical spaces: Pilates and wellness studios, salons, gyms and retailers</li><li>Trusted voices and experts</li><li>Brand collaborations</li><li>A signature Clean Skin Club moment</li></ul></div>
-<div class="lane l2"><span class="n">Lane 02</span><h3>Advisory</h3><p>We advise across the business, the brand and digital, alongside you and your team.</p><ul><li>Business strategy and positioning for the Benelux</li><li>Creative direction for the brand and campaigns</li><li>Digital marketing advisory, working with your social team</li><li>Making sure partnerships, content and sales connect</li><li>Infrastructure and systems that keep it all on track</li></ul></div>
+<div class="lane l2"><span class="n">Lane 02</span><h3>Advisory</h3><p>We advise across the business, the brand and digital, alongside you and your team.</p><ul><li>Regional strategy and positioning, built for the Benelux market</li><li>Creative direction for the brand and campaigns</li><li>Digital marketing advisory, working with your social team</li><li>Making sure partnerships, content and sales connect</li><li>Infrastructure and systems that keep it all on track</li></ul></div>
 </div>
 </div>
 </section>
@@ -464,7 +490,7 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 <p class="k">How we'd work together</p>
 <h2 class="ttl">The Catapult. <em>Advisory and partnerships.</em></h2>
 <div class="prog">
-<div class="ph2 p1"><span class="when">Month 1</span><h3>Plan</h3><ul><li>Audit of team, channels, budget and infrastructure</li><li>Partnership ideas designed for the Benelux customer</li><li>Partnership plan and creative direction</li></ul></div>
+<div class="ph2 p1"><span class="when">Month 1</span><h3>Plan</h3><ul><li>Audit of team, channels, budget and infrastructure</li><li>Regional strategy: the Benelux customer, channels and moments</li><li>Partnership ideas designed for the Benelux customer</li><li>Partnership plan and creative direction</li></ul></div>
 <div class="ph2 p2"><span class="when">Months 2 to 6</span><h3>Build and grow</h3><ul><li>Securing and managing partnerships across the five doors</li><li>Ongoing advisory on business, brand and digital</li><li>Creative direction alongside your marketing team</li><li>Regular strategy calls and monthly reports</li><li>Doubling down on what sells, and cutting what doesn't</li></ul></div>
 </div>
 <div class="inv">
