@@ -277,8 +277,8 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 .board .pol{padding:8px 8px 30px}
 .board .pol figcaption{font-size:12px;bottom:7px}
 .board .ph{aspect-ratio:4/5}
-.board .pol:nth-child(3n+1){transform:rotate(-3deg)}.board .pol:nth-child(3n+2){transform:rotate(2deg) translateY(10px)}.board .pol:nth-child(3n){transform:rotate(-1deg)}
-@media (max-width:640px){.board{grid-template-columns:1fr 1fr;gap:16px 12px}.board .pol:nth-child(odd){transform:rotate(-2deg)}.board .pol:nth-child(even){transform:rotate(2deg)}}
+.board .pol{box-shadow:0 10px 30px rgba(31,51,85,.08)}.board img{filter:saturate(.82) contrast(.96)}
+@media (max-width:640px){.board{grid-template-columns:1fr 1fr;gap:14px 12px}}
 
 .tailor{border-radius:32px;background:var(--white);border:1px solid var(--line);padding:56px 48px;display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:center}
 .t-head .ttl{font-size:clamp(34px,4.4vw,60px)}
@@ -350,16 +350,85 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 .comm i{font-size:64px}
 @media (max-width:1000px){.glance{grid-template-columns:1fr 1fr}.g-cta{grid-column:1/-1}}
 @media (max-width:640px){.glance{grid-template-columns:minmax(0,1fr);gap:10px}.glance-sec{padding:28px 0}.g-i{padding:14px 18px}}
+
+/* top switches */
+.tr8{display:flex;align-items:center;gap:18px}
+.sw{display:flex;gap:8px}
+.seg{display:inline-flex;border:1.5px solid var(--ink);border-radius:999px;padding:2px;background:var(--white)}
+.seg button{font:700 12px/1 var(--display);letter-spacing:.04em;border:0;background:none;color:var(--mute);padding:7px 11px;border-radius:999px;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--white)}
+@media (max-width:640px){.seg button{padding:6px 9px;font-size:11px}.sw{gap:6px}}
+.hi{font-family:var(--body);font-style:italic;font-size:clamp(24px,2.6vw,32px);color:var(--navy);margin:0 0 14px;line-height:1.1}
+/* US vs Benelux */
+.vs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;margin-top:48px}
+.vs-col{border-radius:28px;padding:22px 22px 26px}
+.vs-col.us{background:#FBE4EF}
+.vs-col.eu{background:#E6EBE2}
+.vs-h{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin:4px 4px 16px}
+.vs-h b{font-family:var(--display);font-weight:900;font-size:clamp(22px,2.4vw,30px);letter-spacing:-.045em;text-transform:uppercase;line-height:1}
+.vs-h span{font-family:var(--body);font-style:italic;font-size:18px}
+.us .vs-h span{color:var(--hot)}.eu .vs-h span{color:#4F6150}
+.vs-g{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.vs-g figure{margin:0;aspect-ratio:4/5;overflow:hidden;border-radius:14px;background:#fff}
+.vs-g img{width:100%;height:100%;object-fit:cover}
+.vs-w{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.vs-w li{font-family:var(--display);font-weight:600;font-size:13px;padding:8px 13px;border-radius:999px;background:rgba(255,255,255,.75)}
+.us .vs-w li{color:#A3215E}.eu .vs-w li{color:#3D4C3E}
+.vs-tabs{display:none}
+@media (max-width:760px){
+ .vs-tabs{display:flex;gap:6px;margin-top:32px;padding:4px;border-radius:999px;background:var(--paper);border:1px solid var(--line)}
+ .vs-tabs button{flex:1;font:700 13px/1 var(--display);border:0;background:none;padding:12px 8px;border-radius:999px;color:var(--mute);cursor:pointer}
+ .vs-tabs button[aria-selected="true"]{background:var(--ink);color:#fff}
+ .vs{grid-template-columns:minmax(0,1fr);margin-top:14px}
+ .vs[data-show="us"] .eu,.vs[data-show="eu"] .us{display:none}
+ .vs-col{padding:16px 14px 20px;border-radius:22px}
+ .vs-g{gap:6px}.vs-g figure{border-radius:10px}
+}
+/* targets, options, needs */
+.price .amt small{display:block;margin-top:12px;font-size:20px;letter-spacing:0}
+.targets{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:12px;margin-top:16px}
+.tg-h{padding:26px 28px;border-radius:24px;background:var(--white);border:1px solid var(--line)}
+.tg-h h3{font-weight:900;font-size:24px;letter-spacing:-.04em;text-transform:uppercase;line-height:1}
+.tg-h p{margin:10px 0 0;font-size:15.5px;color:var(--mute);line-height:1.5}
+.tg{padding:26px 24px;border-radius:24px;border:1.5px dashed rgba(31,51,85,.35);display:flex;flex-direction:column;justify-content:space-between;gap:16px}
+.tg b{font-family:var(--display);font-weight:800;font-size:19px;line-height:1.15;letter-spacing:-.02em}
+.tg span{font-family:var(--body);font-style:italic;font-size:15px;color:var(--navy)}
+.alt{margin:22px 0 0;padding:22px 26px;border-radius:20px;background:var(--sky);font-size:17px;line-height:1.55}
+.fx{font-size:14px!important;color:rgba(255,255,255,.65)!important;margin:0!important}
+.needs{display:grid;grid-template-columns:1fr 1.2fr;gap:32px;margin-top:16px;padding:36px 36px;border-radius:28px;background:var(--white);border:1px solid var(--line)}
+.needs h3{font-weight:900;font-size:clamp(24px,2.6vw,32px);letter-spacing:-.045em;text-transform:uppercase;line-height:1}
+.needs p{margin:12px 0 0;font-size:16.5px;color:var(--mute)}
+.needs ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.needs li{display:grid;grid-template-columns:24px 1fr;gap:8px;font-size:16.5px;line-height:1.45}
+.needs li::before{content:"✓";font-family:var(--display);font-weight:800;color:var(--navy)}
+/* proof + letter */
+.proof{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:12px;margin-top:40px;align-items:stretch}
+.proof>div{border-radius:24px;padding:28px}
+.proof>div:first-child{background:var(--paper)}
+.proof .lbl{font-family:var(--display);font-weight:700;font-size:13px;color:var(--navy)}
+.proof h3{font-weight:900;font-size:24px;letter-spacing:-.04em;text-transform:uppercase;margin:8px 0 8px;line-height:1}
+.proof p{margin:0;font-size:16px;color:var(--mute)}
+.pn{background:var(--navy);color:#fff;display:flex;flex-direction:column;justify-content:center;gap:6px}
+.pn+.pn{background:var(--pink);color:var(--ink)}
+.pn b{font-family:var(--display);font-weight:900;font-size:clamp(44px,5vw,64px);letter-spacing:-.05em;line-height:.9}
+.pn span{font-size:16px}
+.letter{margin:16px 0 0;padding:44px 48px;border-radius:28px;background:#FFFDF8;border:1px solid var(--line);max-width:none}
+.letter .lh{font-family:var(--display);font-weight:700;font-size:13px;color:var(--navy);margin:0 0 16px}
+.letter p{font-size:19px;line-height:1.65;margin:0 0 14px;max-width:40em}
+.letter .sig{font-family:"Caveat",cursive;font-weight:600;font-size:44px;line-height:1;color:var(--navy);display:block;margin-top:6px}
+@media (max-width:1000px){.targets{grid-template-columns:1fr 1fr}.tg-h,.tg:last-child{grid-column:1/-1}.needs{grid-template-columns:minmax(0,1fr);gap:20px}.proof{grid-template-columns:1fr 1fr}.proof>div:first-child{grid-column:1/-1}}
+@media (max-width:640px){.needs{padding:26px 22px}.letter{padding:28px 22px}.letter p{font-size:17px}.tg{padding:20px 18px}.tg b{font-size:16px}.tg-h{padding:22px}.proof>div{padding:22px}.alt{padding:18px 20px;font-size:16px}}
 </style>
 </head>
 <body>
 
-<header class="top"><div class="wrap"><a href="https://creersocial.com" aria-label="Créer Social"><img src="/assets/logo/creer-social-logo-black.svg" alt="Créer Social" width="170" height="20"></a><span class="tl"><b>Clean Skin Club</b> × Créer Social</span><span class="ts">for <b>Clean Skin Club</b></span></div></header>
+<header class="top"><div class="wrap"><a href="https://creersocial.com" aria-label="Créer Social"><img src="/assets/logo/creer-social-logo-black.svg" alt="Créer Social" width="170" height="20"></a><div class="tr8"><span class="tl"><b>Clean Skin Club</b> × Créer Social</span><div class="sw" aria-label="Language and currency"><div class="seg" role="group" aria-label="Language"><button type="button" data-g="lang" data-v="en" aria-pressed="true">EN</button><button type="button" data-g="lang" data-v="nl" aria-pressed="false">NL</button></div><div class="seg" role="group" aria-label="Currency"><button type="button" data-g="cur" data-v="usd" aria-pressed="true">$</button><button type="button" data-g="cur" data-v="eur" aria-pressed="false">€</button></div></div></div></div></header>
 
 <main>
 <section class="hero">
 <div class="wrap hero-grid">
 <div>
+<p class="hi">Welkom, Daan.</p>
 <p class="k">A plan for Clean Skin Club Benelux</p>
 <h1>Clean skin, <span class="s">everywhere the routine happens.</span></h1>
 <div class="search" aria-hidden="true">strategic partnerships + advisory<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></div>
@@ -388,7 +457,7 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 <div class="g-i"><span>The goal</span><b>More revenue on cleanskinclub.nl</b></div>
 <div class="g-i"><span>How</span><b>Strategic partnerships + advisory, built for the Benelux</b></div>
 <div class="g-i"><span>What you get</span><b>A plan, partners secured and managed, creative direction and monthly sales reports</b></div>
-<div class="g-i"><span>Investment</span><b>$6,000 USD / month, six-month minimum</b></div>
+<div class="g-i"><span>Investment</span><b><span class="money" data-usd="6000">$6,000 USD</span> <span>/ month, six-month minimum</span></b></div>
 <a class="g-cta" href="https://calendar.app.google/qYArS3ZExPLcKit38" target="_blank" rel="noopener">Book a call</a>
 </div>
 </div>
@@ -422,70 +491,58 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 <p class="sub">Clean Towels are a habit product. Once someone tries one, they rarely go back. So growth comes from trial in the right places, recommended by the right people.</p>
 <div class="opp">
 <div class="oc o1"><span class="lbl">What the US shows</span><h3>The brand fits partnerships</h3><ul><li>People respond to Clean Skin Club in real moments</li><li>Community, collaborations and expert voices all work</li><li>Proof the product shines when it's in people's hands</li></ul></div>
-<div class="oc o2"><span class="lbl">What the Benelux needs</span><h3>Its own playbook</h3><ul><li>A different customer, culture and rhythm, so the partnerships are designed from scratch</li><li>Community events and moments built for Dutch and Belgian life</li><li>Local studios, retailers and spaces where your customer already goes</li><li>A young local audience with lots of room to grow</li></ul></div>
+<div class="oc o2"><span class="lbl">What the Benelux needs</span><h3>Its own playbook</h3><ul><li>A different customer, culture and rhythm, so the partnerships are designed from scratch</li><li>Community events and moments built for life in the Netherlands, Belgium and Luxembourg</li><li>Local studios, retailers and spaces where your customer already goes</li><li>A young local audience with lots of room to grow</li></ul></div>
 </div>
 </div>
 </section>
 
-<section class="band white" style="padding-top:0;background:var(--paper)">
-<div class="wrap">
-<div class="tailor">
-<div class="t-head"><p class="k">Our strategy</p><h2 class="ttl">Tailored to <em>the region.</em></h2><p class="sub">What works in the US doesn't always land in Europe. Benelux audiences tend to value substance over hype, quality over volume, and community that feels genuine rather than transactional. A core part of our strategy is studying this market closely and building every partnership to fit it.</p><p class="t-quote">Less hype. More substance. Partnerships that belong.</p></div>
-<div class="t-grid">
-<div class="t-i"><b>Local customer</b><span>Who she is in the Netherlands and Belgium, how she shops and what she trusts.</span></div>
-<div class="t-i"><b>The right tone</b><span>Considered, credible and grown-up. No gimmicks, no transactional posts.</span></div>
-<div class="t-i"><b>Local language and tone</b><span>Messaging that feels native to Dutch and Belgian audiences, not translated.</span></div>
-<div class="t-i"><b>Local moments</b><span>Seasons, holidays and cultural moments that matter in the region.</span></div>
-<div class="t-i"><b>Community, the local way</b><span>Belonging built over time with studios, retailers, events and voices rooted in Benelux communities.</span></div>
-<div class="t-i"><b>Local channels</b><span>The platforms and media that actually reach this audience.</span></div>
-</div>
-</div>
-</div>
-</section>
-
-<section class="band white">
+<section class="band white" id="standard">
 <div class="wrap">
 <p class="k">The European standard</p>
-<h2 class="ttl">Same ideas. <em>A different language.</em></h2>
-<p class="sub">Europe's leading skincare brands speak with more restraint, more substance and a higher visual standard. Here's how we'd translate what works for Clean Skin Club into a language the Benelux trusts.</p>
+<h2 class="ttl">Same product. <em>A different visual language.</em></h2>
+<p class="sub">Clean Skin Club US speaks loud, playful and pink, and it works there. Europe's leading skincare brands speak with calm, real skin and proof. Here's the difference side by side, and how we'd translate it for the Benelux.</p>
+<div class="vs-tabs" role="tablist" aria-label="Compare visual language"><button type="button" role="tab" data-vs="us" aria-selected="true">The US today</button><button type="button" role="tab" data-vs="eu" aria-selected="false">The Benelux standard</button></div>
+<div class="vs" data-show="us">
+<div class="vs-col us">
+<div class="vs-h"><b>The US today</b><span>Loud, playful, pink</span></div>
+<div class="vs-g"><figure><img src="/assets/proposals/clean-skin-club/collab-pink.jpg" alt="A woman in a pink robe holding PINK edition Clean Towels" loading="lazy"></figure><figure><img src="/assets/proposals/clean-skin-club/collab-pink-flatlay.jpg" alt="PINK edition Clean Towels with glitter and stars" loading="lazy"></figure><figure><img src="/assets/proposals/clean-skin-club/insp-skincare.jpg" alt="A bold SKIN CARE graphic with Clean Towels" loading="lazy"></figure><figure><img src="/assets/proposals/clean-skin-club/clubspace.jpg" alt="Clean Skin Club at a nightlife party" loading="lazy"></figure></div>
+<ul class="vs-w"><li>Bubblegum pink and glitter</li><li>Creators and personalities</li><li>Parties, drops and hype</li></ul>
+</div>
+<div class="vs-col eu">
+<div class="vs-h"><b>The Benelux standard</b><span>Calm, honest, proven</span></div>
+<div class="vs-g"><figure><img src="/assets/proposals/clean-skin-club/eu-lab.jpg" alt="Raw ingredients on a sage background" loading="lazy"></figure><figure><img src="/assets/proposals/clean-skin-club/eu-test.jpg" alt="A man applying skincare in a robe, natural light" loading="lazy"></figure><figure><img src="/assets/proposals/clean-skin-club/eu-skin.jpg" alt="Before and after photos of real skin" loading="lazy"></figure><figure><img src="/assets/proposals/clean-skin-club/eu-run.jpg" alt="A running team gathered after a city run" loading="lazy"></figure></div>
+<ul class="vs-w"><li>Sage, clay and natural light</li><li>Real people, real skin</li><li>Ingredients, results and community</li></ul>
+</div>
+</div>
 <div class="tr">
-<div class="tr-h"><span></span><span>What works in the US</span><span>Translated for the Benelux</span></div>
-<div class="tr-r"><b>Community</b><span class="us">Nightlife parties and street giveaways</span><span class="eu">Purpose-led community: running teams, charity runs and nature moments, where Clean Towels belong naturally</span></div>
+<div class="tr-h"><span></span><span>The US today</span><span>Translated for the Benelux</span></div>
+<div class="tr-r"><b>Community</b><span class="us">Nightlife parties and street giveaways</span><span class="eu">Running teams, cycling clubs, studios and nature moments, where Clean Towels belong naturally</span></div>
 <div class="tr-r"><b>Events</b><span class="us">Big, loud, public activations</span><span class="eu">Intimate evenings in studios and stores, with real customers trying the product and sharing honest reactions</span></div>
-<div class="tr-r"><b>Content</b><span class="us">Fast, high-energy trend videos</span><span class="eu">Calm, natural-light routines and real skin over time, shot with restraint and care</span></div>
+<div class="tr-r"><b>Content</b><span class="us">Fast, high-energy trend videos</span><span class="eu">Calm, natural-light routines and real skin over time, in the local languages and native to each country</span></div>
 <div class="tr-r"><b>Credibility</b><span class="us">Hype and personality</span><span class="eu">Science and transparency: the biobased fabric, the clinical results and how the product is made</span></div>
+<div class="tr-r"><b>Marketing</b><span class="us">Paying creators per post</span><span class="eu">Partnerships that keep selling, each one tracked to the sales it drives</span></div>
 <div class="tr-r"><b>Conversion</b><span class="us">Discount codes and urgency</span><span class="eu">Guidance that earns trust, like a skin routine finder, leading straight to cleanskinclub.nl</span></div>
 </div>
-<p class="t-quote" style="margin-top:28px">Considered, credible and beautifully made. That's the standard we'd hold Clean Skin Club Benelux to.</p>
-</div>
-</section>
-
-<section class="band dark">
-<div class="wrap">
-<p class="k">How we think about marketing</p>
-<h2 class="ttl">A following isn't a strategy. <em>Partnerships are.</em></h2>
-<div class="shift">
-<div class="post"><b>Pay per post</b><p>Seen for a day. A flat fee whatever happens. Content from one person, and hard to tell what it sold.</p></div>
-<div class="part"><b>Partnerships that keep selling</b><ul><li>The product in real hands, every week</li><li>Content created by whole communities</li><li>Every partner tracked to the sales it drives</li><li>Demand that builds over time</li></ul></div>
-</div>
+<p class="t-quote" style="margin-top:28px">Less hype. More substance. Partnerships that belong.</p>
+<p class="src">US imagery from Clean Skin Club's own channels. The Benelux column shows reference imagery from European skincare brands, for direction only.</p>
 </div>
 </section>
 
 <section class="band white">
 <div class="wrap">
 <p class="k">How we'd partner with you</p>
-<h2 class="ttl">Two lanes. <em>One partner.</em></h2>
+<h2 class="ttl">Two engines. <em>One partner.</em></h2>
 <p class="sub">Créer Social comes in as your strategic partnerships and advisory partner. Partnerships grow demand. Advisory makes sure the whole ecosystem behind it is ready.</p>
 <div class="lanes">
-<div class="lane l1"><span class="n">Lane 01</span><h3>Strategic partnerships</h3><p>We find, secure and manage the partnerships that put Clean Towels into Benelux routines.</p><ul><li>Community partnerships and community events</li><li>Physical spaces: Pilates and wellness studios, salons, gyms and retailers</li><li>Trusted voices and experts</li><li>Brand collaborations</li><li>A signature Clean Skin Club moment</li></ul></div>
-<div class="lane l2"><span class="n">Lane 02</span><h3>Advisory</h3><p>We advise across the business, the brand and digital, alongside you and your team.</p><ul><li>Regional strategy and positioning, built for the Benelux market</li><li>Creative direction for the brand and campaigns</li><li>Digital marketing advisory, working with your social team</li><li>Making sure partnerships, content and sales connect</li><li>Infrastructure and systems that keep it all on track</li></ul></div>
+<div class="lane l1"><span class="n">Grows demand</span><h3>Partnerships</h3><p>We find, secure and manage the partnerships that put Clean Towels into Benelux routines.</p><ul><li>Community partnerships and community events</li><li>Physical spaces: Pilates and wellness studios, salons, gyms and retailers</li><li>Trusted voices and experts</li><li>Brand collaborations</li><li>A signature Clean Skin Club moment</li></ul></div>
+<div class="lane l2"><span class="n">Readies the whole ecosystem</span><h3>Advisory</h3><p>We advise across the business, the brand and digital, alongside you and your team.</p><ul><li>Regional strategy and positioning, built for the Benelux market</li><li>Creative direction for the brand and campaigns</li><li>Digital marketing advisory, working with your social team</li><li>Making sure partnerships, content and sales connect</li><li>Infrastructure and systems that keep it all on track</li></ul></div>
 </div>
 </div>
 </section>
 
 <section class="band" style="padding-top:110px">
 <div class="wrap">
-<p class="k">Lane 01, up close</p>
+<p class="k">Partnerships, up close</p>
 <h2 class="ttl">Five doors <em>to more revenue.</em></h2>
 <p class="sub">Every idea is built for the Benelux and tied to one goal: more sales on cleanskinclub.nl. These are starting points we'd shape together after the Month 1 audit.</p>
 <div class="doors">
@@ -510,7 +567,7 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 
 <section class="band white">
 <div class="wrap">
-<p class="k">Lane 02, up close</p>
+<p class="k">Advisory, up close</p>
 <h2 class="ttl">A brand world <em>worth following.</em></h2>
 <p class="sub">This page is a small taste of the creative direction we'd bring: clean, editorial and real. We'd shape how Clean Skin Club looks and feels in the Benelux, and advise your team on making the channels a destination.</p>
 <div class="cd">
@@ -518,9 +575,9 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 <figure class="pol"><span class="tape" aria-hidden="true"></span><div class="ph"><img src="/assets/proposals/clean-skin-club/insp-facefiles.jpg" alt="Inspiration: a Face Files folder with skin close-ups" loading="lazy"></div><figcaption>1. the research</figcaption></figure>
 <figure class="pol"><div class="ph"><img src="/assets/proposals/clean-skin-club/insp-notebook.jpg" alt="Inspiration: a notebook page mapping a simple skincare routine" loading="lazy"></div><figcaption>2. the routine</figcaption></figure>
 <figure class="pol"><div class="ph"><img src="/assets/proposals/clean-skin-club/mood-cleanser.jpg" alt="Inspiration: a close-up of a woman with cleanser on her face" loading="lazy"></div><figcaption>3. real skin</figcaption></figure>
-<figure class="pol"><div class="ph"><img src="/assets/proposals/clean-skin-club/insp-skincare.jpg" alt="Inspiration: a bold Skin Care layout with Clean Towels" loading="lazy"></div><figcaption>4. the voice</figcaption></figure>
+<figure class="pol"><div class="ph"><img src="/assets/proposals/clean-skin-club/mood-towel.jpg" alt="A woman with a towel wrapped in her hair, natural light" loading="lazy"></div><figcaption>4. the ritual</figcaption></figure>
 <figure class="pol"><span class="tape" aria-hidden="true"></span><div class="ph"><img src="/assets/proposals/clean-skin-club/event-yoga.jpg" alt="Women on Clean Skin Club mats at a wellness event" loading="lazy"></div><figcaption>5. in community</figcaption></figure>
-<figure class="pol"><div class="ph"><img src="/assets/proposals/clean-skin-club/collab-kitsch.jpg" alt="Clean Towels with Kitsch products on a Clean Skin Club mat" loading="lazy"></div><figcaption>6. side by side</figcaption></figure>
+<figure class="pol"><div class="ph"><img src="/assets/proposals/clean-skin-club/mood-box.jpg" alt="A box of Clean Towels resting in soft foam" loading="lazy"></div><figcaption>6. the product</figcaption></figure>
 </div>
 <div>
 <div class="cd-list">
@@ -532,7 +589,7 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 <p class="note"><b>We advise, your team runs it.</b> We don't manage your social media. We partner with your marketing team, give direction and make sure the whole ecosystem works together.</p>
 </div>
 </div>
-<p class="src">From research to routine to real moments: a mood board of inspiration and Clean Skin Club imagery.</p>
+<p class="src">From research to ritual to real moments: a calmer, editorial direction, closer to the European standard.</p>
 </div>
 </section>
 
@@ -600,9 +657,20 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 <div class="ph2 p1"><span class="when">Month 1</span><h3>Plan</h3><ul><li>Understanding what's already working: your current strategy, team, channels, budget and infrastructure</li><li>Regional strategy: the Benelux customer, channels and moments</li><li>Partnership ideas designed for the Benelux customer</li><li>Partnership plan and creative direction</li></ul></div>
 <div class="ph2 p2"><span class="when">Months 2 to 6</span><h3>Build and grow</h3><ul><li>Securing and managing partnerships across the five doors</li><li>Ongoing advisory on business, brand and digital</li><li>Creative direction alongside your marketing team</li><li>Regular strategy calls and monthly reports</li><li>Doubling down on what sells, and cutting what doesn't</li></ul></div>
 </div>
+<div class="targets">
+<div class="tg-h"><h3>Six-month targets</h3><p>Set together after the Month 1 audit, so they're built on your real numbers.</p></div>
+<div class="tg"><b>Active partners</b><span>Target set in Month 1</span></div>
+<div class="tg"><b>New stockists</b><span>Target set in Month 1</span></div>
+<div class="tg"><b>Partner-driven sales on cleanskinclub.nl</b><span>Target set in Month 1</span></div>
+</div>
 <div class="inv">
-<div class="price"><span class="lbl">The Catapult</span><span class="amt">$6,000 <small>USD per month</small></span><p>Six-month minimum, with the option to renew.</p></div>
+<div class="price"><span class="lbl">The Catapult</span><span class="amt"><span class="money" data-usd="6000" data-bare="1">$6,000</span> <small><span class="ccy">USD</span> <span>per month</span></small></span><p>Six-month minimum, with the option to renew.</p><p class="fx" hidden>Shown in euros at today's approximate exchange rate. Invoiced in USD.</p></div>
 <div class="comm"><i>8%</i><b>On new stockist, retail and wholesale accounts we secure</b><p>A commission on first-year orders from those accounts. We grow when you grow.</p></div>
+</div>
+<p class="alt">The Catapult is the track we recommend, because it's the one that best supports where Clean Skin Club Benelux can go. There are other ways to work together, and we're happy to talk them through on a call.</p>
+<div class="needs">
+<div><h3>What we'd need from you</h3><p>This proposal was built from the outside, without your current numbers, strategy or team in the room. These help us make it precise.</p></div>
+<ul><li>Current sales and channel numbers for the Benelux</li><li>What you've tried so far, and what worked</li><li>Your current stockists and retail partners</li><li>A point person on your team</li><li>An activation budget for partnerships and events, kept separate from our fee</li></ul>
 </div>
 </div>
 </section>
@@ -618,6 +686,18 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 <div class="logos" aria-label="Featured in and partnered with"><img src="/assets/logos/oprah.svg" alt="The Oprah Magazine"><img src="/assets/logos/cosmopolitan.svg" alt="Cosmopolitan"><img src="/assets/logos/teen-vogue.svg" alt="Teen Vogue"><img class="t" src="/assets/logos/refinery29.svg" alt="Refinery29"><img src="/assets/logos/sxsw.svg" alt="SXSW"><img src="/assets/logos/beautycon.svg" alt="Beautycon"><img class="t" src="/assets/logos/everytable.svg" alt="Everytable"></div>
 </div>
 <div class="quote"><p>“You are legitimately a genius. Thank you so much for using your superpowers on me and my career.”</p><span>Kelly Wood, entrepreneur and founder</span></div>
+</div>
+<div class="proof">
+<div><span class="lbl">Our most recent project</span><h3>ERA Coalition fundraiser</h3><p>Créer Social was brought in on partnerships and outreach for the evening.</p></div>
+<div class="pn"><b>$69K</b><span>committed before the event</span></div>
+<div class="pn"><b>$88K</b><span>raised in total</span></div>
+</div>
+<div class="letter">
+<p class="lh">A note from Vashti</p>
+<p>Daan, what drew me to Clean Skin Club is simple: my friends actually use it. It's on most of their counters, and I enjoy it too.</p>
+<p>I'm a builder by nature, and I love seeing people win. I enjoy watching things build, grow and win, and using everything I've learned to support what others are building. What I love most is building infrastructure, community and things with longevity, the kind of work that leaves a legacy.</p>
+<p>I'd love to build that with you in the Benelux.</p>
+<span class="sig">Vashti</span>
 </div>
 </div>
 </section>
@@ -651,6 +731,26 @@ if('IntersectionObserver' in window){
   vids.forEach(v=>vo.observe(v));
   const mo=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');mo.unobserve(e.target)}}),{threshold:.3});mo.observe(meas);
 }else{meas.classList.add('on')}
+}
+</script>
+<script>
+{
+const NL={"A plan for Clean Skin Club Benelux": "Een plan voor Clean Skin Club Benelux", "Clean skin,": "Schone huid,", "everywhere the routine happens.": "overal waar de routine plaatsvindt.", "strategic partnerships + advisory": "strategische partnerships + advies", "How Créer Social would partner with Clean Skin Club to grow revenue in the Benelux: partnerships that drive sales to cleanskinclub.nl, and advisory across the business, the brand and the digital channels that feed it.": "Hoe Créer Social met Clean Skin Club zou samenwerken om de omzet in de Benelux te laten groeien: partnerships die verkoop naar cleanskinclub.nl brengen, en advies over het bedrijf, het merk en de digitale kanalen daarachter.", "Prepared for Daan Sheli by Créer Social · December 2026": "Opgesteld voor Daan Sheli door Créer Social · december 2026", "the routine": "de routine", "the PINK edition": "de PINK-editie", "one clean towel": "één schone towel", "3M+ people use Clean Towels": "3M+ mensen gebruiken Clean Towels", "Rated 4.8 out of 5": "Beoordeeld met 4,8 van 5", "9,000+ reviews": "9.000+ reviews", "Clinically shown results in 6 weeks": "Klinisch aangetoonde resultaten in 6 weken", "The goal": "Het doel", "More revenue on cleanskinclub.nl": "Meer omzet op cleanskinclub.nl", "How": "Hoe", "Strategic partnerships + advisory, built for the Benelux": "Strategische partnerships + advies, gemaakt voor de Benelux", "What you get": "Wat je krijgt", "A plan, partners secured and managed, creative direction and monthly sales reports": "Een plan, partners binnengehaald en beheerd, creatieve richting en maandelijkse salesrapportages", "Investment": "Investering", "/ month, six-month minimum": "/ maand, minimaal zes maanden", "Book a call": "Plan een gesprek", "What we see": "Wat we zien", "The brand is built for partnerships.": "Het merk is gemaakt voor partnerships.", "The US proves it.": "De VS bewijst het.", "Nightlife, street moments, real voices and content that teaches. When partnerships lead, Clean Skin Club comes alive. The Benelux deserves its own version, designed for its own people.": "Nachtleven, straatmomenten, echte stemmen en content die iets leert. Als partnerships leiden, komt Clean Skin Club tot leven. De Benelux verdient een eigen versie, ontworpen voor de eigen mensen.", "Community": "Community", "A nightlife partnership, where the product meets the moment.": "Een partnership in het nachtleven, waar het product het moment ontmoet.", "Experience": "Beleving", "The Clean Towels truck": "De Clean Towels-truck", "Trial in people's hands, right where they are.": "Het product in handen van mensen, precies waar ze zijn.", "Real voices": "Echte stemmen", "Street interviews": "Straatinterviews", "Real reactions that turn into content.": "Echte reacties die content worden.", "Education": "Educatie", "What's on your towel": "Wat zit er op je handdoek", "Content that teaches why the product matters.": "Content die laat zien waarom het product ertoe doet.", "a wellness morning": "een wellnessochtend", "with Kitsch": "met Kitsch", "a room built for the brand": "een ruimte gebouwd voor het merk", "Images and video from Clean Skin Club's own channels. Global figures from Clean Skin Club's published brand claims.": "Beeld en video van de eigen kanalen van Clean Skin Club. Wereldwijde cijfers uit de gepubliceerde merkclaims van Clean Skin Club.", "The opportunity": "De kans", "Not a copy.": "Geen kopie.", "Made for the Benelux.": "Gemaakt voor de Benelux.", "Clean Towels are a habit product. Once someone tries one, they rarely go back. So growth comes from trial in the right places, recommended by the right people.": "Clean Towels zijn een gewoonteproduct. Wie het eenmaal probeert, gaat zelden terug. Groei komt dus van proberen op de juiste plekken, aangeraden door de juiste mensen.", "What the US shows": "Wat de VS laat zien", "The brand fits partnerships": "Het merk past bij partnerships", "People respond to Clean Skin Club in real moments": "Mensen reageren op Clean Skin Club in echte momenten", "Community, collaborations and expert voices all work": "Community, samenwerkingen en experts werken allemaal", "Proof the product shines when it's in people's hands": "Bewijs dat het product schittert in handen van mensen", "What the Benelux needs": "Wat de Benelux nodig heeft", "Its own playbook": "Een eigen playbook", "A different customer, culture and rhythm, so the partnerships are designed from scratch": "Een andere klant, cultuur en ritme, dus de partnerships worden vanaf nul ontworpen", "Local studios, retailers and spaces where your customer already goes": "Lokale studio's, retailers en plekken waar je klant al komt", "A young local audience with lots of room to grow": "Een jong lokaal publiek met veel ruimte om te groeien", "The European standard": "De Europese standaard", "Same product.": "Hetzelfde product.", "A different visual language.": "Een andere beeldtaal.", "Clean Skin Club US speaks loud, playful and pink, and it works there. Europe's leading skincare brands speak with calm, real skin and proof. Here's the difference side by side, and how we'd translate it for the Benelux.": "Clean Skin Club US is luid, speels en roze, en dat werkt daar. De toonaangevende Europese skincaremerken spreken met rust, echte huid en bewijs. Hier zie je het verschil naast elkaar, en hoe wij het voor de Benelux zouden vertalen.", "The US today": "De VS nu", "The Benelux standard": "De Benelux-standaard", "Loud, playful, pink": "Luid, speels, roze", "Bubblegum pink and glitter": "Kauwgomroze en glitter", "Creators and personalities": "Creators en persoonlijkheden", "Parties, drops and hype": "Feesten, drops en hype", "Calm, honest, proven": "Rustig, eerlijk, bewezen", "Sage, clay and natural light": "Salie, klei en daglicht", "Real people, real skin": "Echte mensen, echte huid", "Ingredients, results and community": "Ingrediënten, resultaten en community", "Translated for the Benelux": "Vertaald voor de Benelux", "Nightlife parties and street giveaways": "Feesten in het nachtleven en weggeefacties op straat", "Running teams, cycling clubs, studios and nature moments, where Clean Towels belong naturally": "Hardloopteams, fietsclubs, studio's en momenten in de natuur, waar Clean Towels vanzelf thuishoren", "Events": "Events", "Big, loud, public activations": "Grote, luide, publieke activaties", "Intimate evenings in studios and stores, with real customers trying the product and sharing honest reactions": "Intieme avonden in studio's en winkels, met echte klanten die het product proberen en eerlijk reageren", "Content": "Content", "Fast, high-energy trend videos": "Snelle trendvideo's vol energie", "Credibility": "Geloofwaardigheid", "Hype and personality": "Hype en persoonlijkheid", "Science and transparency: the biobased fabric, the clinical results and how the product is made": "Wetenschap en transparantie: de biobased stof, de klinische resultaten en hoe het product wordt gemaakt", "Marketing": "Marketing", "Paying creators per post": "Creators betalen per post", "Partnerships that keep selling, each one tracked to the sales it drives": "Partnerships die blijven verkopen, elk gekoppeld aan de verkoop die het oplevert", "Conversion": "Conversie", "Discount codes and urgency": "Kortingscodes en urgentie", "Guidance that earns trust, like a skin routine finder, leading straight to cleanskinclub.nl": "Advies dat vertrouwen wint, zoals een huidroutine-finder, rechtstreeks naar cleanskinclub.nl", "Less hype. More substance. Partnerships that belong.": "Minder hype. Meer inhoud. Partnerships die kloppen.", "US imagery from Clean Skin Club's own channels. The Benelux column shows reference imagery from European skincare brands, for direction only.": "Beeld uit de VS van de eigen kanalen van Clean Skin Club. De Benelux-kolom toont referentiebeeld van Europese skincaremerken, alleen ter inspiratie.", "How we'd partner with you": "Hoe we met je zouden samenwerken", "Two engines.": "Twee motoren.", "One partner.": "Eén partner.", "Créer Social comes in as your strategic partnerships and advisory partner. Partnerships grow demand. Advisory makes sure the whole ecosystem behind it is ready.": "Créer Social komt aan boord als je partner voor strategische partnerships en advies. Partnerships laten de vraag groeien. Advies zorgt dat het hele ecosysteem erachter klaar is.", "Grows demand": "Laat de vraag groeien", "Partnerships": "Partnerships", "We find, secure and manage the partnerships that put Clean Towels into Benelux routines.": "We vinden, sluiten en beheren de partnerships die Clean Towels in Benelux-routines brengen.", "Community partnerships and community events": "Community-partnerships en community-events", "Physical spaces: Pilates and wellness studios, salons, gyms and retailers": "Fysieke plekken: pilates- en wellnessstudio's, salons, sportscholen en retailers", "Trusted voices and experts": "Betrouwbare stemmen en experts", "Brand collaborations": "Merksamenwerkingen", "A signature Clean Skin Club moment": "Een kenmerkend Clean Skin Club-moment", "Readies the whole ecosystem": "Maakt het hele ecosysteem klaar", "Advisory": "Advies", "We advise across the business, the brand and digital, alongside you and your team.": "We adviseren over het bedrijf, het merk en digitaal, samen met jou en je team.", "Regional strategy and positioning, built for the Benelux market": "Regionale strategie en positionering, gemaakt voor de Benelux-markt", "Creative direction for the brand and campaigns": "Creatieve richting voor het merk en campagnes", "Digital marketing advisory, working with your social team": "Advies over digitale marketing, samen met je socialteam", "Making sure partnerships, content and sales connect": "Zorgen dat partnerships, content en verkoop op elkaar aansluiten", "Infrastructure and systems that keep it all on track": "Infrastructuur en systemen die alles op koers houden", "Partnerships, up close": "Partnerships, van dichtbij", "Five doors": "Vijf deuren", "to more revenue.": "naar meer omzet.", "Every idea is built for the Benelux and tied to one goal: more sales on cleanskinclub.nl. These are starting points we'd shape together after the Month 1 audit.": "Elk idee is gemaakt voor de Benelux en gekoppeld aan één doel: meer verkoop op cleanskinclub.nl. Dit zijn startpunten die we samen vormgeven na de audit in maand 1.", "Cycling is daily life in the Benelux. Clean Towels become the fresh-face moment for cycling communities and commuter clubs, with a partner code for every ride.": "Fietsen is het dagelijks leven in de Benelux. Clean Towels worden het frisse-gezicht-moment voor fietscommunity's en forenzenclubs, met een partnercode voor elke rit.", "→ First orders on cleanskinclub.nl": "→ Eerste bestellingen op cleanskinclub.nl", "Revenue lever 01": "Omzethefboom 01", "New customers": "Nieuwe klanten", "Tap to open": "Tik om te openen", "Clean Towels built into the after-class routine at boutique Pilates, reformer and yoga studios. Studios reorder, members buy for home.": "Clean Towels als vast onderdeel van de routine na de les bij boutique pilates-, reformer- en yogastudio's. Studio's bestellen bij, leden kopen voor thuis.", "→ Wholesale reorders + home purchases": "→ Groothandelsherbestellingen + aankopen voor thuis", "Revenue lever 02": "Omzethefboom 02", "Recurring orders": "Terugkerende bestellingen", "Placement in the region's sauna, spa and wellness culture, plus design-led concept stores where skincare already sells.": "Plaatsing in de sauna-, spa- en wellnesscultuur van de regio, plus design-conceptstores waar skincare al verkoopt.", "→ New retail and wholesale accounts": "→ Nieuwe retail- en groothandelsaccounts", "Revenue lever 03": "Omzethefboom 03", "New stockists": "Nieuwe verkooppunten", "Local dermatologists and skin experts sharing honest education. In the Benelux, trust converts better than hype.": "Lokale dermatologen en huidexperts die eerlijke kennis delen. In de Benelux converteert vertrouwen beter dan hype.", "→ More site visitors who buy": "→ Meer bezoekers die kopen", "Revenue lever 04": "Omzethefboom 04", "Higher conversion": "Hogere conversie", "Community moments and partner offers that turn a first try into a routine, and a routine into repeat orders.": "Community-momenten en partneraanbiedingen die een eerste keer omzetten in een routine, en een routine in herhaalaankopen.", "→ Repeat orders and higher lifetime value": "→ Herhaalaankopen en een hogere klantwaarde", "Revenue lever 05": "Omzethefboom 05", "Repeat buyers": "Terugkerende kopers", "Tap any door to open it.": "Tik op een deur om hem te openen.", "Communities, studios, experts, stores": "Community's, studio's, experts, winkels", "Your channels": "Jouw kanalen", "Benelux Instagram, content, local press": "Benelux-Instagram, content, lokale pers", "Every code and link points here": "Elke code en link wijst hierheen", "Sales": "Verkoop", "Tracked by partner, every month": "Per partner gemeten, elke maand", "Advisory, up close": "Advies, van dichtbij", "A brand world": "Een merkwereld", "worth following.": "die het volgen waard is.", "This page is a small taste of the creative direction we'd bring: clean, editorial and real. We'd shape how Clean Skin Club looks and feels in the Benelux, and advise your team on making the channels a destination.": "Deze pagina is een voorproefje van de creatieve richting die we zouden meebrengen: clean, redactioneel en echt. We bepalen mee hoe Clean Skin Club eruitziet en voelt in de Benelux, en adviseren je team om de kanalen een bestemming te maken.", "1. the research": "1. het onderzoek", "2. the routine": "2. de routine", "3. real skin": "3. echte huid", "4. the ritual": "4. het ritueel", "5. in community": "5. in community", "6. the product": "6. het product", "Creative direction": "Creatieve richting", "The look, feel and story of Clean Skin Club Benelux, across campaigns, partnerships and moments.": "De look, feel en het verhaal van Clean Skin Club Benelux, in campagnes, partnerships en momenten.", "Channel direction": "Richting voor kanalen", "A clear direction for the Benelux Instagram and digital channels, so they feel as alive as the brand.": "Een heldere richting voor de Benelux-Instagram en digitale kanalen, zodat ze net zo levendig voelen als het merk.", "Content concepts": "Contentconcepten", "Ideas your team can shoot and run, tied to every partnership so nothing feels random.": "Ideeën die je team kan opnemen en publiceren, gekoppeld aan elke partnership zodat niets willekeurig voelt.", "Digital marketing advisory": "Advies over digitale marketing", "How content, partnerships and paid efforts work together to drive sales.": "Hoe content, partnerships en betaalde inzet samenwerken om verkoop te stimuleren.", "We advise, your team runs it.": "Wij adviseren, jouw team voert uit.", "We don't manage your social media. We partner with your marketing team, give direction and make sure the whole ecosystem works together.": "We beheren je social media niet. We werken samen met je marketingteam, geven richting en zorgen dat het hele ecosysteem samenwerkt.", "From research to ritual to real moments: a calmer, editorial direction, closer to the European standard.": "Van onderzoek naar ritueel naar echte momenten: een rustigere, redactionele richting, dichter bij de Europese standaard.", "A wide net": "Een breed netwerk", "Based in LA.": "Gevestigd in LA.", "Connected in Europe.": "Verbonden in Europa.", "For every client, we bring in partners chosen specifically for them. For Clean Skin Club, that means our network in Los Angeles and partners already based in Europe, while the work on the ground stays local.": "Voor elke klant brengen we partners in die speciaal voor hen zijn gekozen. Voor Clean Skin Club betekent dat ons netwerk in Los Angeles en partners die al in Europa zitten, terwijl het werk ter plekke lokaal blijft.", "Trusted voices with global reach": "Betrouwbare stemmen met wereldwijd bereik", "LA is home to the voices that shape beauty and wellness worldwide, with audiences well beyond the US, including Europe.": "LA is de thuisbasis van de stemmen die beauty en wellness wereldwijd vormen, met een publiek ver buiten de VS, ook in Europa.", "A community we've already built": "Een community die we al hebben opgebouwd", "Créer's own community of founders, creatives and trusted voices, built in person.": "Créers eigen community van founders, creatives en betrouwbare stemmen, persoonlijk opgebouwd.", "Partners already in Europe": "Partners die al in Europa zitten", "Partners and voices in our network who are based in Europe, ready to be introduced to Clean Skin Club.": "Partners en stemmen in ons netwerk die in Europa wonen, klaar om aan Clean Skin Club te worden voorgesteld.", "Local where it counts": "Lokaal waar het telt", "Benelux partnerships run on the ground with local partners, under our strategy and direction.": "Benelux-partnerships worden ter plekke uitgevoerd met lokale partners, onder onze strategie en regie.", "Your afternoon is our morning.": "Jouw middag is onze ochtend.", "The highlighted window is when both teams are at work, so calls happen in real time. Everything else keeps moving while you sleep.": "In het gemarkeerde venster werken beide teams, dus gesprekken gebeuren live. Al het andere loopt door terwijl jij slaapt.", "✈ And we travel for key launches and moments.": "✈ En we reizen voor belangrijke lanceringen en momenten.", "What you receive": "Wat je krijgt", "With Créer": "Met Créer", "as your partner.": "als je partner.", "More first orders": "Meer eerste bestellingen", "New customers reaching cleanskinclub.nl through partners they already trust.": "Nieuwe klanten die via partners die ze al vertrouwen op cleanskinclub.nl komen.", "More places selling": "Meer verkooppunten", "New studios, salons and retailers stocking and reordering.": "Nieuwe studio's, salons en retailers die inkopen en bijbestellen.", "More repeat revenue": "Meer terugkerende omzet", "Habit-building partnerships that turn first orders into repeat orders.": "Partnerships die gewoontes bouwen en eerste bestellingen omzetten in herhaalaankopen.", "Channels that convert": "Kanalen die converteren", "Instagram and content that send the right people to cleanskinclub.nl, ready to buy.": "Instagram en content die de juiste mensen naar cleanskinclub.nl sturen, klaar om te kopen.", "A clear plan": "Een helder plan", "A Month 1 audit of your team, channels, budget and infrastructure, and a partnership plan for the Benelux.": "Een audit in maand 1 van je team, kanalen, budget en infrastructuur, en een partnershipplan voor de Benelux.", "Partnerships, handled": "Partnerships, geregeld", "The right partners brought in for you, from our network in LA and Europe, with outreach, negotiation and ongoing management.": "De juiste partners voor je binnengehaald, uit ons netwerk in LA en Europa, met outreach, onderhandeling en doorlopend beheer.", "A strategic advisor": "Een strategisch adviseur", "Regular strategy calls on the business, the brand and what to do next.": "Regelmatige strategiegesprekken over het bedrijf, het merk en de volgende stappen.", "Direction for campaigns, content and the Benelux channels, alongside your team.": "Richting voor campagnes, content en de Benelux-kanalen, samen met je team.", "Systems that keep it on track": "Systemen die alles op koers houden", "Custom tracking for every partner, deliverable and result, built by our team.": "Maatwerk-tracking voor elke partner, deliverable en elk resultaat, gebouwd door ons team.", "Monthly reports tied to sales": "Maandrapportages gekoppeld aan verkoop", "Clear numbers on what's working, so you know where to put more.": "Heldere cijfers over wat werkt, zodat je weet waar je meer in moet steken.", "Measured in revenue.": "Gemeten in omzet.", "Every partner gets its own code or link to cleanskinclub.nl, so you see exactly which partnerships drive sales, and we put more behind what makes money.": "Elke partner krijgt een eigen code of link naar cleanskinclub.nl, zodat je precies ziet welke partnerships verkopen, en wij zetten meer in op wat geld oplevert.", "Community partner": "Community-partner", "Studio partner": "Studiopartner", "Trusted voice": "Betrouwbare stem", "Brand collaboration": "Merksamenwerking", "Example layout only. Real figures are reported monthly once partnerships are live.": "Alleen een voorbeeldopmaak. Echte cijfers worden maandelijks gerapporteerd zodra partnerships live zijn.", "How we'd work together": "Hoe we zouden samenwerken", "The Catapult.": "The Catapult.", "Advisory and partnerships.": "Advies en partnerships.", "Month 1": "Maand 1", "Plan": "Plan", "Understanding what's already working: your current strategy, team, channels, budget and infrastructure": "Begrijpen wat al werkt: je huidige strategie, team, kanalen, budget en infrastructuur", "Regional strategy: the Benelux customer, channels and moments": "Regionale strategie: de Benelux-klant, kanalen en momenten", "Partnership ideas designed for the Benelux customer": "Partnershipideeën ontworpen voor de Benelux-klant", "Partnership plan and creative direction": "Partnershipplan en creatieve richting", "Months 2 to 6": "Maand 2 tot 6", "Build and grow": "Bouwen en groeien", "Securing and managing partnerships across the five doors": "Partnerships sluiten en beheren via de vijf deuren", "Ongoing advisory on business, brand and digital": "Doorlopend advies over bedrijf, merk en digitaal", "Creative direction alongside your marketing team": "Creatieve richting samen met je marketingteam", "Regular strategy calls and monthly reports": "Regelmatige strategiegesprekken en maandrapportages", "Doubling down on what sells, and cutting what doesn't": "Meer inzetten op wat verkoopt, en schrappen wat dat niet doet", "Six-month targets": "Doelen voor zes maanden", "Set together after the Month 1 audit, so they're built on your real numbers.": "Samen bepaald na de audit in maand 1, zodat ze op je echte cijfers zijn gebaseerd.", "Active partners": "Actieve partners", "Target set in Month 1": "Doel bepaald in maand 1", "Partner-driven sales on cleanskinclub.nl": "Verkoop via partners op cleanskinclub.nl", "per month": "per maand", "Six-month minimum, with the option to renew.": "Minimaal zes maanden, met de optie om te verlengen.", "Shown in euros at today's approximate exchange rate. Invoiced in USD.": "Getoond in euro's tegen de huidige wisselkoers, bij benadering. Gefactureerd in USD.", "On new stockist, retail and wholesale accounts we secure": "Op nieuwe verkooppunten, retail- en groothandelsaccounts die wij binnenhalen", "A commission on first-year orders from those accounts. We grow when you grow.": "Een commissie op de bestellingen van die accounts in het eerste jaar. Wij groeien als jij groeit.", "The Catapult is the track we recommend, because it's the one that best supports where Clean Skin Club Benelux can go. There are other ways to work together, and we're happy to talk them through on a call.": "The Catapult is het traject dat we aanraden, omdat het Clean Skin Club Benelux het beste ondersteunt in waar het naartoe kan. Er zijn ook andere manieren om samen te werken, en die bespreken we graag in een gesprek.", "What we'd need from you": "Wat we van je nodig hebben", "This proposal was built from the outside, without your current numbers, strategy or team in the room. These help us make it precise.": "Dit voorstel is van buitenaf gemaakt, zonder je huidige cijfers, strategie of team erbij. Hiermee maken we het precies.", "Current sales and channel numbers for the Benelux": "Huidige verkoop- en kanaalcijfers voor de Benelux", "What you've tried so far, and what worked": "Wat je tot nu toe hebt geprobeerd, en wat werkte", "Your current stockists and retail partners": "Je huidige verkooppunten en retailpartners", "A point person on your team": "Een vast aanspreekpunt in je team", "An activation budget for partnerships and events, kept separate from our fee": "Een activatiebudget voor partnerships en events, los van onze fee", "Who you'd be partnering with": "Met wie je samenwerkt", "We see what belongs together,": "We zien wat bij elkaar hoort,", "and build the partnership.": "en bouwen de partnership.", "Créer Social is a strategic partnerships and advisory firm in Los Angeles, working with founders and brands from early stage to companies doing $100M+ a year.": "Créer Social is een bureau voor strategische partnerships en advies in Los Angeles, dat werkt met founders en merken, van startende bedrijven tot bedrijven met $100M+ omzet per jaar.", "Our founder, Vashti, worked at top luxury fashion houses including Salvatore Ferragamo, then built her own label with no outside investors, growing it through wholesale and retail partnerships to Oprah's Favorite Things.": "Onze oprichter, Vashti, werkte bij toonaangevende luxe modehuizen, waaronder Salvatore Ferragamo, en bouwde daarna haar eigen label zonder externe investeerders, via groothandel- en retailpartnerships tot aan Oprah's Favorite Things.", "“You are legitimately a genius. Thank you so much for using your superpowers on me and my career.”": "“Je bent echt een genie. Heel erg bedankt dat je je superkrachten hebt ingezet voor mij en mijn carrière.”", "Kelly Wood, entrepreneur and founder": "Kelly Wood, ondernemer en oprichter", "Our most recent project": "Ons meest recente project", "ERA Coalition fundraiser": "Fundraiser van de ERA Coalition", "Créer Social was brought in on partnerships and outreach for the evening.": "Créer Social werd ingeschakeld voor partnerships en outreach voor de avond.", "committed before the event": "toegezegd vóór het event", "raised in total": "in totaal opgehaald", "A note from Vashti": "Een woordje van Vashti", "Daan, what drew me to Clean Skin Club is simple: my friends actually use it. It's on most of their counters, and I enjoy it too.": "Daan, wat me aantrok in Clean Skin Club is simpel: mijn vriendinnen gebruiken het echt. Het staat bij de meesten op het aanrecht, en ik gebruik het zelf ook graag.", "I'm a builder by nature, and I love seeing people win. I enjoy watching things build, grow and win, and using everything I've learned to support what others are building. What I love most is building infrastructure, community and things with longevity, the kind of work that leaves a legacy.": "Ik ben van nature een bouwer, en ik zie mensen graag winnen. Ik vind het mooi om dingen te zien bouwen, groeien en winnen, en alles wat ik heb geleerd in te zetten voor wat anderen bouwen. Het liefst bouw ik infrastructuur, community en dingen die blijven, werk dat een nalatenschap achterlaat.", "I'd love to build that with you in the Benelux.": "Dat zou ik graag met jou bouwen in de Benelux.", "Let's make it": "Laten we er", "a routine.": "een routine van maken.", "1. Review": "1. Bekijken", "Look this over and share any questions.": "Lees dit door en deel je vragen.", "2. Book a call": "2. Plan een gesprek", "A call to hear what you're doing today and walk through the specifics for Clean Skin Club Benelux.": "Een gesprek om te horen wat je nu doet en de details voor Clean Skin Club Benelux door te nemen.", "3. Start": "3. Start", "Month 1 begins within a week of signing.": "Maand 1 begint binnen een week na ondertekening.", "Book a call with Vashti": "Plan een gesprek met Vashti", "Email instead": "Liever mailen", "Prepared for Clean Skin Club Benelux": "Opgesteld voor Clean Skin Club Benelux", "Community events and moments built for life in the Netherlands, Belgium and Luxembourg": "Community-events en momenten voor het leven in Nederland, België en Luxemburg", "Calm, natural-light routines and real skin over time, in the local languages and native to each country": "Rustige routines in daglicht en echte huid over tijd, in de lokale talen en eigen aan elk land"};
+const RATE_FALLBACK=0.86;
+let lang='en',cur='usd',rate=RATE_FALLBACK;
+const nodes=[];
+const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;
+while(n=w.nextNode()){if(n.parentElement.closest('script,style,.money,.ccy,.seg'))continue;const k=n.nodeValue.replace(/\s+/g,' ').trim();if(NL[k])nodes.push([n,n.nodeValue,n.nodeValue.replace(k,NL[k])])}
+function fmt(v){return new Intl.NumberFormat(lang==='nl'?'nl-NL':'en-US',{maximumFractionDigits:0}).format(v)}
+function money(){document.querySelectorAll('.money').forEach(m=>{const u=+m.dataset.usd,bare=m.dataset.bare;if(cur==='usd'){m.textContent='$'+fmt(u)+(bare?'':' USD')}else{const e=Math.round(u*rate/50)*50;m.textContent='≈ €'+fmt(e)+(bare?'':' EUR')}});
+ document.querySelectorAll('.ccy').forEach(c=>c.textContent=cur==='usd'?'USD':'EUR');document.querySelectorAll('.fx').forEach(f=>f.hidden=cur==='usd')}
+function apply(){nodes.forEach(([n,en,nl])=>n.nodeValue=lang==='nl'?nl:en);document.documentElement.lang=lang;
+ document.querySelectorAll('.seg button').forEach(b=>b.setAttribute('aria-pressed',(b.dataset.g==='lang'?lang:cur)===b.dataset.v));money();
+ const u=new URL(location);lang==='nl'?u.searchParams.set('lang','nl'):u.searchParams.delete('lang');cur==='eur'?u.searchParams.set('cur','eur'):u.searchParams.delete('cur');history.replaceState(null,'',u)}
+document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',()=>{if(b.dataset.g==='lang')lang=b.dataset.v;else cur=b.dataset.v;apply()}));
+const q=new URLSearchParams(location.search);if(q.get('lang')==='nl')lang='nl';if(q.get('cur')==='eur')cur='eur';apply();
+fetch('https://api.frankfurter.app/latest?from=USD&to=EUR').then(r=>r.json()).then(d=>{if(d&&d.rates&&d.rates.EUR){rate=d.rates.EUR;money()}}).catch(()=>{});
+const vs=document.querySelector('.vs');document.querySelectorAll('.vs-tabs button').forEach(b=>b.addEventListener('click',()=>{vs.dataset.show=b.dataset.vs;document.querySelectorAll('.vs-tabs button').forEach(x=>x.setAttribute('aria-selected',x===b))}));
 }
 </script>
 </body>
