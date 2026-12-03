@@ -324,6 +324,16 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 .path>i{align-self:center;font-style:normal;font-family:var(--display);font-weight:800;color:var(--navy)}
 @media (max-width:900px){.path{flex-direction:column}.path>i{transform:rotate(90deg);align-self:center}}
 @media (max-width:640px){.doors .door{flex:0 0 76%;aspect-ratio:3/4.6}.door .back{padding:26% 16px 18px 20%}.door .back b{font-size:17px}.door .back span{font-size:14px}}
+
+.tr{margin-top:48px;border-top:2px solid var(--ink)}
+.tr-h,.tr-r{display:grid;grid-template-columns:.7fr 1fr 1.5fr;gap:24px;align-items:start}
+.tr-h{padding:14px 0;font-family:var(--display);font-weight:700;font-size:13px;color:var(--mute)}
+.tr-h span:last-child{color:var(--navy)}
+.tr-r{padding:22px 0;border-top:1px solid var(--line)}
+.tr-r b{font-family:var(--display);font-weight:800;font-size:19px;text-transform:uppercase;letter-spacing:-.02em}
+.tr-r .us{color:var(--mute);font-size:16px}
+.tr-r .eu{font-size:17px;line-height:1.5;padding-left:16px;border-left:3px solid var(--blue)}
+@media (max-width:760px){.tr-h{display:none}.tr-r{grid-template-columns:minmax(0,1fr);gap:8px}.tr-r .us::before{content:"In the US: ";font-family:var(--display);font-weight:700;font-size:13px}.tr-r .eu{padding-left:12px}}
 </style>
 </head>
 <body>
@@ -402,6 +412,23 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 <div class="t-i"><b>Local channels</b><span>The platforms and media that actually reach this audience.</span></div>
 </div>
 </div>
+</div>
+</section>
+
+<section class="band white">
+<div class="wrap">
+<p class="k">The European standard</p>
+<h2 class="ttl">Same ideas. <em>A different language.</em></h2>
+<p class="sub">Europe's leading skincare brands speak with more restraint, more substance and a higher visual standard. Here's how we'd translate what works for Clean Skin Club into a language the Benelux trusts.</p>
+<div class="tr">
+<div class="tr-h"><span></span><span>What works in the US</span><span>Translated for the Benelux</span></div>
+<div class="tr-r"><b>Community</b><span class="us">Nightlife parties and street giveaways</span><span class="eu">Purpose-led community: running teams, charity runs and nature moments, where Clean Towels belong naturally</span></div>
+<div class="tr-r"><b>Events</b><span class="us">Big, loud, public activations</span><span class="eu">Intimate evenings in studios and stores, with real customers trying the product and sharing honest reactions</span></div>
+<div class="tr-r"><b>Content</b><span class="us">Fast, high-energy trend videos</span><span class="eu">Calm, natural-light routines and real skin over time, shot with restraint and care</span></div>
+<div class="tr-r"><b>Credibility</b><span class="us">Hype and personality</span><span class="eu">Science and transparency: the biobased fabric, the clinical results and how the product is made</span></div>
+<div class="tr-r"><b>Conversion</b><span class="us">Discount codes and urgency</span><span class="eu">Guidance that earns trust, like a skin routine finder, leading straight to cleanskinclub.nl</span></div>
+</div>
+<p class="t-quote" style="margin-top:28px">Considered, credible and beautifully made. That's the standard we'd hold Clean Skin Club Benelux to.</p>
 </div>
 </section>
 
