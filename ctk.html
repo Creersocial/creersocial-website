@@ -1,0 +1,693 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CTK/INSURICA × Créer Social</title>
+<meta name="description" content="Ideas for CTK/INSURICA, prepared by Créer Social.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#EAE4DA">
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800;900&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap">
+<style>
+/*
+IDEA: a founder's desktop. Faithful UI moments (a Mac desktop with Preview windows, a search bar, a context menu,
+an AirDrop request, Windows Notepad, notifications, an iPhone invite) and print moments (a handwritten wall calendar,
+a vintage print ad, an archive folder), all in Créer's fonts and colours.
+*/
+@font-face{font-family:"Zeppelin";src:url("/assets/fonts/zeppelin-script.woff2") format("woff2");font-display:swap}
+:root{--ink:#1D1D1B;--shell:#EAE4DA;--paper:#F4F0E8;--tea:#245E55;--tan:#ED773C;--mus:#EAC119;--pink:#EAA7C7;--blue:#B0C4DE;--lav:#808BC5;--red:#C63F3E;--mute:#5F5A52;--line:rgba(29,29,27,.13);--display:"Poppins",Arial,sans-serif;--body:"PT Serif",Georgia,serif;--hand:"Zeppelin","Segoe Script",cursive;--mac:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Helvetica,Arial,sans-serif;--win:"Segoe UI",Tahoma,Arial,sans-serif;--mono:Consolas,"Lucida Console","Courier New",monospace}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--shell);color:var(--ink);font:18px/1.6 var(--body);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
+.k{font-family:var(--display);font-weight:700;font-size:13px;letter-spacing:.04em;margin:0 0 14px;display:inline-flex;align-items:center;gap:10px;color:var(--tea)}
+.k::before{content:"";width:22px;height:2px;background:currentColor}
+.dark .k{color:var(--mus)}
+.ttl{font-weight:900;font-size:clamp(38px,6vw,80px);line-height:.94;letter-spacing:-.05em;text-transform:uppercase}
+.ttl em{font-family:var(--body);font-style:italic;font-weight:400;letter-spacing:-.02em;text-transform:none;color:var(--tea)}
+.dark .ttl em{color:var(--mus)}
+.sub{font-size:20px;color:var(--mute);max-width:36em;margin:22px 0 0}
+.dark .sub{color:rgba(234,228,218,.78)}
+.hand{font-family:var(--hand);text-transform:lowercase;font-weight:400;line-height:1.1}
+.band{padding:120px 0;position:relative;overflow:clip}
+.dark{background:var(--ink);color:var(--shell)}
+.white{background:#fff}
+.btn{display:inline-block;font-family:var(--display);font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;padding:17px 28px;border-radius:999px;background:var(--ink);color:var(--shell)}
+.btn.alt{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+:focus-visible{outline:2px solid var(--tan);outline-offset:3px}
+
+.mw{background:#fff;border-radius:10px;box-shadow:0 0 0 .5px rgba(0,0,0,.25),0 1px 1px rgba(0,0,0,.08),0 22px 50px rgba(0,0,0,.25);overflow:hidden;font-family:var(--mac)}
+.mw-bar{height:28px;display:flex;align-items:center;gap:8px;padding:0 10px;background:linear-gradient(#ECECEC,#E2E2E2);border-bottom:.5px solid rgba(0,0,0,.18);font-size:12px;color:#4a4a4a;position:relative}
+.mw-bar i{width:11px;height:11px;border-radius:50%;background:#D4D4D4;box-shadow:inset 0 0 0 .5px rgba(0,0,0,.18);flex:none}
+.mw-bar.live i:nth-child(1){background:#FF5F57}.mw-bar.live i:nth-child(2){background:#FEBC2E}.mw-bar.live i:nth-child(3){background:#28C840}
+.mw-bar span{position:absolute;left:0;right:0;text-align:center;pointer-events:none;font-weight:500}
+
+.np{border:1px solid #6E8FAF;border-radius:7px 7px 3px 3px;background:linear-gradient(#C8DDF2,#B5CDE8 40%,#A8C3E2);padding:0 6px 6px;box-shadow:0 0 0 1px rgba(255,255,255,.55) inset,0 18px 40px rgba(29,29,27,.22);font-family:var(--win)}
+.np-t{height:30px;display:flex;align-items:center;gap:7px;padding-left:4px;font-size:12.5px;color:#1a1a1a;white-space:nowrap;overflow:hidden}
+.np-t .ic{width:16px;height:16px;border-radius:2px;background:linear-gradient(135deg,#E9F6FF,#9FD3F2);border:1px solid #6A9AB8;flex:none}
+.np-t .ctl{margin-left:auto;display:flex;align-self:flex-start;flex:none}
+.np-t .ctl span{width:27px;height:19px;border:1px solid #6B84A0;border-top:0;display:grid;place-items:center;background:linear-gradient(#E8F1FA,#C4D6EA 45%,#AFC6E0 50%,#C9DBEE);font-size:10px;color:#1b2d44}
+.np-t .ctl span:first-child{border-radius:0 0 0 5px}
+.np-t .ctl span:last-child{width:46px;border-radius:0 0 5px 0;background:linear-gradient(#EBA99B,#D4573E 45%,#C2391F 50%,#D86C52);color:#fff;font-weight:700;font-size:12px;border-color:#7A2A1C}
+.np-in{background:#fff;border:1px solid #7D95B0}
+.np-m{display:flex;gap:16px;padding:3px 8px;font-size:12px;background:linear-gradient(#F6F9FD,#E3EAF4);border-bottom:1px solid #C9D3E0;color:#111}
+.np-b{display:grid;grid-template-columns:1fr 17px}
+.np-txt{font-family:var(--mono);font-size:15px;line-height:1.7;white-space:pre-wrap;padding:12px 14px;color:#111;min-height:160px}
+.np-sb{background:linear-gradient(90deg,#E8E8E8,#F4F4F4);border-left:1px solid #E0E0E0;display:flex;flex-direction:column;justify-content:space-between;align-items:center;font-size:8px;color:#555;padding:3px 0}
+.cur{display:inline-block;width:1px;height:1.15em;background:#111;vertical-align:-3px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+
+.top{position:sticky;top:0;z-index:30;background:rgba(234,228,218,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:14px;gap:16px}
+.top img{height:19px;width:auto}
+.top span{font-family:var(--display);font-weight:600;font-size:13px;color:var(--mute);white-space:nowrap}
+.top b{color:var(--ink)}
+@media (max-width:640px){.top img{height:15px}.top span{font-size:12px}}
+
+.hero{padding:64px 0 96px}
+.hero-grid{display:grid;grid-template-columns:1fr 1.02fr;gap:48px;align-items:center}
+.hero h1{font-weight:900;font-size:clamp(46px,6.8vw,100px);line-height:.9;letter-spacing:-.055em;text-transform:uppercase}
+.hero h1 em{display:block;font-family:var(--body);font-style:italic;font-weight:400;text-transform:none;letter-spacing:-.025em;color:var(--tea);font-size:.6em;line-height:1.05;margin-top:12px}
+.meta{margin-top:26px;font-family:var(--display);font-weight:600;font-size:13px;color:var(--mute)}
+.dt{container-type:inline-size;position:relative;aspect-ratio:1/1.04;background:#CFCECB;border-radius:18px;overflow:hidden;box-shadow:inset 0 0 0 1px rgba(0,0,0,.06)}
+.dt>*{position:absolute}
+.dt-handle{left:5cqw;top:4.5cqw;font-family:var(--mac);font-size:3.4cqw;font-weight:500;color:#fff}
+.fld{width:15cqw;height:11.5cqw}
+.fld::before{content:"";position:absolute;left:0;top:0;width:45%;height:22%;background:#4FA8EE;border-radius:1.4cqw 1.4cqw 0 0}
+.fld::after{content:"";position:absolute;left:0;right:0;bottom:0;top:12%;border-radius:1.2cqw;background:linear-gradient(#7CCBFB,#45A5F0);box-shadow:inset 0 .4cqw 0 rgba(255,255,255,.45),0 .6cqw 1.2cqw rgba(0,0,0,.12)}
+.fld small{position:absolute;left:-4cqw;right:-4cqw;top:106%;text-align:center;font-family:var(--mac);font-size:2.3cqw;color:#2b2b2b;z-index:1}
+.f1{left:6cqw;top:16cqw}.f2{left:73cqw;top:17cqw}
+.pv{width:44cqw}
+.pv .mw-bar{height:4.6cqw;font-size:2cqw;gap:1.2cqw;padding:0 1.6cqw}
+.pv .mw-bar i{width:1.7cqw;height:1.7cqw}
+.pv-c{aspect-ratio:4/5;display:flex;flex-direction:column;justify-content:space-between;padding:4cqw 3.6cqw}
+.pv-c .tg{font-family:var(--display);font-weight:700;font-size:1.9cqw;letter-spacing:.14em;text-transform:uppercase}
+.pv-c b{font-family:var(--display);font-weight:900;text-transform:uppercase;letter-spacing:-.05em;line-height:.9}
+.pv-c em{font-family:var(--body);font-style:italic;font-size:2.6cqw;line-height:1.25}
+.pv1{left:31cqw;top:12cqw;width:40cqw}
+.pv1 .pv-c{background:var(--tea);color:var(--shell)}
+.pv1 .pv-c b{font-size:7cqw;color:var(--shell)}
+.pv1 .pv-c .tg{color:var(--mus)}
+.pv2{left:3cqw;top:60cqw;width:29cqw}
+.pv2 .pv-c{aspect-ratio:1/1.02;background:var(--mus)}
+.pv2 .pv-c b{font-size:12cqw}
+.pv3{left:50cqw;top:57cqw;width:40cqw}
+.pv3 .pv-c{aspect-ratio:1/1;background:var(--pink)}
+.pv3 .pv-c b{font-size:5.2cqw}
+.ctx{left:1.5cqw;top:30cqw;width:27cqw;background:rgba(242,242,242,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-radius:1.4cqw;box-shadow:0 0 0 .5px rgba(0,0,0,.2),0 1.6cqw 4cqw rgba(0,0,0,.22);padding:.9cqw .7cqw;font-family:var(--mac);font-size:2.05cqw;color:#1d1d1f}
+.ctx span{display:block;padding:.45cqw 1.3cqw;border-radius:.6cqw;white-space:nowrap}
+.ctx span.on{background:#2F6FE4;color:#fff}
+.ctx hr{border:0;border-top:.5px solid rgba(0,0,0,.15);margin:.6cqw 1cqw}
+.srch{right:3cqw;top:4cqw;width:46cqw;height:7.4cqw;background:#fff;border-radius:2cqw;box-shadow:0 0 0 .55cqw #5B8EF0,0 1cqw 3cqw rgba(0,0,0,.15);display:flex;align-items:center;gap:1.6cqw;padding:0 2.2cqw;font-family:var(--mac);font-size:3.2cqw;color:#1d1d1f;white-space:nowrap;overflow:hidden}
+.srch svg{width:3.4cqw;height:3.4cqw;flex:none}
+.srch mark{background:#B3D1FF;color:inherit;padding:0 .3cqw}
+.ad-d{right:-3cqw;top:30cqw;width:33cqw;background:rgba(246,246,246,.97);border-radius:2.4cqw;box-shadow:0 0 0 .5px rgba(0,0,0,.18),0 2cqw 5cqw rgba(0,0,0,.25);font-family:var(--mac);text-align:center;overflow:hidden}
+.ad-d b{display:block;font-size:3cqw;margin:2.6cqw 0 .6cqw}
+.ad-d p{margin:0 2.2cqw 2cqw;font-size:2cqw;line-height:1.35;color:#3a3a3a}
+.ad-d .prev{margin:0 2.2cqw;aspect-ratio:1.5;border-radius:1cqw;background:var(--ink);display:grid;place-items:center;color:var(--shell);font-family:var(--display);font-weight:900;font-size:3.4cqw;text-transform:uppercase;letter-spacing:-.04em;line-height:.95}
+.ad-d .prev span{color:var(--mus)}
+.ad-d .acts{display:grid;grid-template-columns:1fr 1fr;border-top:.5px solid rgba(0,0,0,.15);margin-top:2.2cqw}
+.ad-d .acts span{padding:1.8cqw 0;font-size:2.4cqw;color:#2F6FE4}
+.ad-d .acts span:first-child{border-right:.5px solid rgba(0,0,0,.15)}
+.ad-d .acts span:last-child{font-weight:600}
+@media (max-width:1000px){.hero-grid{grid-template-columns:minmax(0,1fr)}.dt{max-width:620px;width:100%;margin:0 auto}}
+@media (max-width:640px){.hero{padding:44px 0 64px}}
+
+.tick{background:var(--ink);color:var(--shell);overflow:hidden}
+.tk{display:flex;width:max-content;animation:tk 40s linear infinite}
+.tk span{font-family:var(--display);font-weight:900;font-size:clamp(17px,2vw,24px);text-transform:uppercase;letter-spacing:-.02em;padding:15px 26px;white-space:nowrap;display:flex;align-items:center;gap:26px}
+.tk span::after{content:"✦";font-size:.7em;color:var(--mus)}
+@keyframes tk{to{transform:translateX(-50%)}}
+
+.about{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.about .ttl{font-size:clamp(34px,4.6vw,60px)}
+.ab-list{padding:6px 18px 10px}
+.ab-list>div{display:grid;grid-template-columns:30px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid #EDEDED}
+.ab-list>div:last-child{border-bottom:0}
+.ab-list i{font-style:normal;font-family:var(--display);font-weight:800;font-size:12px;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--mus)}
+.ab-list>div:nth-child(2) i{background:var(--pink)}.ab-list>div:nth-child(3) i{background:var(--blue)}
+.ab-list b{display:block;font-family:var(--display);font-weight:800;font-size:18px}
+.ab-list span{display:block;font-family:var(--body);font-size:16px;color:var(--mute);line-height:1.5;margin-top:2px}
+.ab-foot{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.ab-foot div{padding:16px 20px;border-radius:18px;background:var(--paper);font-size:15.5px;line-height:1.5}
+.ab-foot div:last-child{background:var(--mus)}
+.ab-foot b{display:block;font-family:var(--display);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:4px}
+@media (max-width:1000px){.about{grid-template-columns:minmax(0,1fr);gap:32px}}
+@media (max-width:640px){.ab-foot{grid-template-columns:minmax(0,1fr)}.np-txt{font-size:12.5px;padding:10px}}
+
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:56px}
+.stat{border-radius:24px;padding:30px 26px 26px}
+.stat:nth-child(1){background:var(--mus)}.stat:nth-child(2){background:var(--blue)}.stat:nth-child(3){background:var(--pink)}
+.stat b{display:block;font-family:var(--display);font-weight:900;font-size:clamp(54px,6vw,86px);letter-spacing:-.06em;line-height:.88}
+.stat span{display:block;margin-top:12px;font-size:16.5px;line-height:1.4}
+.see{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:28px;align-items:start}
+.see .np:nth-child(2){transform:rotate(1deg) translateY(18px)}
+.big-q{margin:64px 0 0;font-family:var(--body);font-style:italic;font-size:clamp(26px,3vw,38px);line-height:1.2;color:var(--tea);max-width:26em}
+@media (max-width:900px){.see{grid-template-columns:minmax(0,1fr)}.see .np:nth-child(2){transform:none}}
+@media (max-width:640px){.stats{grid-template-columns:minmax(0,1fr);gap:10px}}
+
+.tbl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center;margin-top:56px}
+.round{position:relative;width:min(100%,500px);aspect-ratio:1;margin:0 auto}
+.round .top-t{position:absolute;inset:17%;border-radius:50%;background:var(--shell);display:grid;place-items:center;text-align:center;box-shadow:inset 0 0 0 10px rgba(29,29,27,.06)}
+.round .top-t b{font-family:var(--display);font-weight:900;font-size:clamp(22px,3vw,34px);letter-spacing:-.04em;line-height:.95;text-transform:uppercase;color:var(--ink)}
+.round .top-t span{display:block;font-family:var(--hand);text-transform:lowercase;font-size:24px;color:var(--tea);margin-top:6px}
+.seat{position:absolute;width:27%;aspect-ratio:1;border-radius:50%;border:0;cursor:pointer;display:grid;place-items:center;text-align:center;padding:8px;font-family:var(--display);font-weight:800;font-size:clamp(11px,1.3vw,14px);line-height:1.1;color:var(--ink);transform:translate(-50%,-50%);transition:transform .25s ease,box-shadow .25s ease;box-shadow:0 10px 24px rgba(0,0,0,.35)}
+.seat:hover{transform:translate(-50%,-50%) scale(1.05)}
+.seat[aria-pressed="true"]{box-shadow:0 0 0 4px var(--ink),0 0 0 7px var(--mus);transform:translate(-50%,-50%) scale(1.06)}
+.seat small{display:block;font-family:var(--body);font-style:italic;font-weight:400;font-size:.85em;margin-top:2px;opacity:.75}
+.panel .pn{padding:22px 24px 24px;color:var(--ink);font-family:var(--body)}
+.panel h3{font-weight:900;font-size:clamp(28px,3.2vw,42px);letter-spacing:-.05em;line-height:.95;text-transform:uppercase;margin:0 0 14px}
+.panel p{margin:0 0 16px;font-size:17.5px;color:var(--mute)}
+.panel ul{margin:0;padding:0;list-style:none;display:grid;gap:9px}
+.panel li{display:grid;grid-template-columns:22px 1fr;gap:8px;font-size:16.5px;line-height:1.45}
+.panel li::before{content:"✦";color:var(--tan);font-size:13px;margin-top:4px}
+.panel .p-w{margin-top:18px;padding-top:14px;border-top:1px solid #EDEDED;font-style:italic;font-size:17px;color:var(--tea)}
+.hint{margin-top:40px;text-align:center;font-family:var(--display);font-weight:600;font-size:13px;color:rgba(234,228,218,.6)}
+@media (max-width:1000px){.tbl{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:640px){.seat{font-size:11px;width:29%}.seat small{display:none}}
+
+.pos{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;margin-top:56px;align-items:start}
+.mw-url{flex:1;max-width:55%;margin:0 auto;height:18px;border-radius:5px;background:#fff;box-shadow:inset 0 0 0 .5px rgba(0,0,0,.15);font-size:11px;display:grid;place-items:center;color:#555;position:relative;z-index:1}
+.gs{padding:22px 24px 26px}
+.gs-bar{display:flex;align-items:center;gap:12px;height:46px;padding:0 18px;border-radius:999px;box-shadow:0 1px 6px rgba(32,33,36,.28);font-family:var(--mac);font-size:16px}
+.gs-bar svg{width:18px;height:18px;flex:none;color:#888}
+.gs-meta{font-family:var(--mac);font-size:12.5px;color:#70757a;margin:16px 4px 14px}
+.gs-res{padding:0 4px 18px;border-bottom:1px solid #EEE;margin-bottom:12px}
+.gs-res small{display:flex;align-items:center;gap:8px;font-family:var(--mac);font-size:12.5px;color:#202124}
+.gs-res small i{width:24px;height:24px;border-radius:50%;background:var(--tea);display:grid;place-items:center;color:var(--shell);font-style:normal;font-family:var(--display);font-weight:800;font-size:8px}
+.gs-res b{display:block;font-family:var(--mac);font-weight:400;font-size:20px;color:#1A0DAB;margin:6px 0 4px}
+.gs-res p{margin:0;font-family:var(--mac);font-size:14px;line-height:1.55;color:#4d5156}
+.gs-res .sl{display:grid;grid-template-columns:1fr 1fr;gap:6px 24px;margin-top:10px;font-family:var(--mac);font-size:14px;color:#1A0DAB}
+.gs-note{font-family:var(--hand);text-transform:lowercase;font-size:30px;color:var(--tan);transform:rotate(-2deg);margin:4px 0 0}
+.cards4{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.c4{border-radius:20px;padding:22px 20px 20px;background:var(--blue)}
+.c4:nth-child(2){background:var(--pink)}.c4:nth-child(3){background:var(--mus)}.c4:nth-child(4){background:var(--paper)}
+.c4 small{font-family:var(--display);font-weight:700;font-size:11px;letter-spacing:.14em;text-transform:uppercase;opacity:.7}
+.c4 b{display:block;font-family:var(--display);font-weight:800;font-size:18px;line-height:1.15;margin-top:8px}
+.c4 p{margin:6px 0 0;font-size:15px;line-height:1.5}
+.adv{margin:14px 0 0;padding:18px 22px;border-radius:20px;background:var(--ink);color:var(--shell);font-size:16.5px}
+.adv b{font-family:var(--display);color:var(--mus)}
+@media (max-width:900px){.pos{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:640px){.cards4{grid-template-columns:minmax(0,1fr)}.gs{padding:16px 14px 18px}.gs-bar{font-size:14px;height:42px}.gs-res b{font-size:17px}.gs-res .sl{grid-template-columns:1fr}}
+
+.cal{margin-top:56px;background:#FBF8F1;box-shadow:0 1px 1px rgba(0,0,0,.06),0 30px 60px rgba(29,29,27,.16);padding:40px 40px 30px}
+.cal-top{display:grid;grid-template-columns:1.3fr 1fr;gap:28px;align-items:end;padding-bottom:26px}
+.shelf{display:flex;align-items:flex-end;gap:12px;padding:0 0 0 10px;border-bottom:4px solid #6FB3A6;position:relative;min-height:190px}
+.shelf .o{border-radius:6px 6px 3px 3px;display:flex;align-items:center;justify-content:flex-start;padding:10px 0;font-family:var(--display);font-weight:800;font-size:11px;letter-spacing:.08em;text-transform:uppercase;writing-mode:vertical-rl;transform:rotate(180deg);box-shadow:inset -6px 0 0 rgba(0,0,0,.08)}
+.shelf .o1{width:46px;height:150px;background:var(--ink);color:var(--shell)}
+.shelf .o2{width:58px;height:118px;background:var(--tea);color:var(--shell)}
+.shelf .o3{width:40px;height:172px;background:var(--mus)}
+.shelf .o4{width:62px;height:96px;background:var(--pink);border-radius:4px 4px 30px 30px}
+.shelf .o5{width:44px;height:134px;background:var(--tan)}
+.shelf .o6{width:56px;height:80px;background:var(--blue);border-radius:8px}
+.shelf .note{position:absolute;left:4px;top:-6px;font-family:var(--hand);text-transform:lowercase;font-size:34px;line-height:1;color:var(--ink);transform:rotate(-4deg)}
+.cal-yr{text-align:right;font-family:var(--display);font-weight:600;line-height:.9;letter-spacing:-.04em}
+.cal-yr b{display:block;font-size:clamp(44px,6vw,84px);font-weight:600}
+.cal-yr span{display:block;font-size:clamp(36px,5vw,70px)}
+.cal-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border-top:1.5px solid var(--ink);border-left:1.5px solid var(--ink)}
+.m{min-height:128px;border-right:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink);padding:8px 10px;position:relative}
+.m>span{display:block;font-family:var(--display);font-weight:600;font-size:13px;letter-spacing:.06em}
+.m.hl{background:linear-gradient(transparent 0 38%,rgba(111,179,166,.26) 38% 88%,transparent 88%)}
+.ev{display:block;margin-top:14px;font-family:var(--hand);font-style:normal;text-transform:lowercase;font-size:23px;line-height:1.05;position:relative;width:fit-content}
+.ev.c::before{content:"";position:absolute;left:-9px;top:-7px;right:-8px;bottom:-7px;border:1.8px solid var(--tea);border-radius:50%;transform:rotate(-4deg)}
+.ev.t{color:var(--tea)}.ev.r{color:var(--red)}
+.cal-cap{display:flex;justify-content:space-between;gap:16px;margin-top:14px;font-family:var(--display);font-weight:600;font-size:12px;color:var(--mute)}
+@media (max-width:900px){.cal{padding:26px 18px 22px}.cal-top{grid-template-columns:minmax(0,1fr)}.cal-yr{text-align:left}.cal-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:640px){.m{min-height:96px;padding:6px}.ev{font-size:18px}.shelf{gap:6px;min-height:150px}.shelf .o1{width:32px;height:110px}.shelf .o2{width:40px;height:86px}.shelf .o3{width:28px;height:124px}.shelf .o4{width:44px;height:70px}.shelf .o5{width:30px;height:98px}.shelf .o6{width:40px;height:58px}.shelf .o{font-size:8.5px}.shelf .note{font-size:26px}.cal-cap{flex-direction:column;gap:4px}}
+.events{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:34px}
+.evc{background:#fff;border-radius:20px;padding:24px 22px 22px;display:flex;flex-direction:column}
+.evc .ws{font-family:var(--display);font-weight:700;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--tea)}
+.evc h3{font-family:var(--body);font-style:italic;font-weight:400;font-size:26px;line-height:1.1;margin:8px 0 2px}
+.evc .ty{font-family:var(--display);font-weight:800;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.evc p{margin:10px 0 0;font-size:15.5px;line-height:1.5;color:var(--mute);flex:1}
+.evc .who{align-self:flex-start;margin-top:14px;font-family:var(--display);font-weight:600;font-size:12px;padding:6px 11px;border-radius:999px;background:var(--shell)}
+.evc.sig{background:var(--ink);color:var(--shell)}.evc.sig .ws{color:var(--mus)}.evc.sig p,.evc.sig .ty{color:rgba(234,228,218,.75)}.evc.sig .who{background:var(--mus);color:var(--ink)}
+.also{margin-top:22px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.also span{font-family:var(--display);font-weight:700;font-size:13px;color:var(--mute)}
+.also i{font-style:normal;font-family:var(--display);font-weight:600;font-size:13.5px;padding:8px 14px;border-radius:999px;background:#fff}
+@media (max-width:1000px){.events{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.events{grid-template-columns:minmax(0,1fr)}}
+
+.notes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:56px}
+.nt{background:rgba(246,246,246,.96);color:#1d1d1f;border-radius:18px;padding:14px 16px 16px;font-family:var(--mac);box-shadow:0 14px 34px rgba(0,0,0,.4)}
+.nt-h{display:flex;align-items:center;gap:8px;font-size:12.5px;color:#6e6e73}
+.nt-h i{width:20px;height:20px;border-radius:5px;display:grid;place-items:center;background:var(--c);font-style:normal;font-size:11px;color:var(--ink)}
+.nt-h em{margin-left:auto;font-style:normal}
+.nt b{display:block;font-size:16px;font-weight:600;margin-top:8px}
+.nt p{margin:3px 0 0;font-size:14.5px;line-height:1.4;color:#3a3a3c}
+.nt .why{display:inline-block;margin-top:10px;font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--c);color:var(--ink)}
+@media (max-width:1000px){.notes{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.notes{grid-template-columns:minmax(0,1fr)}}
+
+.tal{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center;margin-top:56px}
+.iph{width:min(100%,300px);margin:0 auto;aspect-ratio:9/19;border-radius:46px;background:#111;padding:11px;box-shadow:0 0 0 2px #3a3a3a inset,0 30px 60px rgba(29,29,27,.3);transform:rotate(-4deg)}
+.iph-s{height:100%;border-radius:36px;background:#FBF8F1;overflow:hidden;position:relative;padding:58px 22px 24px;display:flex;flex-direction:column}
+.iph-s::before{content:"";position:absolute;top:11px;left:50%;width:92px;height:27px;margin-left:-46px;border-radius:20px;background:#111}
+.iph-time{position:absolute;top:15px;left:28px;font-family:var(--mac);font-weight:600;font-size:13px}
+.iph-h{font-family:var(--display);font-weight:900;font-size:46px;line-height:.86;letter-spacing:-.05em;text-transform:uppercase;border-bottom:2px solid var(--ink);padding-bottom:14px}
+.iph-body{font-family:var(--body);font-size:12.5px;line-height:1.55;color:var(--mute);margin:14px 0 0}.iph-body b{font-family:var(--display);color:var(--ink);font-size:12px}
+.iph-s .inv{margin-top:auto}
+.iph-s .inv small{font-family:var(--display);font-weight:700;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--tea)}
+.iph-s .inv b{display:block;font-family:var(--body);font-style:italic;font-weight:400;font-size:28px;line-height:1.05;margin:6px 0}
+.iph-s .inv p{margin:0;font-family:var(--body);font-size:12.5px;line-height:1.55;color:var(--mute)}
+.iph-s .rsvp{display:inline-block;margin-top:14px;font-family:var(--display);font-weight:700;font-size:11px;letter-spacing:.1em;text-transform:uppercase;background:var(--ink);color:var(--shell);padding:9px 14px;border-radius:999px}
+.tl{display:grid;gap:12px}
+.tl>div{display:grid;grid-template-columns:40px 1fr;gap:14px;align-items:start;padding:18px 20px;background:var(--paper);border-radius:18px}
+.tl i{font-style:normal;font-family:var(--display);font-weight:900;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--mus)}
+.tl>div:nth-child(2) i{background:var(--pink)}.tl>div:nth-child(3) i{background:var(--blue)}.tl>div:nth-child(4) i{background:var(--tan)}
+.tl b{display:block;font-family:var(--display);font-weight:800;font-size:18px}
+.tl span{display:block;font-size:15.5px;color:var(--mute);line-height:1.5}
+@media (max-width:900px){.tal{grid-template-columns:minmax(0,1fr);gap:44px}.iph{width:260px}.iph-h{font-size:40px}}
+
+.ad{background:#F1E3C8;color:#3A2418;padding:64px 56px 40px;position:relative;box-shadow:0 1px 1px rgba(0,0,0,.06),0 30px 60px rgba(29,29,27,.2)}
+.ad::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(120% 100% at 50% 40%,transparent 55%,rgba(120,70,30,.2) 100%)}
+.ad-top{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.lv{background:var(--c);border-radius:18px;padding:22px 18px 20px;color:var(--ink);transform:rotate(var(--r,0deg));box-shadow:0 10px 20px rgba(90,50,20,.18)}
+.lv .n{font-family:var(--display);font-weight:900;font-size:44px;line-height:.8;letter-spacing:-.05em;opacity:.35}
+.lv b{display:block;font-family:var(--display);font-weight:900;font-size:21px;line-height:1;text-transform:uppercase;letter-spacing:-.03em;margin:10px 0 8px}
+.lv p{margin:0;font-size:14.5px;line-height:1.45}
+.ad h2{font-family:var(--display);font-weight:800;font-size:clamp(32px,5vw,64px);line-height:1.02;letter-spacing:-.04em;text-align:center;margin:56px auto 0;max-width:15em}
+.ad-cols{display:grid;grid-template-columns:1fr 1fr;gap:34px;margin-top:30px;font-size:15.5px;line-height:1.6}
+.ad-cols p{margin:0}
+.ad-foot{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-top:40px;padding-top:22px;border-top:1.5px solid #3A2418}
+.ad-foot b{display:block;font-family:var(--display);font-weight:900;font-size:clamp(24px,2.6vw,34px);letter-spacing:-.04em;line-height:1}
+.ad-foot>div span{font-family:var(--display);font-weight:700;font-size:13px}
+.ad-foot .hand{font-size:36px;color:var(--tea)}
+.ad-fine{margin:14px 0 0;font-size:11.5px;color:#7A5A44;position:relative}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:20px}
+.stp{border-radius:18px;background:#fff;padding:20px 18px}
+.stp i{font-style:normal;font-family:var(--display);font-weight:900;font-size:13px;display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--mus)}
+.stp:nth-child(2) i{background:var(--pink)}.stp:nth-child(3) i{background:var(--blue)}.stp:nth-child(4) i{background:var(--tan)}
+.stp b{display:block;font-family:var(--display);font-weight:800;font-size:18px;margin-top:12px}
+.stp span{display:block;font-size:15px;color:var(--mute);line-height:1.5;margin-top:4px}
+@media (max-width:1000px){.ad-top,.steps{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.ad{padding:36px 18px 26px}.ad-top,.steps,.ad-cols{grid-template-columns:minmax(0,1fr)}.ad-foot{flex-direction:column;align-items:flex-start}}
+
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:56px}
+.lcd{background:#C9CFA2;border-radius:22px;padding:24px;color:#1E2A16;display:grid;grid-template-columns:1fr 1fr;gap:12px;align-content:start;box-shadow:inset 0 3px 12px rgba(0,0,0,.25)}
+.lcd .co span{display:block;font-family:var(--display);font-weight:700;font-size:11px;letter-spacing:.1em;text-transform:uppercase;opacity:.75}
+.lcd .co b{display:block;font-family:var(--mono);font-weight:700;font-size:clamp(30px,3.6vw,44px);letter-spacing:-.02em;line-height:1.05}
+.lcd .big{grid-column:1/-1;border-top:2px dashed rgba(30,42,22,.35);padding-top:10px}
+.lcd .big b{font-size:clamp(46px,6vw,74px)}
+.lcd .big em{display:block;font-family:var(--body);font-size:15px}
+.bars{grid-column:1/-1;display:flex;align-items:flex-end;gap:8px;height:96px}
+.bars div{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:4px}
+.bars i{display:block;width:100%;background:repeating-linear-gradient(0deg,#1E2A16 0 5px,transparent 5px 8px);transition:height .35s ease}
+.bars span{font-family:var(--display);font-weight:700;font-size:10px}
+.ctrls{background:var(--shell);border-radius:22px;padding:24px;display:grid;gap:18px;align-content:start;color:var(--ink)}
+.ctrls label{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center;font-family:var(--display);font-weight:700;font-size:14px}
+.ctrls output{font-family:var(--mono);font-weight:700;font-size:17px;background:var(--ink);color:var(--mus);padding:3px 9px;border-radius:6px}
+.ctrls input{grid-column:1/-1;width:100%;accent-color:var(--tan);height:26px}
+.c-note{margin:0;font-size:13.5px;color:var(--mute);line-height:1.5}
+@media (max-width:900px){.calc{grid-template-columns:minmax(0,1fr)}}
+
+.stack{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:56px}
+.stack .mw:nth-child(1){transform:rotate(-1.5deg)}.stack .mw:nth-child(2){transform:translateY(22px) rotate(1deg)}.stack .mw:nth-child(3){transform:rotate(-.5deg)}
+.stg{padding:22px 22px 24px;font-family:var(--body)}
+.stg .hand{font-size:32px;color:var(--tea)}
+.stg h3{font-weight:900;font-size:28px;letter-spacing:-.045em;text-transform:uppercase;line-height:.95;margin:4px 0 14px}
+.stg ul{margin:0;padding:0;list-style:none}
+.stg li{padding:10px 0;border-top:1px solid #EDEDED;font-size:16px;line-height:1.4;display:grid;grid-template-columns:24px 1fr}
+.stg li::before{content:"";width:13px;height:13px;border-radius:4px;border:1.5px solid #9a9a9a;margin-top:4px}
+@media (max-width:900px){.stack{grid-template-columns:minmax(0,1fr)}.stack .mw:nth-child(2){transform:rotate(1deg)}}
+
+.arch{margin-top:64px;display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.arch-l{position:relative;min-height:540px}
+.folder{position:absolute;left:2%;top:30px;width:64%;aspect-ratio:.86;transform:rotate(-7deg);filter:drop-shadow(0 26px 30px rgba(29,29,27,.3))}
+.folder .back{position:absolute;inset:0 -7% 4% 7%;background:#2a2a28;border-radius:4px}
+.folder .back::before{content:"";position:absolute;right:-6%;top:12%;width:8%;height:18%;background:#2a2a28;border-radius:0 6px 6px 0}
+.folder .front{position:absolute;inset:4% 0 0 0;background:linear-gradient(160deg,#2e2e2c,#171716);border-radius:3px;padding:16% 12%;color:#E9E5DC}
+.folder .front b{display:block;font-family:var(--body);font-weight:400;font-size:clamp(34px,4vw,52px);line-height:1}
+.folder .front span{display:block;font-family:var(--body);font-size:clamp(18px,2vw,26px);margin-top:4px;padding-left:12%}
+.pclip{position:absolute;right:18%;bottom:-6%;width:26px;height:80px;border:3px solid #BDBDBD;border-radius:13px;transform:rotate(4deg);z-index:2}
+.pclip::after{content:"";position:absolute;left:4px;right:4px;top:10px;bottom:14px;border:3px solid #BDBDBD;border-top:0;border-radius:0 0 10px 10px}
+.clipping{position:absolute;right:0;bottom:0;width:56%;margin:0;background:#fff;padding:10px;transform:rotate(3deg);box-shadow:0 1px 2px rgba(0,0,0,.1),0 22px 36px rgba(29,29,27,.25)}
+.clipping img{width:100%;max-height:380px;object-fit:cover;object-position:top}
+.arch-r .lbl{font-family:var(--display);font-weight:700;font-size:13px;color:var(--tea)}
+.arch-r h3{font-weight:900;font-size:clamp(28px,3vw,40px);letter-spacing:-.04em;text-transform:uppercase;line-height:1;margin:8px 0 10px}
+.arch-r>p{margin:0;font-size:17px;color:var(--mute)}
+.nums{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+.nums div{border-radius:20px;padding:18px 20px;background:var(--mus)}
+.nums div:last-child{background:var(--pink)}
+.nums b{display:block;font-family:var(--display);font-weight:900;font-size:clamp(44px,5vw,64px);letter-spacing:-.05em;line-height:.9}
+.nums span{font-size:14.5px}
+.pr{margin:22px 0 24px;padding:0;list-style:none;display:grid;gap:12px}
+.pr li{font-size:16px;line-height:1.5;color:var(--mute);padding-left:22px;position:relative}
+.pr li::before{content:"✦";position:absolute;left:0;color:var(--tan);font-size:12px;top:3px}
+.pr b{font-family:var(--display);color:var(--ink)}
+@media (max-width:900px){.arch{grid-template-columns:minmax(0,1fr);gap:40px}.arch-l{min-height:0;height:min(112vw,520px)}}
+
+.close{padding:130px 0 100px;text-align:center;background:#fff}
+.close .ttl{font-size:clamp(40px,6.4vw,86px)}
+.asks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin:56px auto 0;max-width:960px;text-align:left}
+.stk{font-family:var(--body);font-style:italic;font-size:19px;line-height:1.35;padding:26px 22px 30px;background:var(--mus);box-shadow:0 1px 1px rgba(0,0,0,.08),0 14px 22px rgba(29,29,27,.16);position:relative}
+.stk::after{content:"";position:absolute;right:0;bottom:0;width:26px;height:26px;background:linear-gradient(135deg,rgba(0,0,0,.12) 50%,rgba(255,255,255,.35) 50%)}
+.stk:nth-child(1){transform:rotate(-2deg)}.stk:nth-child(2){background:var(--pink);transform:rotate(1.5deg)}.stk:nth-child(3){background:var(--blue);transform:rotate(-1deg)}
+.mind{max-width:36em;margin:40px auto 0;color:var(--mute);font-size:17px}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+.foot{background:var(--ink);color:rgba(234,228,218,.6);font-family:var(--display);font-weight:600;font-size:13px}
+.foot .wrap{display:flex;justify-content:space-between;gap:12px;padding-top:26px;padding-bottom:26px;flex-wrap:wrap}
+@media (max-width:640px){.band{padding:84px 0}.wrap{padding:0 20px}.sub{font-size:18px}.asks{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="top"><div class="wrap"><a href="https://creersocial.com" aria-label="Créer Social"><img src="/assets/logo/creer-social-logo-black.svg" alt="Créer Social" width="160" height="19"></a><span>for <b>CTK/INSURICA</b></span></div></header>
+
+<main>
+<section class="hero">
+<div class="wrap hero-grid">
+<div>
+<p class="k">Ideas for CTK/INSURICA</p>
+<h1>The leader in staffing insurance. <em>Known like one.</em></h1>
+<p class="sub">A few ideas for turning CTK's decades of trust into more clients, bigger accounts and stronger producers, with revenue that repeats every year.</p>
+<p class="meta">Prepared for Kevin Waldinger by Créer Social · December 2026</p>
+</div>
+<div class="dt" aria-hidden="true">
+<span class="dt-handle">for kevin</span>
+<div class="fld f1"><small>CTK growth</small></div>
+<div class="fld f2"><small>Rooms 2027</small></div>
+<div class="mw pv pv1"><div class="mw-bar"><i></i><i></i><i></i><span>the-staffing-table.jpg</span></div><div class="pv-c"><span class="tg">Hosted by Kevin</span><b>The Staffing Table</b><em>An evening for the owners building California's staffing firms</em></div></div>
+<div class="mw pv pv2"><div class="mw-bar"><i></i><i></i><i></i><span>retention.jpg</span></div><div class="pv-c"><span class="tg">Clients who stay</span><b>95%</b></div></div>
+<div class="mw pv pv3"><div class="mw-bar"><i></i><i></i><i></i><span>ecosystem.jpg</span></div><div class="pv-c"><span class="tg">The CTK ecosystem</span><b>Rooms. Partners. Reputation. Talent.</b></div></div>
+<div class="ctx"><span>Open in New Window</span><span>Move to Trash</span><hr><span>Get Info</span><span>Rename</span><span class="on">Share with Kevin</span><hr><span>Quick Look</span></div>
+<div class="srch"><svg viewBox="0 0 24 24" fill="none" stroke="#1d1d1f" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><mark>staffing insurance leader</mark></div>
+<div class="ad-d"><b>AirDrop</b><p>Créer Social would like to share “CTK growth ideas.”</p><div class="prev">CTK<br><span>growth</span></div><div class="acts"><span>Decline</span><span>Accept</span></div></div>
+</div>
+</div>
+</section>
+
+<div class="tick" aria-hidden="true"><div class="tk"><span>The Staffing Table</span><span>The Renewal Briefing</span><span>The Legacy Table</span><span>The CTK Lounge</span><span>A Workforce Day</span><span>The Staffing Leaders Awards</span><span>The Staffing Table</span><span>The Renewal Briefing</span><span>The Legacy Table</span><span>The CTK Lounge</span><span>A Workforce Day</span><span>The Staffing Leaders Awards</span></div></div>
+
+<section class="band white">
+<div class="wrap about">
+<div>
+<p class="k">About Créer Social</p>
+<h2 class="ttl">Growth through <em>the right relationships.</em></h2>
+<p class="sub">Créer Social is a strategic partnerships and advisory firm in Los Angeles. We help companies grow through the right relationships: who knows them, who sits in their rooms and who sends business their way.</p>
+</div>
+<div>
+<div class="np">
+<div class="np-t"><span class="ic"></span>about-creer-social.txt - Notepad<span class="ctl"><span>─</span><span>□</span><span>✕</span></span></div>
+<div class="np-in"><div class="np-m"><span>File</span><span>Edit</span><span>Format</span><span>View</span><span>Help</span></div>
+<div class="np-b"><div class="ab-list">
+<div><i>01</i><p style="margin:0"><b>Strategic partnerships</b><span>We see which businesses, brands and organizations belong together, then secure and manage those partnerships.</span></p></div>
+<div><i>02</i><p style="margin:0"><b>Community and experiences</b><span>We design the dinners, panels and signature moments where trust turns into business.</span></p></div>
+<div><i>03</i><p style="margin:0"><b>Advisory and positioning</b><span>We advise leaders on how the company grows and how it shows up, then build the systems to track it.</span></p></div>
+</div><div class="np-sb"><span>▲</span><span>▼</span></div></div></div>
+</div>
+<div class="ab-foot"><div><b>Who we work with</b>Founders and companies from early stage to $100M+ a year, across industries.</div><div><b>How we work</b>We lead the strategy, partnerships and experiences, and work alongside your team to bring them to life.</div></div>
+</div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<p class="k">What we see</p>
+<h2 class="ttl">The record of a leader. <em>The reach of a referral.</em></h2>
+<p class="sub">CTK has something most agencies would love to have: a long history, a national footprint and clients who stay. Right now, that story mostly travels by word of mouth.</p>
+<div class="stats">
+<div class="stat"><b>1940s</b><span>A family agency with roots going back more than 80 years</span></div>
+<div class="stat"><b>~40</b><span>States where CTK represents staffing clients today</span></div>
+<div class="stat"><b>95%</b><span>Client retention, well above the industry average</span></div>
+</div>
+<div class="see">
+<div class="np"><div class="np-t"><span class="ic"></span>what-ctk-has.txt - Notepad<span class="ctl"><span>─</span><span>□</span><span>✕</span></span></div><div class="np-in"><div class="np-m"><span>File</span><span>Edit</span><span>Format</span><span>View</span><span>Help</span></div><div class="np-b"><div class="np-txt">what ctk already has:
+
++ deep, staffing-only expertise
++ clients who choose kevin and stay
++ ASA and CSP memberships
++ one of the largest brokers
+  in the country behind it</div><div class="np-sb"><span>▲</span><span>▼</span></div></div></div></div>
+<div class="np"><div class="np-t"><span class="ic"></span>room-to-grow.txt - Notepad<span class="ctl"><span>─</span><span>□</span><span>✕</span></span></div><div class="np-in"><div class="np-m"><span>File</span><span>Edit</span><span>Format</span><span>View</span><span>Help</span></div><div class="np-b"><div class="np-txt">room to grow:
+
+- a story the wider industry knows
+- kevin and the team as its faces
+- a steady flow of new relationships
+- proof of the niche: stories
+  and results<span class="cur"></span></div><div class="np-sb"><span>▲</span><span>▼</span></div></div></div></div>
+</div>
+<p class="big-q">CTK already has the record of an industry leader. The opportunity is the reputation, the rooms and the relationships to match.</p>
+</div>
+</section>
+
+<section class="band dark">
+<div class="wrap">
+<p class="k">The idea</p>
+<h2 class="ttl">An ecosystem around CTK. <em>Everyone at the table.</em></h2>
+<p class="sub">Kevin wins clients through trust built in person. We'd build everything around that strength: who knows CTK, who sits in its rooms and who sends people its way.</p>
+<div class="tbl">
+<div>
+<div class="round">
+<div class="top-t"><div><b>CTK</b><span>at the head of the table</span></div></div>
+<button class="seat" type="button" aria-pressed="true" style="left:50%;top:9%;background:var(--mus)">Positioning<small>the name</small></button>
+<button class="seat" type="button" aria-pressed="false" style="left:88%;top:31%;background:var(--pink)">Community<small>the rooms</small></button>
+<button class="seat" type="button" aria-pressed="false" style="left:88%;top:69%;background:var(--blue)">Partnerships<small>the doors</small></button>
+<button class="seat" type="button" aria-pressed="false" style="left:50%;top:91%;background:var(--tan)">Talent<small>the team</small></button>
+<button class="seat" type="button" aria-pressed="false" style="left:12%;top:69%;background:var(--shell)">Advisory<small>the strategy</small></button>
+<button class="seat" type="button" aria-pressed="false" style="left:12%;top:31%;background:#8FB8AE">Systems<small>the proof</small></button>
+</div>
+<p class="hint">Tap a seat to see what it brings.</p>
+</div>
+<div class="mw panel"><div class="mw-bar live"><i></i><i></i><i></i><span id="ptitle">positioning.txt</span></div><div class="pn" id="panel" aria-live="polite"></div></div>
+</div>
+</div>
+</section>
+
+<section class="band white">
+<div class="wrap">
+<p class="k">Positioning and digital presence</p>
+<h2 class="ttl">The leader's story, <em>told everywhere.</em></h2>
+<p class="sub">CTK's position starts with a clear story: decades of staffing expertise, national reach and clients who stay. Owners look CTK up before they ever call, so we'd advise on how CTK and Kevin show up across digital channels, and give your marketing team a clear strategy so every channel tells the same story.</p>
+<div class="pos">
+<div>
+<div class="mw"><div class="mw-bar live"><i></i><i></i><i></i><div class="mw-url">search</div></div>
+<div class="gs">
+<div class="gs-bar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>best staffing insurance broker</div>
+<div class="gs-meta">The goal: the first name owners find</div>
+<div class="gs-res"><small><i>CTK</i>CTK/INSURICA · Staffing insurance</small><b>CTK/INSURICA: the leader in staffing insurance</b><p>Staffing-only expertise since the 1940s. Clients in nearly 40 states. 95% of clients stay.</p><div class="sl"><span>Kevin on stage</span><span>Client stories</span><span>Staffing Leaders Awards</span><span>Partner network</span></div></div>
+<p class="gs-note">the name owners find first</p>
+</div></div>
+</div>
+<div>
+<div class="cards4">
+<div class="c4"><small>Story</small><b>One clear message</b><p>What CTK stands for, said the same way on the website, in proposals and on every channel.</p></div>
+<div class="c4"><small>Kevin</small><b>The trusted face</b><p>Direction for Kevin's own LinkedIn presence, so his experience and point of view are visible.</p></div>
+<div class="c4"><small>Team</small><b>Strategy for your social team</b><p>Content direction tied to every room, partnership and sponsorship, so everything builds the position.</p></div>
+<div class="c4"><small>Proof</small><b>Results people can see</b><p>Client stories, event moments and milestones turned into proof that CTK leads in staffing.</p></div>
+</div>
+<p class="adv"><b>We advise, your team runs it.</b> We work alongside CTK's and INSURICA's marketing teams, giving direction so the whole ecosystem works together.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<p class="k">A year of rooms</p>
+<h2 class="ttl">Where staffing owners <em>meet Kevin first.</em></h2>
+<p class="sub">Dinners, panels and signature moments, each one designed so the right people meet CTK before they ever need a new broker. Here's how a year could look:</p>
+<div class="cal">
+<div class="cal-top">
+<div class="shelf" aria-hidden="true"><span class="note">kevin's rooms</span><span class="o o1">Table</span><span class="o o2">Briefing</span><span class="o o3">Lounge</span><span class="o o4">Legacy</span><span class="o o5">Workforce</span><span class="o o6">Awards</span></div>
+<div class="cal-yr"><b>THE YEAR</b><span>AHEAD</span></div>
+</div>
+<div class="cal-grid">
+<div class="m"><span>JAN</span><em class="ev c">staffing table</em></div>
+<div class="m hl"><span>FEB</span><em class="ev t">renewal briefing</em></div>
+<div class="m hl"><span>MAR</span><em class="ev">ctk lounge</em></div>
+<div class="m"><span>APR</span><em class="ev c">staffing table</em></div>
+<div class="m"><span>MAY</span><em class="ev t">workforce day</em></div>
+<div class="m"><span>JUN</span><em class="ev">legacy table</em></div>
+<div class="m"><span>JUL</span><em class="ev c">staffing table</em></div>
+<div class="m"><span>AUG</span><em class="ev t">producer evening</em></div>
+<div class="m hl"><span>SEP</span><em class="ev">ctk lounge</em></div>
+<div class="m"><span>OCT</span><em class="ev c">staffing table</em></div>
+<div class="m hl"><span>NOV</span><em class="ev t">renewal briefing</em></div>
+<div class="m"><span>DEC</span><em class="ev r">leaders awards ✦</em></div>
+</div>
+<div class="cal-cap"><span>A sample year, shaped together after the first 30 days</span><span>Créer Social × CTK/INSURICA</span></div>
+</div>
+<div class="events">
+<article class="evc"><span class="ws">Quarterly</span><h3>The Staffing Table</h3><span class="ty">Hosted dinner</span><p>Ten to twelve staffing owners, one honest topic per evening: growth, hiring, protecting the business.</p><span class="who">Owners, clients and prospects</span></article>
+<article class="evc"><span class="ws">Before renewal season</span><h3>The Renewal Briefing</h3><span class="ty">Breakfast panel</span><p>Kevin and a guest from a carrier on what's changing in the market and how owners can stay protected.</p><span class="who">Owners deciding who to trust</span></article>
+<article class="evc"><span class="ws">Annually</span><h3>The Legacy Table</h3><span class="ty">Hosted dinner</span><p>For family-owned and next-generation staffing firms. An 80-year family agency is the natural host.</p><span class="who">Family and founder-led firms</span></article>
+<article class="evc"><span class="ws">At the big conferences</span><h3>The CTK Lounge</h3><span class="ty">Hosted moment</span><p>While everyone else has a booth, CTK hosts the private breakfast or after-hours room people remember.</p><span class="who">The whole industry</span></article>
+<article class="evc"><span class="ws">In the community</span><h3>A Workforce Day</h3><span class="ty">Partnership</span><p>A job fair or training day with local colleges and workforce programs. Staffing is about putting people to work.</p><span class="who">Community, press and partners</span></article>
+<article class="evc sig"><span class="ws">Year end · Signature</span><h3>The Staffing Leaders Awards</h3><span class="ty">Awards dinner</span><p>CTK honors the best staffing owners in California. The company that gives the awards is seen as the leader.</p><span class="who">The industry's best</span></article>
+</div>
+<div class="also"><span>Co-hosted with partners like</span><i>Payroll and HR platforms</i><i>Staffing lenders</i><i>Accountants and attorneys</i><i>Staffing associations</i></div>
+</div>
+</section>
+
+<section class="band dark">
+<div class="wrap">
+<p class="k">Partnerships that work without you in the room</p>
+<h2 class="ttl">CTK in the right places. <em>Even when Kevin isn't.</em></h2>
+<p class="sub">Not everything needs a dinner. We'd secure aligned partnerships and placements that keep CTK's name in front of staffing owners all year, and strengthen its position as the leader.</p>
+<div class="notes">
+<div class="nt" style="--c:var(--mus)"><div class="nt-h"><i>✦</i>Créer Social<em>now</em></div><b>Key sponsorships</b><p>A headline or category sponsorship at the conferences, awards and summits staffing owners already attend.</p><span class="why">Positions CTK as the leader</span></div>
+<div class="nt" style="--c:var(--pink)"><div class="nt-h"><i>◉</i>Créer Social<em>now</em></div><b>Speaking slots</b><p>Kevin on panels, keynotes and industry podcasts. We pitch, prepare and place him.</p><span class="why">Builds trust at scale</span></div>
+<div class="nt" style="--c:var(--blue)"><div class="nt-h"><i>↔</i>Créer Social<em>now</em></div><b>Referral partners</b><p>Payroll and HR platforms, lenders, accountants and attorneys who introduce CTK to their staffing clients.</p><span class="why">A steady flow of new clients</span></div>
+<div class="nt" style="--c:var(--tan)"><div class="nt-h"><i>✎</i>Créer Social<em>2m ago</em></div><b>Co-branded resources</b><p>Practical guides and checklists for staffing owners, created with a partner and shared through both audiences.</p><span class="why">Reach without extra hours</span></div>
+<div class="nt" style="--c:#8FB8AE"><div class="nt-h"><i>⌂</i>Créer Social<em>5m ago</em></div><b>Association moments</b><p>Ongoing visibility with the American Staffing Association, California Staffing Professionals and founder-led groups.</p><span class="why">Always in the conversation</span></div>
+<div class="nt" style="--c:var(--lav)"><div class="nt-h"><i>✶</i>Créer Social<em>9m ago</em></div><b>Aligned brand partnerships</b><p>Partnerships with brands and organizations staffing owners respect, from workforce programs to business communities.</p><span class="why">Strengthens the reputation</span></div>
+</div>
+</div>
+</section>
+
+<section class="band white">
+<div class="wrap">
+<p class="k">The same rooms bring talent</p>
+<h2 class="ttl">Leaders attract <em>the best producers.</em></h2>
+<p class="sub">This started with referring friends for your sales producer role. The same ecosystem that brings clients makes CTK the place great salespeople want to be.</p>
+<div class="tal">
+<div class="iph" aria-hidden="true"><div class="iph-s"><span class="iph-time">9:41</span><div class="iph-h">So... any plans?</div><p class="iph-body">Join Kevin and a small group of people who are shaping the staffing industry, for a relaxed evening of good food and honest conversation about building a career in insurance sales.</p><p class="iph-body"><b>Thursday · 6:30 PM</b><br>Orange County</p><div class="inv"><small>You're invited</small><b>A producer evening</b><p>A relaxed night for people curious about insurance sales. Hosted by Kevin Waldinger, CTK/INSURICA.</p><span class="rsvp">RSVP</span></div></div></div>
+<div class="tl">
+<div><i>1</i><p style="margin:0"><b>Talent in the room</b><span>Promising producers see CTK at its best, at the events where the industry gathers.</span></p></div>
+<div><i>2</i><p style="margin:0"><b>A producer evening</b><span>A relaxed night for people curious about insurance sales, hosted by Kevin.</span></p></div>
+<div><i>3</i><p style="margin:0"><b>Campus partnerships</b><span>Talks and internships with local business and sales programs, for early access to new talent.</span></p></div>
+<div><i>4</i><p style="margin:0"><b>Warm referrals</b><span>Introductions from Créer's own network, like the ones that started this.</span></p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<p class="k">Why this grows revenue</p>
+<div class="ad">
+<div class="ad-top">
+<div class="lv" style="--c:var(--mus);--r:-2deg"><span class="n">01</span><b>More new clients</b><p>Rooms and partners put Kevin in front of staffing owners before renewal.</p></div>
+<div class="lv" style="--c:var(--pink);--r:1.5deg"><span class="n">02</span><b>Bigger accounts</b><p>Owners who trust Kevin bring more: benefits, cyber and other coverage across INSURICA.</p></div>
+<div class="lv" style="--c:var(--blue);--r:-1deg"><span class="n">03</span><b>Clients who stay</b><p>Clients who are part of a community don't shop around.</p></div>
+<div class="lv" style="--c:var(--tan);--r:2deg"><span class="n">04</span><b>More producers</b><p>Every strong producer builds a book of clients for years.</p></div>
+</div>
+<h2>Would five new clients fit in your year? What about every year?</h2>
+<div class="ad-cols">
+<p>An insurance agency earns every year a client renews. That makes every new relationship worth far more than one sale. When staffing owners meet Kevin in the right room, through a trusted partner or on a stage, CTK is the first call when their policy comes up.</p>
+<p>And with CTK's 95% retention, those clients don't leave. Each one keeps paying back, year after year, while the rooms, partners and reputation keep bringing in the next. That's growth that compounds, not a one-time campaign.</p>
+</div>
+<div class="ad-foot"><div><b>The CTK Ecosystem</b><span>Rooms. Partners. Reputation. Talent.</span></div><span class="hand">they meet you first</span></div>
+<p class="ad-fine">*Results depend on CTK's real numbers. We'd set targets together.</p>
+</div>
+<div class="steps">
+<div class="stp"><i>1</i><b>They meet Kevin</b><span>In a room, through a partner or on a stage, before they need a new broker.</span></div>
+<div class="stp"><i>2</i><b>Trust builds</b><span>Repeat rooms, real conversations and introductions from people they trust.</span></div>
+<div class="stp"><i>3</i><b>Renewal comes</b><span>When their policy is up, CTK is the first call, not a cold pitch.</span></div>
+<div class="stp"><i>4</i><b>They stay</b><span>Each new client keeps paying back, year after year.</span></div>
+</div>
+</div>
+</section>
+
+<section class="band dark">
+<div class="wrap">
+<p class="k">The math of a room</p>
+<h2 class="ttl">Small rooms. <em>Revenue that compounds.</em></h2>
+<p class="sub">Move the numbers to match CTK. These are examples to show how it works, not promises.</p>
+<div class="calc">
+<div class="lcd" aria-live="polite">
+<div class="co"><span>New clients / yr</span><b id="x-n">6</b></div>
+<div class="co"><span>Year one revenue</span><b id="x-1">$60K</b></div>
+<div class="co big"><span>Recurring revenue by year five</span><b id="x-5">$271K</b><em>a year, from the rooms alone</em></div>
+<div class="bars" id="bars" aria-hidden="true"></div>
+</div>
+<div class="ctrls">
+<label><span>Rooms hosted per year</span><output id="o-r">6</output><input type="range" id="r" min="1" max="12" value="6"></label>
+<label><span>Staffing owners in each room</span><output id="o-o">10</output><input type="range" id="o" min="6" max="30" value="10"></label>
+<label><span>Owners who become clients</span><output id="o-c">10%</output><input type="range" id="c" min="5" max="30" step="5" value="10"></label>
+<label><span>Yearly revenue per client</span><output id="o-v">$10,000</output><input type="range" id="v" min="2500" max="50000" step="2500" value="10000"></label>
+<p class="c-note">Client retention is set at CTK's 95%. Partner referrals and bigger accounts would add to these numbers.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band white">
+<div class="wrap">
+<p class="k">How we'd start</p>
+<h2 class="ttl">Listen first. <em>Then build.</em></h2>
+<p class="sub">Nothing here is built on guesswork. We'd start by understanding CTK from the inside, then build the ecosystem step by step, with clear reporting along the way.</p>
+<div class="stack">
+<div class="mw"><div class="mw-bar live"><i></i><i></i><i></i><span>01-listen.txt</span></div><div class="stg"><span class="hand">first 30 days</span><h3>Listen and map</h3><ul><li>Where CTK's best clients come from today</li><li>Current marketing, partners and events</li><li>The ecosystem of owners, partners and rooms to build</li></ul></div></div>
+<div class="mw"><div class="mw-bar live"><i></i><i></i><i></i><span>02-launch.txt</span></div><div class="stg"><span class="hand">days 30 to 90</span><h3>Plan and launch</h3><ul><li>CTK's position and story, shared with your team</li><li>The first room designed and hosted</li><li>The first partners and sponsorships secured</li></ul></div></div>
+<div class="mw"><div class="mw-bar live"><i></i><i></i><i></i><span>03-grow.txt</span></div><div class="stg"><span class="hand">ongoing</span><h3>Grow and report</h3><ul><li>A steady rhythm of rooms and partnerships</li><li>Monthly reporting on introductions, quotes and new clients</li><li>More behind what works, less of what doesn't</li></ul></div></div>
+</div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<p class="k">Proof it works</p>
+<h2 class="ttl">The right room <em>turns into real money.</em></h2>
+<p class="sub">We build the rooms and relationships around companies, and we measure them in results.</p>
+<div class="arch">
+<div class="arch-l">
+<div class="folder" aria-hidden="true"><div class="back"></div><div class="front"><b>Archive</b><span>( Case study )</span></div><span class="pclip"></span></div>
+<figure class="clipping"><img src="/assets/proposals/ctk/era-press.jpg" alt="News coverage: Santa Monica tribute to Gloria Steinem raises more than $80,000 for ERA"></figure>
+</div>
+<div class="arch-r">
+<span class="lbl">Our most recent project</span>
+<h3>ERA Coalition fundraiser</h3>
+<p>Créer Social was brought in on partnerships and outreach for one evening in Santa Monica.</p>
+<div class="nums"><div><b>$69K</b><span>committed before the doors opened</span></div><div><b>$88K</b><span>raised in total from one room</span></div></div>
+<ul class="pr">
+<li><b>Rooms with partners at the table.</b> Our in-person community series is built with brand partners who sponsor and show up.</li>
+<li><b>Partnerships that sell.</b> We've grown businesses through wholesale, retail and brand partnerships, from early stage to $100M+ a year.</li>
+<li><b>Every result tracked.</b> Every guest, partner and introduction is followed up and reported.</li>
+</ul>
+<a class="btn" href="https://creersocial.com/work" target="_blank" rel="noopener">See more of our work</a>
+</div>
+</div>
+</div>
+</section>
+
+<section class="close">
+<div class="wrap">
+<p class="k">Let's talk</p>
+<h2 class="ttl">Pull up a chair. <em>I'd love your thoughts.</em></h2>
+<div class="asks">
+<div class="stk">Where do your best clients come from today?</div>
+<div class="stk">What kind of growth matters most to you this year?</div>
+<div class="stk">What would the ideal sales producer look like?</div>
+</div>
+<p class="mind">This started while referring friends for your sales producer role. Everything here was built from the outside, so it will get sharper with a real conversation. There are many ways we could work together, and we'd shape them around what CTK needs.</p>
+<div class="cta"><a class="btn" href="https://calendar.app.google/qYArS3ZExPLcKit38" target="_blank" rel="noopener">Book a call with Vashti</a><a class="btn alt" href="mailto:contact@creersocial.com?subject=CTK%20%C3%97%20Cr%C3%A9er%20Social">Email instead</a></div>
+<p style="margin-top:16px;font-size:15px;color:var(--mute)">contact@creersocial.com</p>
+</div>
+</section>
+</main>
+
+<footer class="foot"><div class="wrap"><span>Créer Social · Los Angeles</span><span>Prepared for CTK/INSURICA</span></div></footer>
+
+<script>
+{
+const D=[
+ {h:"Positioning",p:"Make CTK the name people think of first in staffing insurance, with Kevin as its trusted face.",l:["A clear story built on CTK's history, reach and retention","Kevin on the stages, panels and sponsorships that matter in staffing","Digital channels advised, so the story holds everywhere"],w:"So CTK's reputation reaches people before Kevin does."},
+ {h:"Community",p:"Rooms where staffing owners meet Kevin in a relaxed setting, long before they need a new broker.",l:["Hosted dinners, briefings and roundtables","Current clients in the room, so they do the talking","A signature moment the industry looks forward to"],w:"So trust is built in person, the way Kevin already wins."},
+ {h:"Partnerships",p:"Aligned partners who already serve staffing owners and can send them CTK's way.",l:["Referral partners: payroll, lenders, accountants and attorneys","Key sponsorships and speaking slots at aligned events","Co-branded resources and introductions from Créer's ecosystem"],w:"So new relationships arrive through people they already trust."},
+ {h:"Talent",p:"The same rooms and relationships that bring clients bring the producers who win them.",l:["Promising producers invited into the rooms","A producer evening and campus partnerships","Warm referrals from Créer's network"],w:"So CTK becomes the place great salespeople want to be."},
+ {h:"Advisory",p:"A strategic thinking partner for Kevin on how CTK grows.",l:["Where new business comes from, and what to double down on","Which rooms, partners and moments to prioritize","A clear plan, reviewed together over time"],w:"So every effort points at real growth."},
+ {h:"Systems",p:"Everything tracked, so nothing goes cold and the results are easy to see.",l:["Every guest, partner, introduction and follow-up in one place","Clear monthly reporting on what's working","Built and managed by Créer, so your team never has to log in"],w:"So CTK can see exactly what each room and partner brings."}
+];
+const panel=document.getElementById('panel'),pt=document.getElementById('ptitle'),seats=[...document.querySelectorAll('.seat')];
+function show(i){const d=D[i];pt.textContent=d.h.toLowerCase()+'.txt';panel.innerHTML='<h3>'+d.h+'</h3><p>'+d.p+'</p><ul>'+d.l.map(x=>'<li>'+x+'</li>').join('')+'</ul><p class="p-w">'+d.w+'</p>';seats.forEach((s,j)=>s.setAttribute('aria-pressed',j===i))}
+seats.forEach((s,i)=>s.addEventListener('click',()=>show(i)));show(0);
+const $=id=>document.getElementById(id),fmt=v=>v>=1e6?'$'+(v/1e6).toFixed(1)+'M':'$'+Math.round(v/1e3)+'K';
+function calc(){const r=+$('r').value,o=+$('o').value,c=+$('c').value/100,v=+$('v').value;
+ $('o-r').textContent=r;$('o-o').textContent=o;$('o-c').textContent=Math.round(c*100)+'%';$('o-v').textContent='$'+v.toLocaleString('en-US');
+ const n=Math.round(r*o*c*10)/10;const yr=[];for(let y=0;y<5;y++){let t=0;for(let k=0;k<=y;k++)t+=n*v*Math.pow(.95,y-k);yr.push(t)}
+ $('x-n').textContent=(n%1?n.toFixed(1):n);$('x-1').textContent=fmt(yr[0]);$('x-5').textContent=fmt(yr[4]);
+ const m=yr[4]||1;$('bars').innerHTML=yr.map((t,i)=>'<div><i style="height:'+Math.max(4,t/m*86)+'%"></i><span>YR'+(i+1)+'</span></div>').join('')}
+['r','o','c','v'].forEach(id=>$(id).addEventListener('input',calc));calc();
+}
+</script>
+</body>
+</html>
