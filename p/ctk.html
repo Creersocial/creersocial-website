@@ -245,6 +245,41 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 @media (max-width:1000px){.levers{grid-template-columns:1fr 1fr}.calc{grid-template-columns:minmax(0,1fr)}.photos{grid-template-columns:1fr 1fr}}
 @media (max-width:640px){.levers{grid-template-columns:minmax(0,1fr)}.lv{padding:24px 22px}.c-in,.c-out{padding:24px 20px}.co{padding:16px}.photos{gap:12px}.photos figure{padding:7px 7px 30px}.photos figcaption{font-size:12px;bottom:8px}.hero::before{width:60%}}
 @media (prefers-reduced-motion:reduce){.tk{animation:none}}
+
+.pp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:56px}
+.pp-i{background:var(--c);color:var(--ink);border-radius:26px;padding:30px 28px;display:flex;flex-direction:column;gap:10px}
+.pp-i b{font-family:var(--display);font-weight:900;font-size:24px;letter-spacing:-.04em;line-height:1;text-transform:uppercase}
+.pp-i p{margin:0;font-size:16px;line-height:1.5;flex:1}
+.pp-i span{font-family:var(--body);font-style:italic;font-size:16px;padding-top:12px;border-top:1.5px solid rgba(29,29,27,.25)}
+.dg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:56px}
+.dg-i{border-radius:24px;padding:28px 24px;background:#fff;box-shadow:0 12px 30px rgba(29,29,27,.07);border-top:6px solid var(--tea)}
+.dg-i:nth-child(2){border-top-color:var(--tan)}.dg-i:nth-child(3){border-top-color:var(--pink)}.dg-i:nth-child(4){border-top-color:var(--mus)}
+.dg-n{font-family:var(--display);font-weight:700;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.dg-i b{display:block;font-family:var(--display);font-weight:800;font-size:20px;letter-spacing:-.02em;line-height:1.15;margin:10px 0 8px}
+.dg-i p{margin:0;font-size:16px;line-height:1.5;color:var(--mute)}
+.adv{margin:20px 0 0;padding:20px 24px;border-radius:20px;background:var(--shell);font-size:17px}
+.adv b{font-family:var(--display)}
+.press{grid-column:1/-1;margin:8px 0 0;background:#fff;border-radius:14px;overflow:hidden;transform:rotate(-1.2deg);box-shadow:0 16px 34px rgba(0,0,0,.3)}
+.press img{width:100%;display:block;max-height:440px;object-fit:cover;object-position:top}
+.proof{align-items:start}.pl{align-content:start}
+.btn.work{justify-self:start;text-align:center;margin-top:4px}
+@media (max-width:1000px){.pp{grid-template-columns:1fr 1fr}.dg{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.pp,.dg{grid-template-columns:minmax(0,1fr)}.pp-i,.dg-i{padding:24px 22px}}
+
+.about{background:#fff}
+.ab{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
+.ab .ttl{font-size:clamp(34px,4.6vw,60px)}
+.ab-list{display:grid;gap:12px}
+.ab-list div{padding:22px 24px;border-radius:20px;background:var(--paper);border-left:6px solid var(--tea)}
+.ab-list div:nth-child(2){border-left-color:var(--tan)}.ab-list div:nth-child(3){border-left-color:var(--mus)}
+.ab-list b{display:block;font-family:var(--display);font-weight:800;font-size:19px;letter-spacing:-.02em}
+.ab-list span{display:block;margin-top:4px;font-size:16px;color:var(--mute);line-height:1.5}
+.ab-foot{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:28px}
+.ab-foot span{padding:18px 22px;border-radius:18px;background:var(--ink);color:var(--shell);font-size:16px;line-height:1.5}
+.ab-foot span:last-child{background:var(--mus);color:var(--ink)}
+.ab-foot b{font-family:var(--display)}
+@media (max-width:1000px){.ab{grid-template-columns:minmax(0,1fr);gap:28px}}
+@media (max-width:640px){.ab-foot{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -271,6 +306,24 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 </section>
 
 <div class="tick" aria-hidden="true"><div class="tk"><span>The Staffing Table</span><span>The Renewal Briefing</span><span>The Legacy Table</span><span>The CTK Lounge</span><span>A Workforce Day</span><span>The Staffing Leaders Awards</span><span>The Staffing Table</span><span>The Renewal Briefing</span><span>The Legacy Table</span><span>The CTK Lounge</span><span>A Workforce Day</span><span>The Staffing Leaders Awards</span></div></div>
+
+<section class="band about">
+<div class="wrap">
+<div class="ab">
+<div>
+<p class="k">About Créer Social</p>
+<h2 class="ttl">Not a social media agency. <em>A partnerships firm.</em></h2>
+<p class="sub">Créer Social is a strategic partnerships and advisory firm in Los Angeles. We help companies grow through the right relationships: who knows them, who sits in their rooms and who sends business their way.</p>
+</div>
+<div class="ab-list">
+<div><b>Strategic partnerships</b><span>We see which businesses, brands and organizations belong together, then secure and manage those partnerships.</span></div>
+<div><b>Community and experiences</b><span>We design the dinners, panels and signature moments where trust turns into business.</span></div>
+<div><b>Advisory and positioning</b><span>We advise leaders on how the company grows and how it shows up, then build the systems to track it.</span></div>
+</div>
+</div>
+<div class="ab-foot"><span><b>Who we work with:</b> founders and companies from early stage to $100M+ a year, across industries.</span><span><b>What we don't do:</b> post content or run social media accounts. We advise the teams that do.</span></div>
+</div>
+</section>
 
 <section class="band shell">
 <div class="wrap">
@@ -373,6 +426,37 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 </div>
 </section>
 
+<section class="band dark grain">
+<div class="wrap">
+<p class="k">Partnerships that work without you in the room</p>
+<h2 class="ttl">CTK in the right places. <em>Even when Kevin isn't.</em></h2>
+<p class="sub">Not everything needs a dinner. We'd secure aligned partnerships and placements that keep CTK's name in front of staffing owners all year, and strengthen its position as the leader.</p>
+<div class="pp">
+<div class="pp-i" style="--c:var(--mus)"><b>Key sponsorships</b><p>A headline or category sponsorship at the staffing conferences, awards and summits owners already attend, chosen to fit CTK's position.</p><span>Positions CTK as the leader</span></div>
+<div class="pp-i" style="--c:var(--pink)"><b>Speaking slots</b><p>Kevin on panels, keynotes and industry podcasts. We pitch, prepare and place him, so his expertise reaches rooms he isn't hosting.</p><span>Builds trust at scale</span></div>
+<div class="pp-i" style="--c:var(--blue)"><b>Referral partners</b><p>Payroll and HR platforms, staffing lenders, accountants and attorneys who introduce CTK to their staffing clients, every month.</p><span>A steady flow of new clients</span></div>
+<div class="pp-i" style="--c:var(--tan)"><b>Co-branded resources</b><p>Practical guides and checklists for staffing owners, created with a partner and shared through both audiences.</p><span>Reach without extra hours</span></div>
+<div class="pp-i" style="--c:#8FB8AE"><b>Association moments</b><p>Ongoing visibility with the American Staffing Association, California Staffing Professionals and newer founder-led groups.</p><span>Always in the conversation</span></div>
+<div class="pp-i" style="--c:var(--shell)"><b>Aligned brand partnerships</b><p>Partnerships with brands and organizations staffing owners respect, from workforce programs to business communities.</p><span>Strengthens the reputation</span></div>
+</div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<p class="k">Digital presence, advised</p>
+<h2 class="ttl">Everything intact <em>online, too.</em></h2>
+<p class="sub">Owners look CTK up before they ever call. We'd advise on how CTK and Kevin show up across digital channels, and give your marketing team a clear strategy so every channel tells the same story.</p>
+<div class="dg">
+<div class="dg-i"><span class="dg-n">Story</span><b>One clear message</b><p>What CTK stands for, said the same way on the website, in proposals and on every channel.</p></div>
+<div class="dg-i"><span class="dg-n">Kevin</span><b>The trusted face</b><p>Direction for Kevin's own LinkedIn presence, so his experience and point of view are visible to owners and producers.</p></div>
+<div class="dg-i"><span class="dg-n">Team</span><b>Strategy for your social team</b><p>Content direction tied to every room, partnership and sponsorship, so nothing feels random and everything builds the position.</p></div>
+<div class="dg-i"><span class="dg-n">Proof</span><b>Results people can see</b><p>Client stories, event moments and milestones turned into proof that CTK is the leader in staffing.</p></div>
+</div>
+<p class="adv"><b>We advise, your team runs it.</b> We work alongside CTK's and INSURICA's marketing teams, giving direction so the whole ecosystem works together.</p>
+</div>
+</section>
+
 <section class="band shell">
 <div class="wrap">
 <p class="k">The same rooms bring talent</p>
@@ -399,11 +483,13 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 <p>Créer Social was brought in on partnerships and outreach for one evening in Santa Monica.</p>
 <div class="n"><b>$69K</b><span>committed before the doors opened</span></div>
 <div class="n"><b>$88K</b><span>raised in total from one room</span></div>
+<figure class="press"><img src="/assets/proposals/ctk/era-press.jpg" alt="News coverage: Santa Monica tribute to Gloria Steinem raises more than $80,000 for ERA"></figure>
 </div>
 <div class="pl">
 <div><b>Rooms with partners at the table</b><span>Our in-person community series is built with brand partners who sponsor and show up, not just attend.</span></div>
 <div><b>Partnerships that sell</b><span>We've grown businesses through wholesale, retail and brand partnerships, from early stage to companies doing $100M+ a year.</span></div>
 <div><b>Every result tracked</b><span>Every guest, partner and introduction is followed up and reported, so the return is visible.</span></div>
+<a class="btn work" href="https://creersocial.com/work" target="_blank" rel="noopener">See more of our work</a>
 </div>
 </div>
 </div>
@@ -431,9 +517,9 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 <script>
 {
 const D=[
- {n:"Seat 01",h:"Positioning",p:"Make CTK the name people think of first in staffing insurance, with Kevin as its trusted face.",l:["A clear story built on CTK's history, reach and retention","Kevin on the stages and panels that matter in staffing","A point of view the industry quotes"],w:"So CTK's reputation reaches people before Kevin does."},
+ {n:"Seat 01",h:"Positioning",p:"Make CTK the name people think of first in staffing insurance, with Kevin as its trusted face.",l:["A clear story built on CTK's history, reach and retention","Kevin on the stages, panels and sponsorships that matter in staffing","Digital channels advised, so the story holds everywhere"],w:"So CTK's reputation reaches people before Kevin does."},
  {n:"Seat 02",h:"Community",p:"Rooms where staffing owners meet Kevin in a relaxed setting, long before they need a new broker.",l:["Hosted dinners, briefings and roundtables","Current clients in the room, so they do the talking","A signature moment the industry looks forward to"],w:"So trust is built in person, the way Kevin already wins."},
- {n:"Seat 03",h:"Partnerships",p:"Aligned partners who already serve staffing owners and can send them CTK's way.",l:["Payroll and HR platforms, lenders, accountants and attorneys","Co-hosted rooms that bring their clients to the table","Introductions from Créer's own founder ecosystem"],w:"So new relationships arrive through people they already trust."},
+ {n:"Seat 03",h:"Partnerships",p:"Aligned partners who already serve staffing owners and can send them CTK's way.",l:["Referral partners: payroll, lenders, accountants and attorneys","Key sponsorships and speaking slots at aligned events","Co-branded resources and introductions from Créer's ecosystem"],w:"So new relationships arrive through people they already trust."},
  {n:"Seat 04",h:"Talent",p:"The same rooms and relationships that bring clients bring the producers who win them.",l:["Promising producers invited into the rooms","A producer evening and campus partnerships","Warm referrals from Créer's network"],w:"So CTK becomes the place great salespeople want to be."},
  {n:"Seat 05",h:"Advisory",p:"A strategic thinking partner for Kevin on how CTK grows.",l:["Where new business comes from, and what to double down on","Which rooms, partners and moments to prioritize","A clear plan, reviewed together over time"],w:"So every effort points at real growth."},
  {n:"Seat 06",h:"Systems",p:"Everything tracked, so nothing goes cold and the results are easy to see.",l:["Every guest, partner, introduction and follow-up in one place","Clear monthly reporting on what's working","Built and managed by Créer, so your team never has to log in"],w:"So CTK can see exactly what each room and partner brings."}
