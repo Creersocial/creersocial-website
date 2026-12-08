@@ -198,6 +198,53 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
  .era{grid-template-columns:1fr 1fr}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* energy */
+.grain{position:relative}
+.grain::after,.hero::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.09;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.grain>.wrap{position:relative;z-index:1}
+.hero::before{content:"";position:absolute;right:0;top:0;bottom:0;width:38%;background:repeating-linear-gradient(-45deg,transparent 0 22px,rgba(234,228,218,.05) 22px 24px)}
+.tick{background:var(--mus);overflow:hidden;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+.tk{display:flex;width:max-content;animation:tk 38s linear infinite}
+.tk span{font-family:var(--display);font-weight:900;font-size:clamp(18px,2.2vw,26px);text-transform:uppercase;letter-spacing:-.03em;padding:16px 28px;white-space:nowrap;display:flex;align-items:center;gap:28px}
+.tk span::after{content:"✦";font-size:.7em;color:var(--tan)}
+@keyframes tk{to{transform:translateX(-50%)}}
+.levers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:56px}
+.lv{background:var(--c);color:var(--ink);border-radius:26px;padding:30px 26px;display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden}
+.lv-n{font-family:var(--display);font-weight:900;font-size:64px;letter-spacing:-.06em;line-height:.8;opacity:.22;position:absolute;right:16px;top:14px}
+.lv b{font-family:var(--display);font-weight:900;font-size:26px;letter-spacing:-.04em;line-height:1;text-transform:uppercase;max-width:8em}
+.lv p{margin:0;font-size:16px;line-height:1.5;flex:1}
+.lv em{font-family:var(--display);font-style:normal;font-weight:700;font-size:12px;letter-spacing:.06em;text-transform:uppercase;background:var(--ink);color:var(--shell);align-self:flex-start;padding:7px 11px;border-radius:999px}
+.flow{margin-top:14px}
+.calc-sec{background:var(--tea);color:var(--shell)}
+.calc-sec .k{color:var(--mus)}.calc-sec .ttl em{color:var(--mus)}.calc-sec .sub{color:rgba(234,228,218,.8)}
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:48px}
+.c-in{background:var(--shell);color:var(--ink);border-radius:28px;padding:34px 32px;display:grid;gap:24px}
+.c-in label{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;font-family:var(--display);font-weight:700;font-size:15px}
+.c-in output{font-family:var(--display);font-weight:900;font-size:22px;letter-spacing:-.03em;color:var(--tea)}
+.c-in input{grid-column:1/-1;width:100%;accent-color:var(--tan);height:28px}
+.c-note{margin:0;font-size:14.5px;color:var(--mute);line-height:1.5}
+.c-out{background:var(--ink);border-radius:28px;padding:34px 32px;display:grid;grid-template-columns:1fr 1fr;gap:14px;align-content:start}
+.co{border-radius:20px;padding:20px 20px;background:rgba(234,228,218,.07)}
+.co span{display:block;font-family:var(--display);font-weight:600;font-size:13px;color:rgba(234,228,218,.7)}
+.co b{display:block;font-family:var(--display);font-weight:900;font-size:clamp(34px,4vw,48px);letter-spacing:-.05em;line-height:1;margin-top:8px;color:var(--shell)}
+.co.big{grid-column:1/-1;background:var(--mus)}
+.co.big span,.co.big em{color:var(--ink)}.co.big b{color:var(--ink);font-size:clamp(48px,6vw,76px)}
+.co em{display:block;font-family:var(--body);font-style:italic;font-size:16px;margin-top:6px}
+.bars{grid-column:1/-1;display:flex;align-items:flex-end;gap:10px;height:120px;padding-top:6px}
+.bars div{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;height:100%;justify-content:flex-end}
+.bars i{display:block;width:100%;border-radius:10px 10px 4px 4px;background:var(--tan);transition:height .35s ease}
+.bars div:nth-child(2) i{background:var(--pink)}.bars div:nth-child(3) i{background:var(--blue)}.bars div:nth-child(4) i{background:#8FB8AE}.bars div:nth-child(5) i{background:var(--mus)}
+.bars span{font-family:var(--display);font-weight:700;font-size:11px;color:rgba(234,228,218,.6)}
+.photos{display:grid;grid-template-columns:1fr 1.3fr 1.3fr 1fr;gap:16px;margin-top:56px;align-items:center}
+.photos figure{margin:0;background:#fff;padding:10px 10px 40px;box-shadow:0 18px 40px rgba(29,29,27,.15);position:relative}
+.photos img{width:100%;display:block;object-fit:cover}
+.photos .ph1 img,.photos .ph4 img{aspect-ratio:3/4}.photos .ph2 img,.photos .ph3 img{aspect-ratio:4/3}
+.photos figcaption{position:absolute;left:12px;bottom:11px;font-family:var(--body);font-style:italic;font-size:14px;color:var(--mute)}
+.ph1{transform:rotate(-3deg)}.ph2{transform:rotate(1.5deg) translateY(-14px)}.ph3{transform:rotate(-1.5deg) translateY(12px)}.ph4{transform:rotate(3deg)}
+@media (max-width:1000px){.levers{grid-template-columns:1fr 1fr}.calc{grid-template-columns:minmax(0,1fr)}.photos{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.levers{grid-template-columns:minmax(0,1fr)}.lv{padding:24px 22px}.c-in,.c-out{padding:24px 20px}.co{padding:16px}.photos{gap:12px}.photos figure{padding:7px 7px 30px}.photos figcaption{font-size:12px;bottom:8px}.hero::before{width:60%}}
+@media (prefers-reduced-motion:reduce){.tk{animation:none}}
 </style>
 </head>
 <body>
@@ -211,7 +258,7 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 <div>
 <p class="k">Ideas for CTK/INSURICA</p>
 <h1>The leader in staffing insurance. <em>Known like one.</em></h1>
-<p class="sub">A few thoughts on how CTK could turn decades of trust into a reputation the whole industry knows, so the right clients and the right talent come to you.</p>
+<p class="sub">A few ideas for turning CTK’s decades of trust into more clients, bigger accounts and stronger producers, with revenue that repeats every year.</p>
 <p class="meta">Prepared for Kevin Waldinger by Créer Social · December 2026</p>
 </div>
 <div class="card" role="img" aria-label="A place card reading: Your host, Kevin Waldinger, President, CTK/INSURICA, The Staffing Table">
@@ -223,23 +270,7 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 </div>
 </section>
 
-<section class="band">
-<div class="wrap note">
-<div>
-<p class="k">How this started</p>
-<p class="q">I was helping a few friends. Then I did what I always do.</p>
-</div>
-<div>
-<p>Kevin, I've been talking with friends who could be a great fit for your sales producer role. Looking into CTK to see who I'd be sending your way, I ended up doing a soft audit in my head: the website, the industry and how CTK shows up.</p>
-<p>I'm a visual person, so I put my thoughts here. This is built from the outside, without knowing your current marketing, operations or plans, so take it as a starting point. I'd love to hear what you think.</p>
-<ol class="steps3">
-<li><span>1</span>Referring friends for the sales producer role</li>
-<li><span>2</span>Looking at CTK, the website and the staffing industry</li>
-<li><span>3</span>Seeing a few ways CTK could grow from here</li>
-</ol>
-</div>
-</div>
-</section>
+<div class="tick" aria-hidden="true"><div class="tk"><span>The Staffing Table</span><span>The Renewal Briefing</span><span>The Legacy Table</span><span>The CTK Lounge</span><span>A Workforce Day</span><span>The Staffing Leaders Awards</span><span>The Staffing Table</span><span>The Renewal Briefing</span><span>The Legacy Table</span><span>The CTK Lounge</span><span>A Workforce Day</span><span>The Staffing Leaders Awards</span></div></div>
 
 <section class="band shell">
 <div class="wrap">
@@ -256,6 +287,49 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 <div class="g-col miss"><h3>Where there's room to grow</h3><ul><li>A story the wider industry knows, not just current clients</li><li>Kevin and the team visible as the trusted faces of CTK</li><li>A steady flow of new relationships, not only chance meetings</li><li>Proof of the niche: stories, results and a clear point of view</li></ul></div>
 </div>
 <p class="big-q">CTK already has the record of an industry leader. The opportunity is the reputation, the rooms and the relationships to match.</p>
+</div>
+</section>
+
+<section class="band dark grain">
+<div class="wrap">
+<p class="k">Why this grows revenue</p>
+<h2 class="ttl">Four ways the ecosystem <em>pays CTK back.</em></h2>
+<p class="sub">An insurance agency earns every year a client renews. So every new relationship, bigger account and client kept is revenue that repeats.</p>
+<div class="levers">
+<div class="lv" style="--c:var(--mus)"><span class="lv-n">01</span><b>More new clients</b><p>Rooms and partners put Kevin in front of staffing owners before renewal. More of the right conversations means more accounts won.</p><em>Rooms + partnerships</em></div>
+<div class="lv" style="--c:var(--pink)"><span class="lv-n">02</span><b>Bigger accounts</b><p>Owners who trust Kevin bring more to CTK: benefits, cyber and other coverage across INSURICA, not just one policy.</p><em>Trust + advisory</em></div>
+<div class="lv" style="--c:var(--blue)"><span class="lv-n">03</span><b>Clients who stay</b><p>Clients who are part of a community don't shop around. CTK's 95% retention gets even harder to break.</p><em>Community</em></div>
+<div class="lv" style="--c:var(--tan)"><span class="lv-n">04</span><b>More producers</b><p>Every strong producer CTK hires builds a book of clients for years. Leaders attract the best of them.</p><em>Talent</em></div>
+</div>
+<div class="flow">
+<div class="fs"><b>They meet Kevin</b><span>In a room, through a partner or on a stage, before they need a new broker.</span></div>
+<div class="fs"><b>Trust builds</b><span>Repeat rooms, real conversations and introductions from people they trust.</span></div>
+<div class="fs"><b>Renewal comes</b><span>When their policy is up, CTK is the first call, not a cold pitch.</span></div>
+<div class="fs"><b>They stay</b><span>Each new client keeps paying back, year after year.</span></div>
+</div>
+</div>
+</section>
+
+<section class="band calc-sec">
+<div class="wrap">
+<p class="k">The math of a room</p>
+<h2 class="ttl">Small rooms. <em>Revenue that compounds.</em></h2>
+<p class="sub">Move the numbers to match CTK. These are examples to show how it works, not promises. We'd set real targets together.</p>
+<div class="calc">
+<div class="c-in">
+<label><span>Rooms hosted per year</span><output id="o-r">6</output><input type="range" id="r" min="1" max="12" value="6"></label>
+<label><span>Staffing owners in each room</span><output id="o-o">10</output><input type="range" id="o" min="6" max="30" value="10"></label>
+<label><span>Owners who become clients</span><output id="o-c">10%</output><input type="range" id="c" min="5" max="30" step="5" value="10"></label>
+<label><span>Yearly revenue per client to CTK</span><output id="o-v">$10,000</output><input type="range" id="v" min="2500" max="50000" step="2500" value="10000"></label>
+<p class="c-note">Client retention is set at CTK's 95%. Partner referrals and bigger accounts would add to these numbers.</p>
+</div>
+<div class="c-out">
+<div class="co"><span>New clients a year</span><b id="x-n">6</b></div>
+<div class="co"><span>New revenue in year one</span><b id="x-1">$60K</b></div>
+<div class="co big"><span>Recurring revenue by year five</span><b id="x-5">$270K</b><em>a year, from the rooms alone</em></div>
+<div class="bars" id="bars" aria-hidden="true"></div>
+</div>
+</div>
 </div>
 </section>
 
@@ -299,20 +373,6 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 </div>
 </section>
 
-<section class="band dark">
-<div class="wrap">
-<p class="k">How it comes back to CTK</p>
-<h2 class="ttl">They meet you first. <em>They call you at renewal.</em></h2>
-<div class="flow">
-<div class="fs"><b>They meet Kevin</b><span>In a room, through a partner or on a stage, before they need a new broker.</span></div>
-<div class="fs"><b>Trust builds</b><span>Repeat rooms, real conversations and introductions from people they already trust.</span></div>
-<div class="fs"><b>Renewal comes</b><span>When their policy is up, CTK is the first call, not a cold pitch.</span></div>
-<div class="fs"><b>They stay</b><span>With CTK's retention, each new client keeps paying back year after year.</span></div>
-</div>
-<div class="compound"><b>95%</b><p>CTK keeps nearly every client it wins. That's why new relationships matter so much: each one compounds for years.</p></div>
-</div>
-</section>
-
 <section class="band shell">
 <div class="wrap">
 <p class="k">The same rooms bring talent</p>
@@ -329,25 +389,23 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 
 <section class="band">
 <div class="wrap">
-<p class="k">Who you'd be partnering with</p>
-<h2 class="ttl">We see what belongs together, <em>and build the partnership.</em></h2>
-<p class="sub">Créer Social is a strategic partnerships and advisory firm in Los Angeles. We build the rooms, relationships and reputation around founders and companies, from early stage to $100M+ a year.</p>
+<p class="k">Proof it works</p>
+<h2 class="ttl">The right room <em>turns into real money.</em></h2>
+<p class="sub">Créer Social is a strategic partnerships and advisory firm in Los Angeles. We build the rooms and relationships around companies, and we measure them in results.</p>
 <div class="proof">
 <div class="era">
 <span class="lbl">Our most recent project</span>
 <h3>ERA Coalition fundraiser</h3>
-<p>Créer Social was brought in on partnerships and outreach for the evening.</p>
-<div class="n"><b>$69K</b><span>committed before the event</span></div>
-<div class="n"><b>$88K</b><span>raised in total</span></div>
+<p>Créer Social was brought in on partnerships and outreach for one evening in Santa Monica.</p>
+<div class="n"><b>$69K</b><span>committed before the doors opened</span></div>
+<div class="n"><b>$88K</b><span>raised in total from one room</span></div>
 </div>
 <div class="pl">
-<div><b>The Créer Social Sessions</b><span>An in-person community series we built, with brand partners at the table.</span></div>
-<div><b>Built on partnerships</b><span>Our founder grew her own label through wholesale and retail partnerships, with no outside investors, to Oprah's Favorite Things.</span></div>
-<div><b>Sales roots</b><span>Our founder worked at top luxury fashion houses, including Salvatore Ferragamo.</span></div>
+<div><b>Rooms with partners at the table</b><span>Our in-person community series is built with brand partners who sponsor and show up, not just attend.</span></div>
+<div><b>Partnerships that sell</b><span>We've grown businesses through wholesale, retail and brand partnerships, from early stage to companies doing $100M+ a year.</span></div>
+<div><b>Every result tracked</b><span>Every guest, partner and introduction is followed up and reported, so the return is visible.</span></div>
 </div>
 </div>
-<div class="logos" aria-label="Featured in and partnered with"><img src="/assets/logos/oprah.svg" alt="The Oprah Magazine"><img src="/assets/logos/cosmopolitan.svg" alt="Cosmopolitan"><img src="/assets/logos/sxsw.svg" alt="SXSW"><img src="/assets/logos/beautycon.svg" alt="Beautycon"><img class="t" src="/assets/logos/everytable.svg" alt="Everytable"></div>
-<div class="kq"><p>“You are legitimately a genius. Thank you so much for using your superpowers on me and my career.”</p><span>Kelly Wood, entrepreneur and founder</span></div>
 </div>
 </section>
 
@@ -361,7 +419,7 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 <div>What kind of growth matters most to you this year?</div>
 <div>What would the ideal sales producer look like?</div>
 </div>
-<p class="mind">Everything here was built from the outside, so it will get sharper with a real conversation. There are many ways we could work together, and we'd shape them around what CTK needs.</p>
+<p class="mind">This started while referring friends for your sales producer role. Everything here was built from the outside, so it will get sharper with a real conversation. There are many ways we could work together, and we'd shape them around what CTK needs.</p>
 <div class="cta"><a class="btn" href="https://calendar.app.google/qYArS3ZExPLcKit38" target="_blank" rel="noopener">Book a call with Vashti</a><a class="btn alt" href="mailto:contact@creersocial.com?subject=CTK%20%C3%97%20Cr%C3%A9er%20Social">Email instead</a></div>
 <p style="margin-top:16px;font-size:15px;color:var(--mute)">contact@creersocial.com</p>
 </div>
@@ -383,6 +441,13 @@ const D=[
 const panel=document.getElementById('panel'),seats=[...document.querySelectorAll('.seat')];
 function show(i){const d=D[i];panel.innerHTML='<span class="p-n">'+d.n+'</span><h3>'+d.h+'</h3><p>'+d.p+'</p><ul>'+d.l.map(x=>'<li>'+x+'</li>').join('')+'</ul><p class="p-w">'+d.w+'</p>';seats.forEach((s,j)=>s.setAttribute('aria-pressed',j===i))}
 seats.forEach((s,i)=>s.addEventListener('click',()=>show(i)));show(0);
+const $=id=>document.getElementById(id),fmt=v=>v>=1e6?'$'+(v/1e6).toFixed(1)+'M':'$'+Math.round(v/1e3)+'K';
+function calc(){const r=+$('r').value,o=+$('o').value,c=+$('c').value/100,v=+$('v').value;
+ $('o-r').textContent=r;$('o-o').textContent=o;$('o-c').textContent=Math.round(c*100)+'%';$('o-v').textContent='$'+v.toLocaleString('en-US');
+ const n=Math.round(r*o*c*10)/10;const yr=[];for(let y=0;y<5;y++){let t=0;for(let k=0;k<=y;k++)t+=n*v*Math.pow(.95,y-k);yr.push(t)}
+ $('x-n').textContent=(n%1?n.toFixed(1):n);$('x-1').textContent=fmt(yr[0]);$('x-5').textContent=fmt(yr[4]);
+ const m=yr[4]||1;$('bars').innerHTML=yr.map((t,i)=>'<div><i style="height:'+Math.max(4,t/m*92)+'%"></i><span>Yr '+(i+1)+'</span></div>').join('')}
+['r','o','c','v'].forEach(id=>$(id).addEventListener('input',calc));calc();
 }
 </script>
 </body>
