@@ -257,7 +257,7 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 .dg-n{font-family:var(--display);font-weight:700;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
 .dg-i b{display:block;font-family:var(--display);font-weight:800;font-size:20px;letter-spacing:-.02em;line-height:1.15;margin:10px 0 8px}
 .dg-i p{margin:0;font-size:16px;line-height:1.5;color:var(--mute)}
-.adv{margin:20px 0 0;padding:20px 24px;border-radius:20px;background:var(--shell);font-size:17px}
+.adv{margin:20px 0 0;padding:20px 24px;border-radius:20px;background:var(--paper);font-size:17px}
 .adv b{font-family:var(--display)}
 .press{grid-column:1/-1;margin:8px 0 0;background:#fff;border-radius:14px;overflow:hidden;transform:rotate(-1.2deg);box-shadow:0 16px 34px rgba(0,0,0,.3)}
 .press img{width:100%;display:block;max-height:440px;object-fit:cover;object-position:top}
@@ -280,6 +280,14 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 .ab-foot b{font-family:var(--display)}
 @media (max-width:1000px){.ab{grid-template-columns:minmax(0,1fr);gap:28px}}
 @media (max-width:640px){.ab-foot{grid-template-columns:minmax(0,1fr)}}
+
+.start{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:48px}
+.st-i{background:#fff;border-radius:26px;padding:30px 28px;box-shadow:0 12px 30px rgba(29,29,27,.07)}
+.st-w{display:inline-block;font-family:var(--display);font-weight:700;font-size:12px;letter-spacing:.1em;text-transform:uppercase;padding:7px 12px;border-radius:999px;background:var(--mus)}
+.st-i:nth-child(2) .st-w{background:var(--pink)}.st-i:nth-child(3) .st-w{background:var(--blue)}
+.st-i b{display:block;font-family:var(--display);font-weight:900;font-size:26px;letter-spacing:-.04em;text-transform:uppercase;margin:16px 0 12px}
+.st-i ul{margin:0;padding-left:18px;display:grid;gap:8px;font-size:16px;color:var(--mute);line-height:1.45}
+@media (max-width:900px){.start{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -343,6 +351,91 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 </div>
 </section>
 
+<section class="band dark">
+<div class="wrap">
+<p class="k">The idea</p>
+<h2 class="ttl">An ecosystem around CTK. <em>Everyone at the table.</em></h2>
+<p class="sub">Kevin wins clients through trust built in person. We'd build everything around that strength: who knows CTK, who sits in its rooms and who sends people its way.</p>
+<div class="tbl">
+<div>
+<div class="round" id="round">
+<div class="top-t"><div><b>CTK</b><span>at the head of the table</span></div></div>
+<button class="seat" type="button" data-i="0" aria-pressed="true" style="left:50%;top:9%;background:var(--mus)">Positioning<small>the name</small></button>
+<button class="seat" type="button" data-i="1" aria-pressed="false" style="left:88%;top:31%;background:var(--pink)">Community<small>the rooms</small></button>
+<button class="seat" type="button" data-i="2" aria-pressed="false" style="left:88%;top:69%;background:var(--blue)">Partnerships<small>the doors</small></button>
+<button class="seat" type="button" data-i="3" aria-pressed="false" style="left:50%;top:91%;background:var(--tan)">Talent<small>the team</small></button>
+<button class="seat" type="button" data-i="4" aria-pressed="false" style="left:12%;top:69%;background:var(--shell)">Advisory<small>the strategy</small></button>
+<button class="seat" type="button" data-i="5" aria-pressed="false" style="left:12%;top:31%;background:#8FB8AE">Systems<small>the proof</small></button>
+</div>
+<p class="hint">Tap a seat to see what it brings.</p>
+</div>
+<div class="panel" id="panel" aria-live="polite"></div>
+</div>
+</div>
+</section>
+
+<section class="band shell">
+<div class="wrap">
+<p class="k">Positioning and digital presence</p>
+<h2 class="ttl">The leader's story, <em>told everywhere.</em></h2>
+<p class="sub">CTK's position starts with a clear story: decades of staffing expertise, national reach and clients who stay. Owners look CTK up before they ever call, so we'd advise on how CTK and Kevin show up across digital channels, and give your marketing team a clear strategy so every channel tells the same story.</p>
+<div class="dg">
+<div class="dg-i"><span class="dg-n">Story</span><b>One clear message</b><p>What CTK stands for, said the same way on the website, in proposals and on every channel.</p></div>
+<div class="dg-i"><span class="dg-n">Kevin</span><b>The trusted face</b><p>Direction for Kevin's own LinkedIn presence, so his experience and point of view are visible to owners and producers.</p></div>
+<div class="dg-i"><span class="dg-n">Team</span><b>Strategy for your social team</b><p>Content direction tied to every room, partnership and sponsorship, so nothing feels random and everything builds the position.</p></div>
+<div class="dg-i"><span class="dg-n">Proof</span><b>Results people can see</b><p>Client stories, event moments and milestones turned into proof that CTK is the leader in staffing.</p></div>
+</div>
+<p class="adv"><b>We advise, your team runs it.</b> We work alongside CTK's and INSURICA's marketing teams, giving direction so the whole ecosystem works together.</p>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<p class="k">A year of rooms</p>
+<h2 class="ttl">Where staffing owners <em>meet Kevin first.</em></h2>
+<p class="sub">Dinners, panels and signature moments, each one designed so the right people meet CTK before they ever need a new broker. A few ideas to start:</p>
+<div class="rooms">
+<article class="menu"><span class="m-s">Quarterly</span><h3>The Staffing Table</h3><span class="m-t">Hosted dinner</span><span class="rule"></span><p>Ten to twelve staffing owners, one honest topic per evening: growth, hiring, protecting the business.</p><span class="who">Owners, clients and prospects</span></article>
+<article class="menu"><span class="m-s">Before renewal season</span><h3>The Renewal Briefing</h3><span class="m-t">Breakfast panel</span><span class="rule"></span><p>Kevin and a guest from a carrier on what's changing in the market and how owners can stay protected.</p><span class="who">Owners deciding who to trust</span></article>
+<article class="menu"><span class="m-s">Annually</span><h3>The Legacy Table</h3><span class="m-t">Hosted dinner</span><span class="rule"></span><p>For family-owned and next-generation staffing firms. An 80-year family agency is the natural host.</p><span class="who">Family and founder-led firms</span></article>
+<article class="menu"><span class="m-s">At the big conferences</span><h3>The CTK Lounge</h3><span class="m-t">Hosted moment</span><span class="rule"></span><p>While everyone else has a booth, CTK hosts the private breakfast or after-hours room people remember.</p><span class="who">The whole industry</span></article>
+<article class="menu"><span class="m-s">In the community</span><h3>A Workforce Day</h3><span class="m-t">Partnership</span><span class="rule"></span><p>A job fair or training day with local colleges and workforce programs. Staffing is about putting people to work.</p><span class="who">Community, press and partners</span></article>
+<article class="menu sig"><span class="tag">Signature</span><span class="m-s">Year end</span><h3>The Staffing Leaders Awards</h3><span class="m-t">Awards dinner</span><span class="rule"></span><p>CTK honors the best staffing owners in California. The company that gives the awards is seen as the leader.</p><span class="who">The industry's best</span></article>
+</div>
+<div class="also"><span>Co-hosted with partners like</span><i>Payroll and HR platforms</i><i>Staffing lenders</i><i>Accountants and attorneys</i><i>Staffing associations</i></div>
+</div>
+</section>
+
+<section class="band dark grain">
+<div class="wrap">
+<p class="k">Partnerships that work without you in the room</p>
+<h2 class="ttl">CTK in the right places. <em>Even when Kevin isn't.</em></h2>
+<p class="sub">Not everything needs a dinner. We'd secure aligned partnerships and placements that keep CTK's name in front of staffing owners all year, and strengthen its position as the leader.</p>
+<div class="pp">
+<div class="pp-i" style="--c:var(--mus)"><b>Key sponsorships</b><p>A headline or category sponsorship at the staffing conferences, awards and summits owners already attend, chosen to fit CTK's position.</p><span>Positions CTK as the leader</span></div>
+<div class="pp-i" style="--c:var(--pink)"><b>Speaking slots</b><p>Kevin on panels, keynotes and industry podcasts. We pitch, prepare and place him, so his expertise reaches rooms he isn't hosting.</p><span>Builds trust at scale</span></div>
+<div class="pp-i" style="--c:var(--blue)"><b>Referral partners</b><p>Payroll and HR platforms, staffing lenders, accountants and attorneys who introduce CTK to their staffing clients, every month.</p><span>A steady flow of new clients</span></div>
+<div class="pp-i" style="--c:var(--tan)"><b>Co-branded resources</b><p>Practical guides and checklists for staffing owners, created with a partner and shared through both audiences.</p><span>Reach without extra hours</span></div>
+<div class="pp-i" style="--c:#8FB8AE"><b>Association moments</b><p>Ongoing visibility with the American Staffing Association, California Staffing Professionals and newer founder-led groups.</p><span>Always in the conversation</span></div>
+<div class="pp-i" style="--c:var(--shell)"><b>Aligned brand partnerships</b><p>Partnerships with brands and organizations staffing owners respect, from workforce programs to business communities.</p><span>Strengthens the reputation</span></div>
+</div>
+</div>
+</section>
+
+<section class="band shell">
+<div class="wrap">
+<p class="k">The same rooms bring talent</p>
+<h2 class="ttl">Leaders attract <em>the best producers.</em></h2>
+<p class="sub">This started with referring friends for your sales producer role. The same ecosystem that brings clients makes CTK the place great salespeople want to be.</p>
+<div class="talent">
+<div class="tl-i"><b>Talent in the room</b><span>Promising producers see CTK at its best, at the events where the industry gathers.</span></div>
+<div class="tl-i"><b>A producer evening</b><span>A relaxed night for people curious about insurance sales, hosted by Kevin.</span></div>
+<div class="tl-i"><b>Campus partnerships</b><span>Talks and internships with local business and sales programs, for early access to new talent.</span></div>
+<div class="tl-i"><b>Warm referrals</b><span>Introductions from Créer's own network, like the ones that started this.</span></div>
+</div>
+</div>
+</section>
+
 <section class="band dark grain">
 <div class="wrap">
 <p class="k">Why this grows revenue</p>
@@ -386,87 +479,15 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 </div>
 </section>
 
-<section class="band dark">
-<div class="wrap">
-<p class="k">The idea</p>
-<h2 class="ttl">An ecosystem around CTK. <em>Everyone at the table.</em></h2>
-<p class="sub">Kevin wins clients through trust built in person. We'd build everything around that strength: who knows CTK, who sits in its rooms and who sends people its way.</p>
-<div class="tbl">
-<div>
-<div class="round" id="round">
-<div class="top-t"><div><b>CTK</b><span>at the head of the table</span></div></div>
-<button class="seat" type="button" data-i="0" aria-pressed="true" style="left:50%;top:9%;background:var(--mus)">Positioning<small>the name</small></button>
-<button class="seat" type="button" data-i="1" aria-pressed="false" style="left:88%;top:31%;background:var(--pink)">Community<small>the rooms</small></button>
-<button class="seat" type="button" data-i="2" aria-pressed="false" style="left:88%;top:69%;background:var(--blue)">Partnerships<small>the doors</small></button>
-<button class="seat" type="button" data-i="3" aria-pressed="false" style="left:50%;top:91%;background:var(--tan)">Talent<small>the team</small></button>
-<button class="seat" type="button" data-i="4" aria-pressed="false" style="left:12%;top:69%;background:var(--shell)">Advisory<small>the strategy</small></button>
-<button class="seat" type="button" data-i="5" aria-pressed="false" style="left:12%;top:31%;background:#8FB8AE">Systems<small>the proof</small></button>
-</div>
-<p class="hint">Tap a seat to see what it brings.</p>
-</div>
-<div class="panel" id="panel" aria-live="polite"></div>
-</div>
-</div>
-</section>
-
-<section class="band">
-<div class="wrap">
-<p class="k">A year of rooms</p>
-<h2 class="ttl">Where staffing owners <em>meet Kevin first.</em></h2>
-<p class="sub">Dinners, panels and signature moments, each one designed so the right people meet CTK before they ever need a new broker. A few ideas to start:</p>
-<div class="rooms">
-<article class="menu"><span class="m-s">Quarterly</span><h3>The Staffing Table</h3><span class="m-t">Hosted dinner</span><span class="rule"></span><p>Ten to twelve staffing owners, one honest topic per evening: growth, hiring, protecting the business.</p><span class="who">Owners, clients and prospects</span></article>
-<article class="menu"><span class="m-s">Before renewal season</span><h3>The Renewal Briefing</h3><span class="m-t">Breakfast panel</span><span class="rule"></span><p>Kevin and a guest from a carrier on what's changing in the market and how owners can stay protected.</p><span class="who">Owners deciding who to trust</span></article>
-<article class="menu"><span class="m-s">Annually</span><h3>The Legacy Table</h3><span class="m-t">Hosted dinner</span><span class="rule"></span><p>For family-owned and next-generation staffing firms. An 80-year family agency is the natural host.</p><span class="who">Family and founder-led firms</span></article>
-<article class="menu"><span class="m-s">At the big conferences</span><h3>The CTK Lounge</h3><span class="m-t">Hosted moment</span><span class="rule"></span><p>While everyone else has a booth, CTK hosts the private breakfast or after-hours room people remember.</p><span class="who">The whole industry</span></article>
-<article class="menu"><span class="m-s">In the community</span><h3>A Workforce Day</h3><span class="m-t">Partnership</span><span class="rule"></span><p>A job fair or training day with local colleges and workforce programs. Staffing is about putting people to work.</p><span class="who">Community, press and partners</span></article>
-<article class="menu sig"><span class="tag">Signature</span><span class="m-s">Year end</span><h3>The Staffing Leaders Awards</h3><span class="m-t">Awards dinner</span><span class="rule"></span><p>CTK honors the best staffing owners in California. The company that gives the awards is seen as the leader.</p><span class="who">The industry's best</span></article>
-</div>
-<div class="also"><span>Co-hosted with partners like</span><i>Payroll and HR platforms</i><i>Staffing lenders</i><i>Accountants and attorneys</i><i>Staffing associations</i></div>
-</div>
-</section>
-
-<section class="band dark grain">
-<div class="wrap">
-<p class="k">Partnerships that work without you in the room</p>
-<h2 class="ttl">CTK in the right places. <em>Even when Kevin isn't.</em></h2>
-<p class="sub">Not everything needs a dinner. We'd secure aligned partnerships and placements that keep CTK's name in front of staffing owners all year, and strengthen its position as the leader.</p>
-<div class="pp">
-<div class="pp-i" style="--c:var(--mus)"><b>Key sponsorships</b><p>A headline or category sponsorship at the staffing conferences, awards and summits owners already attend, chosen to fit CTK's position.</p><span>Positions CTK as the leader</span></div>
-<div class="pp-i" style="--c:var(--pink)"><b>Speaking slots</b><p>Kevin on panels, keynotes and industry podcasts. We pitch, prepare and place him, so his expertise reaches rooms he isn't hosting.</p><span>Builds trust at scale</span></div>
-<div class="pp-i" style="--c:var(--blue)"><b>Referral partners</b><p>Payroll and HR platforms, staffing lenders, accountants and attorneys who introduce CTK to their staffing clients, every month.</p><span>A steady flow of new clients</span></div>
-<div class="pp-i" style="--c:var(--tan)"><b>Co-branded resources</b><p>Practical guides and checklists for staffing owners, created with a partner and shared through both audiences.</p><span>Reach without extra hours</span></div>
-<div class="pp-i" style="--c:#8FB8AE"><b>Association moments</b><p>Ongoing visibility with the American Staffing Association, California Staffing Professionals and newer founder-led groups.</p><span>Always in the conversation</span></div>
-<div class="pp-i" style="--c:var(--shell)"><b>Aligned brand partnerships</b><p>Partnerships with brands and organizations staffing owners respect, from workforce programs to business communities.</p><span>Strengthens the reputation</span></div>
-</div>
-</div>
-</section>
-
-<section class="band">
-<div class="wrap">
-<p class="k">Digital presence, advised</p>
-<h2 class="ttl">Everything intact <em>online, too.</em></h2>
-<p class="sub">Owners look CTK up before they ever call. We'd advise on how CTK and Kevin show up across digital channels, and give your marketing team a clear strategy so every channel tells the same story.</p>
-<div class="dg">
-<div class="dg-i"><span class="dg-n">Story</span><b>One clear message</b><p>What CTK stands for, said the same way on the website, in proposals and on every channel.</p></div>
-<div class="dg-i"><span class="dg-n">Kevin</span><b>The trusted face</b><p>Direction for Kevin's own LinkedIn presence, so his experience and point of view are visible to owners and producers.</p></div>
-<div class="dg-i"><span class="dg-n">Team</span><b>Strategy for your social team</b><p>Content direction tied to every room, partnership and sponsorship, so nothing feels random and everything builds the position.</p></div>
-<div class="dg-i"><span class="dg-n">Proof</span><b>Results people can see</b><p>Client stories, event moments and milestones turned into proof that CTK is the leader in staffing.</p></div>
-</div>
-<p class="adv"><b>We advise, your team runs it.</b> We work alongside CTK's and INSURICA's marketing teams, giving direction so the whole ecosystem works together.</p>
-</div>
-</section>
-
 <section class="band shell">
 <div class="wrap">
-<p class="k">The same rooms bring talent</p>
-<h2 class="ttl">Leaders attract <em>the best producers.</em></h2>
-<p class="sub">This started with referring friends for your sales producer role. The same ecosystem that brings clients makes CTK the place great salespeople want to be.</p>
-<div class="talent">
-<div class="tl-i"><b>Talent in the room</b><span>Promising producers see CTK at its best, at the events where the industry gathers.</span></div>
-<div class="tl-i"><b>A producer evening</b><span>A relaxed night for people curious about insurance sales, hosted by Kevin.</span></div>
-<div class="tl-i"><b>Campus partnerships</b><span>Talks and internships with local business and sales programs, for early access to new talent.</span></div>
-<div class="tl-i"><b>Warm referrals</b><span>Introductions from Créer's own network, like the ones that started this.</span></div>
+<p class="k">How we'd start</p>
+<h2 class="ttl">Listen first. <em>Then build.</em></h2>
+<p class="sub">Nothing here is built on guesswork. We'd start by understanding CTK from the inside, then build the ecosystem step by step, with clear reporting along the way.</p>
+<div class="start">
+<div class="st-i"><span class="st-w">First 30 days</span><b>Listen and map</b><ul><li>Where CTK's best clients come from today</li><li>Current marketing, partners and events</li><li>The ecosystem of owners, partners and rooms to build</li></ul></div>
+<div class="st-i"><span class="st-w">Days 30 to 90</span><b>Plan and launch</b><ul><li>CTK's position and story, shared with your team</li><li>The first room designed and hosted</li><li>The first partners and sponsorships secured</li></ul></div>
+<div class="st-i"><span class="st-w">Ongoing</span><b>Grow and report</b><ul><li>A steady rhythm of rooms and partnerships</li><li>Monthly reporting on introductions, quotes and new clients</li><li>More behind what works, less of what doesn't</li></ul></div>
 </div>
 </div>
 </section>
@@ -510,6 +531,7 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 <p style="margin-top:16px;font-size:15px;color:var(--mute)">contact@creersocial.com</p>
 </div>
 </section>
+
 </main>
 
 <footer class="foot"><div class="wrap"><span>Créer Social · Los Angeles</span><span>Prepared for CTK/INSURICA</span></div></footer>
