@@ -51,7 +51,7 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 .mw-bar{height:28px;display:flex;align-items:center;gap:8px;padding:0 10px;background:linear-gradient(#ECECEC,#E2E2E2);border-bottom:.5px solid rgba(0,0,0,.18);font-size:12px;color:#4a4a4a;position:relative}
 .mw-bar i{width:11px;height:11px;border-radius:50%;background:#D4D4D4;box-shadow:inset 0 0 0 .5px rgba(0,0,0,.18);flex:none}
 .mw-bar.live i:nth-child(1){background:#FF5F57}.mw-bar.live i:nth-child(2){background:#FEBC2E}.mw-bar.live i:nth-child(3){background:#28C840}
-.mw-bar span{position:absolute;left:0;right:0;text-align:center;pointer-events:none;font-weight:500}
+.mw-bar span{position:absolute;left:0;right:0;padding:0 68px;text-align:center;pointer-events:none;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 
 .np{border:1px solid #6E8FAF;border-radius:7px 7px 3px 3px;background:linear-gradient(#C8DDF2,#B5CDE8 40%,#A8C3E2);padding:0 6px 6px;box-shadow:0 0 0 1px rgba(255,255,255,.55) inset,0 18px 40px rgba(29,29,27,.22);font-family:var(--win)}
 .np-t{height:30px;display:flex;align-items:center;gap:7px;padding-left:4px;font-size:12.5px;color:#1a1a1a;white-space:nowrap;overflow:hidden}
@@ -91,6 +91,7 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 .pv{width:44cqw}
 .pv .mw-bar{height:4.6cqw;font-size:2cqw;gap:1.2cqw;padding:0 1.6cqw}
 .pv .mw-bar i{width:1.7cqw;height:1.7cqw}
+.pv .mw-bar span{padding:0 9cqw}
 .pv-c{aspect-ratio:4/5;display:flex;flex-direction:column;justify-content:space-between;padding:4cqw 3.6cqw}
 .pv-c .tg{font-family:var(--display);font-weight:700;font-size:1.9cqw;letter-spacing:.14em;text-transform:uppercase}
 .pv-c b{font-family:var(--display);font-weight:900;text-transform:uppercase;letter-spacing:-.05em;line-height:.9}
@@ -501,6 +502,20 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 .socials a{color:var(--mute)}
 .inline-cta{margin:24px 0 0;font-family:var(--display);font-weight:600;font-size:15px;color:rgba(234,228,218,.8)}
 .inline-cta a{color:var(--mus)}
+@media (max-width:640px){.lv{transform:none!important}.iph{transform:none}}
+
+.np-list{font-family:var(--mono);font-size:14px;line-height:1.55;color:#111;padding:14px 16px 16px}
+.np-list ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.np-list li{display:grid;grid-template-columns:34px 1fr;gap:6px}
+.np-list .bx{color:var(--tea);font-weight:700}
+.np-list b{display:block;font-weight:700}
+.np-list em{display:block;font-style:normal;color:#555}
+.np-end{margin:16px 0 0;font-weight:700}
+.pr2{display:grid;grid-template-columns:150px 1fr;gap:12px;padding:8px 0;border-bottom:1px dashed #E2E2E2}
+.pr2:last-child{border-bottom:0}
+.pr2 span{color:#777}
+.pr2 p{margin:0}
+@media (max-width:640px){.np-list{font-size:13px;padding:12px}.pr2{grid-template-columns:minmax(0,1fr);gap:2px}}
 </style>
 </head>
 <body>
@@ -524,7 +539,7 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 <div class="mw pv pv2"><div class="mw-bar"><i></i><i></i><i></i><span>sessions.jpg</span></div><div class="pv-c"><span class="tg">RSVPs in 48 hours</span><b>41</b></div></div>
 <div class="mw pv pv3"><div class="mw-bar"><i></i><i></i><i></i><span>community.jpg</span></div><div class="pv-c"><span class="tg">Met in person</span><b>300+ local founders and owners.</b></div></div>
 <div class="ctx"><span>Open in New Window</span><span>Move to Trash</span><hr><span>Get Info</span><span>Rename</span><span class="on">Share with OpenWorks</span><hr><span>Quick Look</span></div>
-<div class="srch"><svg viewBox="0 0 24 24" fill="none" stroke="#1d1d1f" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><mark>free AI help for my business</mark></div>
+<div class="srch"><svg viewBox="0 0 24 24" fill="none" stroke="#1d1d1f" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><mark>free AI help near me</mark></div>
 <div class="ad-d"><b>AirDrop</b><p>Créer Social would like to share “OpenWorks LA plan.”</p><div class="prev">LA<br><span>ready</span></div><div class="acts"><span>Decline</span><span>Accept</span></div></div>
 </div>
 </div>
@@ -550,20 +565,7 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 <div class="np">
 <div class="np-t"><span class="ic"></span>openworks-la-fit-check.txt - Notepad<span class="ctl"><span>─</span><span>□</span><span>✕</span></span></div>
 <div class="np-in"><div class="np-m"><span>File</span><span>Edit</span><span>Format</span><span>View</span><span>Help</span></div>
-<div class="np-b"><div class="np-txt fit">[x] technically capable
-    we build practical AI tools every week
-[x] collaborative and practical
-    we listen first, then build what owners need
-[x] community-oriented, here to give back
-    300+ local community, built in person
-[x] days each month with local businesses
-    four full days, on projects owners choose
-[x] a monthly workshop
-    the Créer Social Sessions, sold out in 24 to 48 hrs
-[x] practical AI skills that stick
-    every build ends with the owner running it alone
-
-6 of 6 ready. strong fit.<span class="cur"></span></div><div class="np-sb"><span>▲</span><span>▼</span></div></div></div>
+<div class="np-b"><div class="np-list"><ul><li><span class="bx">[x]</span><span><b>technically capable</b><em>we build practical AI tools every week</em></span></li><li><span class="bx">[x]</span><span><b>collaborative and practical</b><em>we listen first, then build what owners need</em></span></li><li><span class="bx">[x]</span><span><b>community-oriented, here to give back</b><em>300+ local community, built in person</em></span></li><li><span class="bx">[x]</span><span><b>days each month with local businesses</b><em>four full days, on projects owners choose</em></span></li><li><span class="bx">[x]</span><span><b>a monthly workshop</b><em>the Créer Social Sessions, sold out in 24 to 48 hrs</em></span></li><li><span class="bx">[x]</span><span><b>practical AI skills that stick</b><em>every build ends with the owner running it alone</em></span></li></ul><p class="np-end">6 of 6 ready. strong fit.<span class="cur"></span></p></div><div class="np-sb"><span>▲</span><span>▼</span></div></div></div>
 </div>
 </div>
 </div>
@@ -594,7 +596,7 @@ h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
 <p class="pl-l">What they want built <small>Examples only. Owners can bring anything.</small></p>
 <div class="chips" data-g="want"><button type="button" aria-pressed="true" data-v="follow">Never miss a follow-up</button><button type="button" aria-pressed="false" data-v="content">Post content consistently</button><button type="button" aria-pressed="false" data-v="track">Track customers in one place</button><button type="button" aria-pressed="false" data-v="site">Get a simple website</button><button type="button" aria-pressed="false" data-v="quote">Send quotes faster</button></div>
 </div></div>
-<div class="np pl-out"><div class="np-t"><span class="ic"></span>example-build-day.txt - Notepad<span class="ctl"><span>─</span><span>□</span><span>✕</span></span></div><div class="np-in"><div class="np-m"><span>File</span><span>Edit</span><span>Format</span><span>View</span><span>Help</span></div><div class="np-b"><div class="np-txt" id="plan" aria-live="polite"></div><div class="np-sb"><span>▲</span><span>▼</span></div></div></div></div>
+<div class="np pl-out"><div class="np-t"><span class="ic"></span>example-build-day.txt - Notepad<span class="ctl"><span>─</span><span>□</span><span>✕</span></span></div><div class="np-in"><div class="np-m"><span>File</span><span>Edit</span><span>Format</span><span>View</span><span>Help</span></div><div class="np-b"><div class="np-list" id="plan" aria-live="polite"></div><div class="np-sb"><span>▲</span><span>▼</span></div></div></div></div>
 </div>
 </div>
 </section>
@@ -771,8 +773,8 @@ const W={
  quote:{t:"send quotes faster",b:"a quote template that fills itself from a short voice note or a few answers, ready to send the same day",tools:"a quote template, AI drafting, email",k:"sending a polished quote in minutes"}
 };
 let biz="salon",want="follow";
-function render(){const w=W[want];document.getElementById('plan').innerHTML=
- 'build day: '+BIZ[biz]+'\n'+'goal: '+w.t+'\n\nwhat we build together:\n  '+w.b+'\n\ntools:\n  '+w.tools+'\n\nskill they keep:\n  '+w.k+'\n\ncost to the owner: free through OpenWorks<span class="cur"></span>'}
+function render(){const w=W[want];const r=(k,v)=>'<div class="pr2"><span>'+k+'</span><p>'+v+'</p></div>';document.getElementById('plan').innerHTML=
+ r('build day',BIZ[biz])+r('goal',w.t)+r('what we build together',w.b)+r('tools',w.tools)+r('skill they keep',w.k)+r('cost to the owner','free through OpenWorks<span class="cur"></span>')}
 document.querySelectorAll('.chips').forEach(g=>g.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));if(g.dataset.g==='biz')biz=b.dataset.v;else want=b.dataset.v;render()})));
 render();
 const side=[...document.querySelectorAll('.fd-side button')],labs=[...document.querySelectorAll('.lab')];
